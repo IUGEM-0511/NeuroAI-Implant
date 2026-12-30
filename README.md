@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.5.0 — offline risk-constrained cue-based command rejection**
+**v0.6.0 — offline two-stage decoding and adaptive temporal evidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,18 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.5.0 adds a new human cue-based command-rejection benchmark with explicit Do Nothing labels and independent method-test participants. Confidence calibration and fault-risk suppression show useful preliminary results, but the primary recall-improvement hypothesis failed. No clinical safety or asynchronous-control claim. This is research software, not a medical device or clinical safety guarantee.
+v0.6.0 splits state and direction, adds causal onset-adaptive evidence and rare-class weighting, and introduces an independent longitudinal human ECoG movement/rest auxiliary test. The primary risk-constrained recall hypothesis remains unmet. This is research software, not a medical device or clinical safety guarantee.
+
+## v0.6.0 evidence — negative primary finding, informative external ablation
+
+At 1% calibration risk budget on previously evaluated Mosaic participants T12/T16/T17, hard-argmax baseline recall/error 11.68%/0.02455%; frozen adaptive 20.54%/0.07199%, so no-increased-error superiority failed. Direct threshold comparison 38.25%/0.57254%; two-stage fixed3 45.27%/0.50249%. Only 30 labelled rest windows, none identified by state argmax; rare direction errors remain. 81 simulated channel-corruption conditions: adaptive 16.02% recall/6.42% error, above risk cap.
+
+**New data:** AJILE12 NEMAR nm000358 v1.0.2, one human ECoG participant, five days (3 fit, 4 calibration, 5–7 holdout), explicit video Sleep/rest and left wrist movement. 320 locked selected clips, 576 scored test windows. At 1%, frozen adaptive rejects all, while predeclared fixed3 ablation recalls 18.06% (52 correct, no observed errors). This is binary movement/rest, not independent validation of two-stage directional intent or clinical safety; sleep/rest is coarse and the event sample is not continuous operation. No claim of superiority for adaptive. 
+
+- [Methods, results and replay](docs/v060-results.md)
+- [Frozen protocol](docs/v060-protocol.md)
+- [AJILE12 clip/metadata lock](benchmarks/ajile-v060-lock.json)
+- The protocol and replay commands reproduce the full results locally. Detailed derived experimental archives are retained outside the public repository pending explicit authorization.
 
 ## v0.5.0 evidence — negative primary finding
 
@@ -81,10 +92,11 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.3.0: zero-/few-shot cross-day adaptation with controlled calibration budgets. **Completed locally** (preliminary one-participant results, no clinical claims).
 - v0.4.0: channel failure detection, simulated corruption, cross-day robustness, external macaque dataset. **Completed locally; preliminary external replication passed, important limitations documented.**
 - v0.5.0: cue-based risk/coverage, calibration, error/recall, cross-date phase proxy and stress tests. **Completed benchmark; primary recall-improvement hypothesis failed.**
-- v0.6.0: address conservative rejection and onset evidence, improve risk-constrained recall, seek new independent longitudinal human data and paper-ready reproducibility.
+- v0.6.0: two-stage decoding, adaptive evidence, rare targets, new independent longitudinal ECoG movement/rest task. **Completed experiment; no-increased-risk hypothesis failed.**
+- Next: state-specific rare/hard negatives, onset evidence versus fixed-window ablations, trial-level risk and genuinely independent longitudinal direction-labelled data.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
