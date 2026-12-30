@@ -1,0 +1,45 @@
+{
+  "dandiset": "000953",
+  "version": "0.261228.1506",
+  "license": "CC-BY-4.0",
+  "kind": "macaque",
+  "selection": "All six held-out calibration assets, first date source; three later dates test; no official hidden evaluation.",
+  "assets": [
+    {
+      "asset_id": "62d4ac13-b645-4997-ab79-08d6432ff731",
+      "path": "sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-10-30-Run1_behavior+ecephys.nwb",
+      "size": 329103743,
+      "sha256": "7f3a2c34684e0bcf6ea69096d7218ca24486a27402e5f07b0dc5010921595e2d"
+    },
+    {
+      "asset_id": "737b51aa-a009-4ceb-b6a8-2d68a34b9909",
+      "path": "sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-10-30-Run2_behavior+ecephys.nwb",
+      "size": 307734686,
+      "sha256": "57e910fdab4f2834cdacf17b0f5888c972d1e2c75ab16c1059ae5723cd901490"
+    },
+    {
+      "asset_id": "f5d42e29-efe9-48ff-b0ae-ff1d0c2dc696",
+      "path": "sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-18-Run1_behavior+ecephys.nwb",
+      "size": 303915197,
+      "sha256": "1f7e27989f0a2ec58d3d8c4b3cadb482c136c647934514d91476e14d1658e25e"
+    },
+    {
+      "asset_id": "0395a19a-467f-4c7c-8fdb-c21893da3923",
+      "path": "sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-19-Run1_behavior+ecephys.nwb",
+      "size": 367545853,
+      "sha256": "d621a056947723d4ac50b70d0b8688f456f0a046ed2a97c15cd77962e142c83d"
+    },
+    {
+      "asset_id": "ca032164-b5ba-4dda-ab18-8bbc93a595b3",
+      "path": "sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-24-Run1_behavior+ecephys.nwb",
+      "size": 267286366,
+      "sha256": "0f8e3c6fc3afbecfc623626f19ee30c4a0f0008b475a4c0d06065d326d69ff7d"
+    },
+    {
+      "asset_id": "b173e285-c992-490d-a539-08c2843326a3",
+      "path": "sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-24-Run2_behavior+ecephys.nwb",
+      "size": 283710806,
+      "sha256": "b1d7fec18eaf36ac4ef327d82a7ab6d89e1db5eb9c5653b727b6390135cc15ba"
+    }
+  ]
+}

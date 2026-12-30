@@ -1,0 +1,41 @@
+{
+  "reason": "Insufficient public minival duration for 1000-bin prefix; exception before M2 target scoring. Replace all minival with all public held-out calibration assets, preserving selected algorithm and H1 development results.",
+  "initial_selection_sha256": "6f678699a18b213d481224636855a0430327930b823dd3846eb321ff8a53a50f",
+  "initial_seal": {
+    "neuroimplant/robust.py": "2b0cb9ee9d5d588c7019519a4bdc72c353e484af6f4bf14d9e87c9091baf9167",
+    "neuroimplant/h1_adapt.py": "7d1cc63416d8fd1fe6c84e318b74e82f91ff0a8a35ea31874fbfe78ee3d19acc",
+    "neuroimplant/m2_prepare.py": "e52fa3891d9c73af519a717fb010cbc8cc6f453fde6d04200fe56659377b0b3c",
+    "neuroimplant/h1_baseline.py": "44cf2ae3f9d8a4c30e689e127b2e172106ceb4e3dfff466a71d9bb36ace4c020",
+    "docs/v040-protocol.md": "c43f301fff091aa227ae630394f80990e4a444010370e9e1a10971ed188c9761",
+    "benchmarks/m2-v040-lock.json": "bfcf6cdafdcd6890f6cc38c6ca143715572c3c17007e516f9b07aabe256d382b",
+    "benchmarks/h1-v020-lock.json": "3796297fa8997d3a461364801b890ad05e160a9f6df98435b8c07d915a92a768",
+    "requirements-research.txt": "14bfc236519e0da455d59a0056b5a2121df987f13325e9a89054b727c8faa29e",
+    "h1_manifest_sha256": "7576bb4899bf79f6c69fea6f20795fc2630be592cd2d4d6cb8c26ac8fec3dddf"
+  },
+  "new_selection_sha256": "a5f3589d66b04bf19f3ea3349fbb8d96b9f26f1456cbb037a9ccadd7092e7387",
+  "new_seal": {
+    "neuroimplant/robust.py": "2b0cb9ee9d5d588c7019519a4bdc72c353e484af6f4bf14d9e87c9091baf9167",
+    "neuroimplant/h1_adapt.py": "7d1cc63416d8fd1fe6c84e318b74e82f91ff0a8a35ea31874fbfe78ee3d19acc",
+    "neuroimplant/m2_prepare.py": "4de4b61f993b3706326d46b79fd38936997848df3c1b2f571acb77f86db110f1",
+    "neuroimplant/h1_baseline.py": "44cf2ae3f9d8a4c30e689e127b2e172106ceb4e3dfff466a71d9bb36ace4c020",
+    "docs/v040-protocol.md": "42bb6eaa2496640f64497e22b661db1ca403192deaa7c177d5fa889c918ca1a3",
+    "benchmarks/m2-v040-lock.json": "18c7e9993d392d16fb2251058f8548488b47cb6d8a8245a27642d126fde12258",
+    "benchmarks/h1-v020-lock.json": "3796297fa8997d3a461364801b890ad05e160a9f6df98435b8c07d915a92a768",
+    "requirements-research.txt": "14bfc236519e0da455d59a0056b5a2121df987f13325e9a89054b727c8faa29e",
+    "h1_manifest_sha256": "7576bb4899bf79f6c69fea6f20795fc2630be592cd2d4d6cb8c26ac8fec3dddf"
+  },
+  "selected_unchanged": {
+    "window": 100,
+    "min_count": 4,
+    "ratio": 3,
+    "bad_weight": 0.15,
+    "clip": true
+  },
+  "initial_minival_day_bins": {
+    "2020-10-19": 302,
+    "2020-10-20": 233,
+    "2020-10-27": 282,
+    "2020-10-28": 194
+  },
+  "initial_external_r2": null
+}

@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.3.0 — chronological cross-day adaptation on real human H1 data**
+**v0.4.0 — channel quality monitoring and robust cross-day neural decoding**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.3.0 shows preliminary same-participant cross-day improvement in offline H1 data; independent validation and clinical safety have not been demonstrated. This is research software, not a medical device or clinical safety guarantee.
+v0.4.0 shows preliminary robustness to injected channel corruption on real H1 data and independent FALCON M2 macaque data; independent human validation and clinical safety have not been demonstrated. This is research software, not a medical device or clinical safety guarantee.
+
+## v0.4.0 evidence
+
+Using the H1-selected dynamic channel quality weighting plus clipping, across 36 simulated loss/noise/mixed/intermittent scenarios per date, independent M2 mean corrupted R² improved from -3.01767 (matched adapted ridge) to 0.10047 (static clip alone -0.16256), while clean R² went from 0.17802 to 0.18189 and passed the prespecified clean guard. H1 reused days also improved (-0.87685 to 0.07016, clean 0.11398 to 0.11519). The M2 dataset is real macaque intracortical activity, not an independent human dataset. The failures are injected into binned counts, not observed physical failures. Large R² improvements are mainly driven by strong synthetic noise; pure loss detection recall was only 42.14% in M2, and at 50% pure loss only one of three dates improved. No official leaderboard or clinical safety claim.
+
+- [v0.4.0 results and reproduction](docs/v040-results.md)
+- [Frozen protocol and duration amendment](docs/v040-protocol.md)
+- [Full development selection (gzip)](benchmarks/v040-selection.json.gz)
+- [Aggregate results](benchmarks/v040-summary.json) and [full results (gzip)](benchmarks/v040-final.json.gz)
+- [M2 checksum lock](benchmarks/m2-v040-lock.json) and [amendment audit](benchmarks/v040-amendment.json)
 
 ## v0.3.0 evidence
 
@@ -43,7 +53,7 @@ python -m neuroimplant.h1_prepare
 python -m unittest discover -s tests -v
 ```
 
-Only public labeled H1 files and the exact official reference commit are retrieved. SHA-256 hashes are checked before running; no raw recordings or human-trained models are committed. Public minival uses calibration normalization from the same day, so this is not zero-shot or a remote EvalAI test. The importer builds a day-separated manifest with train S0–S5, development S6–S9, reserved test S10–S12 and segment boundaries. For reproducing v0.3.0 use the frozen selection according to the results document; S10–S12 are now evaluated, not untouched. FALCON H1 is one-participant open-loop data, not evidence of generalization across people or safe closed-loop operation.
+The commands above retrieve only public labeled H1 files and the exact official reference commit. For v0.4 M2, see the v0.4 reproduction instructions. SHA-256 hashes are checked before running; no raw recordings or human-trained models are committed. Public minival uses calibration normalization from the same day, so this is not zero-shot or a remote EvalAI test. The importer builds a day-separated manifest with train S0–S5, development S6–S9, reserved test S10–S12 and segment boundaries. For reproducing v0.3.0 use the frozen selection according to the results document; S10–S12 are now evaluated, not untouched. FALCON H1 is one-participant open-loop data, not evidence of generalization across people or safe closed-loop operation.
 
 The earlier v0.1 synthetic pilot remains runnable for software checks:
 
@@ -59,7 +69,7 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.1.0: reproducible scaffold, synthetic tests.
 - v0.2.0: real H1 reference loader, pinned provenance, official public minival baseline, chronological split. **Completed locally** (official internal score mismatch documented).
 - v0.3.0: zero-/few-shot cross-day adaptation with controlled calibration budgets. **Completed locally** (preliminary one-participant results, no clinical claims).
-- v0.4.0: known/unknown channel failures, drift and robustness ablations.
+- v0.4.0: channel failure detection, simulated corruption, cross-day robustness, external macaque dataset. **Completed locally; preliminary external replication passed, important limitations documented.**
 - v0.5.0: risk-coverage, calibration, error/recall evidence and paired uncertainty.
 - v0.6.0: independent replication, official evaluator integration, paper-ready methods/results/limitations.
 
@@ -67,4 +77,4 @@ Research success is falsifiable evidence, not version count or a promise to beat
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954), CC BY 4.0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
