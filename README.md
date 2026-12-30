@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.6.0 — offline two-stage decoding and adaptive temporal evidence**
+**v0.7.0 — offline hard-negative learning and event-level risk**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,18 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.6.0 splits state and direction, adds causal onset-adaptive evidence and rare-class weighting, and introduces an independent longitudinal human ECoG movement/rest auxiliary test. The primary risk-constrained recall hypothesis remains unmet. This is research software, not a medical device or clinical safety guarantee.
+v0.7.0 separates rest, delay, non-target and target movement, compares hard-negative/prototype training and temporal accumulation, and adds joint window/trial error calibration and quality-aware rejection. The primary frozen hypothesis did not pass. Research-only, not a clinical device or safety guarantee.
+
+## v0.7.0 evidence — event-level risks and difficult negatives
+
+On 659 previously evaluated Mosaic trials (three subjects), v060 fixed3 at 1% window calibration risk had 50.69% event recall / 4.31% any-error event rate. Joint calibration reduced this to 29.86% / 0.483%. The frozen new hard-negative single-window model achieved 27.78% / 0.175% (no recall advantage over joint fixed3). Fixed3 ablation 33.33% / 0.416% is exploratory. Quality ablation reduced simulated corruption event errors 11.71% to 0.330% but recall 16.95% to 2.98%; clean recall also fell. Rest identification remained poor (0/30 correct state labels).
+
+**New AJILE12 participant:** four dates fit/calibration/two test, 288 verified clips, 144 held-out events including rest, annotated wrist motion and coarse nonreach activity. Frozen candidate event recall/error 6.25%/7.64%, fixed3 ablation 14.58%/2.78%; neither met primary guard. One additional participant qualified under metadata-only eligibility, not a new full directional-intent cohort. Do not infer clinical safety or natural base rate from sampled events.
+
+- [Methods, results and replay](docs/v070-results.md)
+- [Frozen protocol and metadata-only amendment](docs/v070-protocol.md)
+- [AJILE12 metadata/range hash lock](benchmarks/ajile-v070-lock.json)
+- Detailed derived experimental archives retained privately, no raw signal or trained models published.
 
 ## v0.6.0 evidence — negative primary finding, informative external ablation
 
@@ -93,7 +104,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.4.0: channel failure detection, simulated corruption, cross-day robustness, external macaque dataset. **Completed locally; preliminary external replication passed, important limitations documented.**
 - v0.5.0: cue-based risk/coverage, calibration, error/recall, cross-date phase proxy and stress tests. **Completed benchmark; primary recall-improvement hypothesis failed.**
 - v0.6.0: two-stage decoding, adaptive evidence, rare targets, new independent longitudinal ECoG movement/rest task. **Completed experiment; no-increased-risk hypothesis failed.**
-- Next: state-specific rare/hard negatives, onset evidence versus fixed-window ablations, trial-level risk and genuinely independent longitudinal direction-labelled data.
+- v0.7.0: four-state separation, hard negatives and prototypes, joint event risk, quality rejection and new longitudinal ECoG participant. **Completed benchmark; primary guard failed.**
+- Next: distinguish difficult non-target activities, quality thresholds with recall protection, longer calibration and new longitudinal direction-labelled data.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
