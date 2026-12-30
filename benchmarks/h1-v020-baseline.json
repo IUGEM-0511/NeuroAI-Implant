@@ -1,0 +1,435 @@
+{
+  "data_kind": "human",
+  "dandiset": "000954",
+  "version": "draft",
+  "reference_commit": "770c9b9597b8f58bf67b5a9ec6401ef705a2cb0f",
+  "data_bytes": 102258934,
+  "file_count": 40,
+  "channels": 176,
+  "output_dimensions": 7,
+  "bin_ms": 20,
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pynwb": "4.3.0",
+    "h5py": "3.16.0",
+    "hydra-core": "1.3.8"
+  },
+  "protocol": "public held-in minival local replay; S6-S9 exploratory new-day calibration; S10-S12 reserved",
+  "training": {
+    "calibration_files": 13,
+    "days": 6,
+    "train_bins_after_mask": 57088,
+    "internal_validation_bins_after_mask": 14004,
+    "internal_validation_uniform_avg_r2": 0.19139053534327224,
+    "best_alpha": 8858.667904100832
+  },
+  "upstream_readme_reference": {
+    "internal_validation_r2_approx": 0.26,
+    "held_in_minival_r2_approx": 0.195
+  },
+  "streaming_parity": {
+    "files_checked": 13,
+    "bins_per_file": 64,
+    "maximum_absolute_difference": 2.168404344971009e-18
+  },
+  "public_held_in_minival": {
+    "mean_r2": 0.19367813329305603,
+    "sd_r2": 0.040461155472452576,
+    "days": {
+      "S0": {
+        "r2_variance_weighted": 0.24931140349842146,
+        "eligible_bins": 3124,
+        "files": 2
+      },
+      "S1": {
+        "r2_variance_weighted": 0.21910801433985108,
+        "eligible_bins": 5176,
+        "files": 3
+      },
+      "S2": {
+        "r2_variance_weighted": 0.21502125113993825,
+        "eligible_bins": 2954,
+        "files": 2
+      },
+      "S3": {
+        "r2_variance_weighted": 0.13981484634157057,
+        "eligible_bins": 2987,
+        "files": 2
+      },
+      "S4": {
+        "r2_variance_weighted": 0.19720860339709292,
+        "eligible_bins": 3132,
+        "files": 2
+      },
+      "S5": {
+        "r2_variance_weighted": 0.14160468104146182,
+        "eligible_bins": 2952,
+        "files": 2
+      }
+    },
+    "eligible_bins": 20325
+  },
+  "exploratory_new_day_calibration": {
+    "mean_r2": -0.10460576679543916,
+    "sd_r2": 0.14564384666335792,
+    "days": {
+      "S6": {
+        "r2_variance_weighted": 0.03322949315035817,
+        "eligible_bins": 4663,
+        "files": 2
+      },
+      "S7": {
+        "r2_variance_weighted": -0.08322405203010785,
+        "eligible_bins": 4941,
+        "files": 2
+      },
+      "S8": {
+        "r2_variance_weighted": -0.021860071644230247,
+        "eligible_bins": 4707,
+        "files": 2
+      },
+      "S9": {
+        "r2_variance_weighted": -0.3465684366577767,
+        "eligible_bins": 4790,
+        "files": 2
+      }
+    },
+    "eligible_bins": 19101
+  },
+  "reserved_days": [
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "files": [
+    {
+      "split": "held_in_calib",
+      "tag": "S0_set_1",
+      "total_bins": 10819,
+      "eligible_bins": 10559,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S0_set_2",
+      "total_bins": 6456,
+      "eligible_bins": 6213,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S1_set_1",
+      "total_bins": 12233,
+      "eligible_bins": 11926,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S1_set_2",
+      "total_bins": 6786,
+      "eligible_bins": 6670,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S1_set_3",
+      "total_bins": 6505,
+      "eligible_bins": 6331,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S2_set_1",
+      "total_bins": 11646,
+      "eligible_bins": 11284,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S2_set_2",
+      "total_bins": 11732,
+      "eligible_bins": 11506,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S3_set_1",
+      "total_bins": 10071,
+      "eligible_bins": 9766,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S3_set_2",
+      "total_bins": 12267,
+      "eligible_bins": 11980,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S4_set_1",
+      "total_bins": 11951,
+      "eligible_bins": 11657,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S4_set_2",
+      "total_bins": 12022,
+      "eligible_bins": 11711,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S5_set_1",
+      "total_bins": 12078,
+      "eligible_bins": 11734,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_calib",
+      "tag": "S5_set_2",
+      "total_bins": 11425,
+      "eligible_bins": 11139,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S0_set_1",
+      "total_bins": 1503,
+      "eligible_bins": 1466,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S0_set_2",
+      "total_bins": 1714,
+      "eligible_bins": 1658,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S1_set_1",
+      "total_bins": 1691,
+      "eligible_bins": 1629,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S1_set_2",
+      "total_bins": 1831,
+      "eligible_bins": 1811,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S1_set_3",
+      "total_bins": 1761,
+      "eligible_bins": 1736,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S2_set_1",
+      "total_bins": 1530,
+      "eligible_bins": 1437,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S2_set_2",
+      "total_bins": 1536,
+      "eligible_bins": 1517,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S3_set_1",
+      "total_bins": 1547,
+      "eligible_bins": 1489,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S3_set_2",
+      "total_bins": 1530,
+      "eligible_bins": 1498,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S4_set_1",
+      "total_bins": 1583,
+      "eligible_bins": 1526,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S4_set_2",
+      "total_bins": 1657,
+      "eligible_bins": 1606,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S5_set_1",
+      "total_bins": 1517,
+      "eligible_bins": 1453,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_in_minival",
+      "tag": "S5_set_2",
+      "total_bins": 1520,
+      "eligible_bins": 1499,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S6_set_1",
+      "total_bins": 2376,
+      "eligible_bins": 2313,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S6_set_2",
+      "total_bins": 2408,
+      "eligible_bins": 2350,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S7_set_1",
+      "total_bins": 2454,
+      "eligible_bins": 2387,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S7_set_2",
+      "total_bins": 2647,
+      "eligible_bins": 2554,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S8_set_1",
+      "total_bins": 2469,
+      "eligible_bins": 2418,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S8_set_2",
+      "total_bins": 2347,
+      "eligible_bins": 2289,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S9_set_1",
+      "total_bins": 2406,
+      "eligible_bins": 2349,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S9_set_2",
+      "total_bins": 2496,
+      "eligible_bins": 2441,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S10_set_1",
+      "total_bins": 2369,
+      "eligible_bins": 2299,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S10_set_2",
+      "total_bins": 2303,
+      "eligible_bins": 2263,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S11_set_1",
+      "total_bins": 2470,
+      "eligible_bins": 2391,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S11_set_2",
+      "total_bins": 2442,
+      "eligible_bins": 2389,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S12_set_1",
+      "total_bins": 2713,
+      "eligible_bins": 2631,
+      "channels": 176,
+      "outputs": 7
+    },
+    {
+      "split": "held_out_calib",
+      "tag": "S12_set_2",
+      "total_bins": 2590,
+      "eligible_bins": 2539,
+      "channels": 176,
+      "outputs": 7
+    }
+  ],
+  "limitations": [
+    "Not an EvalAI result; public minival on familiar recording days.",
+    "New-day scores use public calibration recordings, not official held-out eval.",
+    "Single participant, open-loop attempted movement; no safety or clinical efficacy claim.",
+    "The upstream demo concatenates training files before filtering and uses default GridSearchCV; do not treat internal split as day-independent."
+  ]
+}

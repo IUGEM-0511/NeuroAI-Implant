@@ -1,0 +1,377 @@
+{
+  "dandiset": "000954",
+  "version": "draft",
+  "retrieved_utc": "2026-12-30",
+  "license": "CC-BY-4.0",
+  "reference_commit": "770c9b9597b8f58bf67b5a9ec6401ef705a2cb0f",
+  "reference_license": "MIT",
+  "assets": [
+    {
+      "asset_id": "dd1bdcf3-5430-4037-ad4a-1727004d38d2",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250101T111740.nwb",
+      "size": 5158319,
+      "modified": "2026-12-28T15:06:46.287321Z",
+      "blob": "bf99691b-d6bb-4db8-a7f2-98e46ac46934",
+      "sha256": "f8af652a31228f08b26ff8a7ecfd2a6bd05a345e368da8c98be649229f80adb2"
+    },
+    {
+      "asset_id": "782b6fad-2679-4174-a88f-ad58589fe283",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250101T112404.nwb",
+      "size": 3090448,
+      "modified": "2026-12-28T15:06:46.296013Z",
+      "blob": "31b618a9-fc51-4277-b263-52d2d40a8297",
+      "sha256": "b946c4cf49f00c2ea8f0051481765ed090294e3e1e5a035cc5716ad93aa052b2"
+    },
+    {
+      "asset_id": "e40a2eca-883d-4c80-81e3-4203a49506b5",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250108T110520.nwb",
+      "size": 5801669,
+      "modified": "2026-12-28T15:06:46.331311Z",
+      "blob": "d35574eb-dfab-4491-a51c-dc2aea2629dc",
+      "sha256": "8a09f6ead8a44776d2cee62850ff489bd16b1323799c986cad070dad784a2b83"
+    },
+    {
+      "asset_id": "98f1e471-ad68-4006-b090-9a3e347852e6",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250108T111022.nwb",
+      "size": 3308274,
+      "modified": "2026-12-28T15:06:46.308187Z",
+      "blob": "2a6c5375-ed0d-4d27-bf34-f6cc07f3d88a",
+      "sha256": "9398f27c6164e84a379c4a0b8d40d8acf642659c175b9411d4573147881c0e68"
+    },
+    {
+      "asset_id": "31a4259f-a8fa-47fc-bc31-4c88dfdd10e1",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250108T111455.nwb",
+      "size": 3151141,
+      "modified": "2026-12-28T15:06:46.315797Z",
+      "blob": "06822e81-78a2-489b-8385-98ed313a0bc1",
+      "sha256": "3a093dd558a7c5b3dbb38eaa1bb1699742a4b865066a336e65c5fe3abdfdd861"
+    },
+    {
+      "asset_id": "bd4c010b-bf13-4e4b-8149-964b99b51ba4",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250113T120811.nwb",
+      "size": 5853252,
+      "modified": "2026-12-28T15:06:46.338832Z",
+      "blob": "0eee8645-4c7a-489b-9a6e-68821db8e88c",
+      "sha256": "477410e16b8c1ccfcb3caba9403169ec21ab8bee35c4846376bae781003c5f92"
+    },
+    {
+      "asset_id": "6ffa00d8-b1b0-44b7-98d2-e3ddf3751c13",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250113T121303.nwb",
+      "size": 5567825,
+      "modified": "2026-12-28T15:06:46.346433Z",
+      "blob": "bb35aeab-019f-4d4f-9dff-e2972098d6dc",
+      "sha256": "29d01954747e028dc8b91f82ece28ef11b95a1a33ab3a57e55eb5f967706419f"
+    },
+    {
+      "asset_id": "9a95d428-053c-42ba-afae-da03791b7127",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250115T110633.nwb",
+      "size": 5944811,
+      "modified": "2026-12-28T15:06:46.354318Z",
+      "blob": "1bf1729c-0475-426e-9e48-0525912aab92",
+      "sha256": "ed0760aaa946e42f8ad812d3aef7f5faf66b21b5f2804aa77574c7f7ee853451"
+    },
+    {
+      "asset_id": "46938dff-771b-4b57-b0f7-cedb6cf2fdc6",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250115T111328.nwb",
+      "size": 6858862,
+      "modified": "2026-12-28T15:06:46.362181Z",
+      "blob": "fbd76ddc-e2ad-4454-a01b-f1a614dea300",
+      "sha256": "022956ab01c8cb645e19327ba3457f2a065b30dd402bb4541e51c684d6a46e20"
+    },
+    {
+      "asset_id": "c389e73f-f5cf-4cc8-93bf-6972d4333a97",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250119T113543.nwb",
+      "size": 6153697,
+      "modified": "2026-12-28T15:06:46.370180Z",
+      "blob": "20ab14a5-2d33-49e3-a908-b308e16fc006",
+      "sha256": "f176ad4e1221843a94b67f87e0676bbcb83b7b1f5e49a58b2ae1d85b30e445d6"
+    },
+    {
+      "asset_id": "02f569e8-7a26-4101-9eda-2b54b47bfab8",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250119T114045.nwb",
+      "size": 5997093,
+      "modified": "2026-12-28T15:06:46.377864Z",
+      "blob": "050d2356-e146-46ef-8023-d24420dcdf12",
+      "sha256": "a9548924522750f6217409a9797b37389d22c9a0fe3ef145b87343192ff7d6ac"
+    },
+    {
+      "asset_id": "18389588-85a6-4df8-a99b-48e3cfc9c9d8",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250120T115044.nwb",
+      "size": 6725140,
+      "modified": "2026-12-28T15:06:46.407935Z",
+      "blob": "987022bb-a04b-4477-9ac7-ba1830ae020f",
+      "sha256": "34e0f0d229942516aec6148d2deaf0bbeabda3d10b86cd889fedf0563366c084"
+    },
+    {
+      "asset_id": "04e815ce-b86e-43f2-891f-9bba135857ca",
+      "path": "sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250120T115537.nwb",
+      "size": 6144273,
+      "modified": "2026-12-28T15:06:46.400730Z",
+      "blob": "60b7dd8f-5ca5-4184-9d80-eb1f391b97c6",
+      "sha256": "df0ba7830d01e82b716d7a1eaac0b0400ebc84e8cbf0c9e2e047437a31c43e70"
+    },
+    {
+      "asset_id": "6e45be2c-12b9-43ee-b945-9426f7349eb2",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250101T111740.nwb",
+      "size": 925980,
+      "modified": "2026-12-28T15:06:46.392974Z",
+      "blob": "43a68409-e847-42ac-a33d-78cd098a9d49",
+      "sha256": "a95585515b1a12a61603fb3170843351d2fb6551ba6e0456c483570b085e68f3"
+    },
+    {
+      "asset_id": "3ccec807-0955-453d-a982-54c1beb8bf69",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250101T112404.nwb",
+      "size": 1015480,
+      "modified": "2026-12-28T15:06:46.385512Z",
+      "blob": "cce242f6-fb62-4ad2-8fca-2fdbc9f18276",
+      "sha256": "e3177a65ffad2d5472c05737e6ff71ef98879bfb744c55608bda18afb11efe60"
+    },
+    {
+      "asset_id": "1f52eef5-de31-444c-bd30-10ce9b1143dd",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250108T110520.nwb",
+      "size": 1024284,
+      "modified": "2026-12-28T15:06:46.415067Z",
+      "blob": "2d821d2e-38b7-405a-af54-d880013b6278",
+      "sha256": "99fb1997035c4f9b0dd0a97be093042f9b7cf10af55cb2a3dc83eea7e35b4d0e"
+    },
+    {
+      "asset_id": "cafc683b-91d3-46e1-b981-352361907a11",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250108T111022.nwb",
+      "size": 1067820,
+      "modified": "2026-12-28T15:06:46.444859Z",
+      "blob": "6cce2be3-9ca8-4969-955d-2001c6288f7b",
+      "sha256": "0831e7fb7f262faabc1520237bf8dfeea47dd02211642fac75c5257a24d5bc3f"
+    },
+    {
+      "asset_id": "f860bec0-c9ad-460c-8e9d-9b1f008c1dcc",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250108T111455.nwb",
+      "size": 1019604,
+      "modified": "2026-12-28T15:06:46.422645Z",
+      "blob": "6414b6d0-0dbe-42d9-8d5d-33e9412912c4",
+      "sha256": "052423d5963899ebfc669d56ada6bc7ab4c060f023616a870c804c1b24f1418e"
+    },
+    {
+      "asset_id": "145b08bd-460c-4e35-adfd-393ae4da898b",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250113T120811.nwb",
+      "size": 984848,
+      "modified": "2026-12-28T15:06:46.430205Z",
+      "blob": "3100334e-bc71-4db4-b06a-7fc3954623f8",
+      "sha256": "8fcaf8bf0030556ccccd1ff8133b45728409b4972ab8fcf0f554b9ad8befc41e"
+    },
+    {
+      "asset_id": "8a67178b-b652-47f1-82e1-e23d76fad874",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250113T121303.nwb",
+      "size": 922184,
+      "modified": "2026-12-28T15:06:46.437412Z",
+      "blob": "2a0157d5-75e0-45f0-925e-990bf99ef85d",
+      "sha256": "8842d94cda42a92e71fb6d611cb97534263887441458086261110f9c3f363b5a"
+    },
+    {
+      "asset_id": "fe6a8fe2-2f88-43aa-9f72-e703346e179d",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250115T110633.nwb",
+      "size": 1106836,
+      "modified": "2026-12-28T15:06:46.452379Z",
+      "blob": "05f2c053-4b80-48a3-a6e4-b8a4a0230d22",
+      "sha256": "d4616e5bca7d1b4581bfca0796e7a6b2c0fc1d2f2b0f1b24171d63818922fec7"
+    },
+    {
+      "asset_id": "a1c3a7d5-07d1-4c24-9f92-bf316e507687",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250115T111328.nwb",
+      "size": 1111248,
+      "modified": "2026-12-28T15:06:46.460202Z",
+      "blob": "7375a959-d886-40c5-b0c7-69768d42ff7f",
+      "sha256": "dd320a6352e312cdbd89eed3a0a8f0729b49c5c6f24101fd00d3fc334d91671c"
+    },
+    {
+      "asset_id": "06c7a3c7-ea46-4083-a146-2b96f0b22629",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250119T113543.nwb",
+      "size": 1067268,
+      "modified": "2026-12-28T15:06:46.482717Z",
+      "blob": "c2fcbb10-ea05-4c37-b9c7-4de74d67f243",
+      "sha256": "5c5ce0f17fdacfb89d0361eec46bc00ef8472fb8bd1018a124fe28ae8ab8fb54"
+    },
+    {
+      "asset_id": "2136f538-f47e-4c73-9505-46ca77cd1a62",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250119T114045.nwb",
+      "size": 1021356,
+      "modified": "2026-12-28T15:06:46.467719Z",
+      "blob": "60a7a490-2b70-4950-9013-10058d41bdc5",
+      "sha256": "da99134321f3fbd0702791cc76deb46e468260fa24568bc297fb7ba7b7c7ee2e"
+    },
+    {
+      "asset_id": "3698950f-dec6-4f97-9c3f-f34987c0f15e",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250120T115044.nwb",
+      "size": 1109660,
+      "modified": "2026-12-28T15:06:46.475215Z",
+      "blob": "2d866c1d-6905-4214-ab82-81cda409a79d",
+      "sha256": "9b4420f19793bcbe8ed2bb242e1fdc55e223dc20ad6c8c5ed49a4a61fbb11dc4"
+    },
+    {
+      "asset_id": "22fa4b8e-75f0-4449-a2b3-cbdc36f5d574",
+      "path": "sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250120T115537.nwb",
+      "size": 1044752,
+      "modified": "2026-12-28T15:06:46.490233Z",
+      "blob": "9c369fa5-1b24-4986-b50a-c2a295d0952d",
+      "sha256": "666047a942c82919bbb6b7bb6dda6c7222091c2051cbe12213b1a493610ae179"
+    },
+    {
+      "asset_id": "dbec5a3f-46a3-4c8d-bb88-6e8546b0c729",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250126T113454.nwb",
+      "size": 1472872,
+      "modified": "2026-12-28T15:06:46.497863Z",
+      "blob": "bb52b157-1c3c-4709-9732-631d1ca73e84",
+      "sha256": "6fcdb0441ee732bf0b7ac633312b8feac426e5d461218b30b99ac8de6477d553"
+    },
+    {
+      "asset_id": "bf00d112-80aa-475c-80bd-4ba1e510708a",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250126T114029.nwb",
+      "size": 1431320,
+      "modified": "2026-12-28T15:06:46.505987Z",
+      "blob": "7cc1ae34-4c4a-411e-b8a9-b9b5659a5683",
+      "sha256": "82a75e51605598fbb81997c2f0c2847ee22c0b578c8a4029401bbc02422e5946"
+    },
+    {
+      "asset_id": "95beef44-4bab-496e-bbbf-e1375127d6b1",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250127T120333.nwb",
+      "size": 1505958,
+      "modified": "2026-12-28T15:06:46.521401Z",
+      "blob": "656e1686-ea84-4f89-b02a-cab91119bd72",
+      "sha256": "c0f2c2bf9589ef138e3cb5aa96b123d7146db6ab994d9a228f17824a9a900068"
+    },
+    {
+      "asset_id": "a28ab2e2-f7ac-4da5-ad8a-2ce287565fec",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250127T120826.nwb",
+      "size": 1415291,
+      "modified": "2026-12-28T15:06:46.513767Z",
+      "blob": "c3cdba7f-0dd5-4ffb-b3a6-0bc5c7f732e6",
+      "sha256": "e6f5c4763776eca2a8a807cbfa45219e1492915151d54f531cc13d1884ceff92"
+    },
+    {
+      "asset_id": "7b3de668-4f40-4af0-bf1f-4e9a2282e4ea",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250129T112555.nwb",
+      "size": 1351985,
+      "modified": "2026-12-28T15:06:46.530478Z",
+      "blob": "fbb0c290-70fc-4e77-af2a-27f836ddc957",
+      "sha256": "e8b7c769b6b5296273cece03b1a2ad57d1ff166f5b9875acce46345912838109"
+    },
+    {
+      "asset_id": "54420259-4d3e-4e57-828e-a3e7f51ab76f",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250129T113059.nwb",
+      "size": 1254631,
+      "modified": "2026-12-28T15:06:46.538188Z",
+      "blob": "730fd528-945d-4281-8b5b-46353a4f5185",
+      "sha256": "f8eb0cdcd5105448411028b348de89c899e9598898667161356a5fd3103600a5"
+    },
+    {
+      "asset_id": "1105af5f-f06d-4b03-b03d-e843dc7277cd",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250202T113958.nwb",
+      "size": 1381886,
+      "modified": "2026-12-28T15:06:46.545720Z",
+      "blob": "09e3a9c8-66cd-496a-bf35-4cdc617bc6ab",
+      "sha256": "eb76704aa5828f91e500879e912b4a22f65ec80a1a1fa6eea2ab0af0260f9560"
+    },
+    {
+      "asset_id": "875e087c-3d29-4802-a5a7-02638a10af4e",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250202T114452.nwb",
+      "size": 1271944,
+      "modified": "2026-12-28T15:06:46.553398Z",
+      "blob": "e4ebceb5-7b3d-4183-bf17-482c6cea01b8",
+      "sha256": "07aec96a8acdb6e9c89e724f9a9ed7ffb9fafec4bc8d331be59dc7770e6c27b0"
+    },
+    {
+      "asset_id": "2a503f2f-834c-43eb-b7ae-237f83f88aa2",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250203T113515.nwb",
+      "size": 1206269,
+      "modified": "2026-12-28T15:06:46.560814Z",
+      "blob": "910218f0-8dda-4bdb-9378-cd4fa0108233",
+      "sha256": "354813371b8d6d8ea933a15895570646c62406ee31e705a881b57758da0d2d51"
+    },
+    {
+      "asset_id": "1fb172b5-f508-44a3-9b3d-875f1502797d",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250203T114018.nwb",
+      "size": 1172811,
+      "modified": "2026-12-28T15:06:46.575628Z",
+      "blob": "31008dab-25e1-4b92-aefd-f8af566eb217",
+      "sha256": "745d0b9ec3487f6f68d85e826215574cf7f133314c54e3a7485e0022492fd4ef"
+    },
+    {
+      "asset_id": "7fe0bd9e-f20f-4f03-8e53-e503a1bcbd39",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250206T112219.nwb",
+      "size": 1363294,
+      "modified": "2026-12-28T15:06:46.568271Z",
+      "blob": "8adefa4d-e466-48e2-ab6f-363fefce8074",
+      "sha256": "ab254456922d99b54237f9634c1985e8f59900f94befc6c8f31f426cbba9e3ea"
+    },
+    {
+      "asset_id": "9bdc2778-3598-47a9-99d9-39900245c5f4",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250206T112712.nwb",
+      "size": 1360362,
+      "modified": "2026-12-28T15:06:46.582906Z",
+      "blob": "1d62399a-415d-457b-9b1d-60660973584a",
+      "sha256": "94b2341973c2bdfacdd8e791883ceb0914600ccb4d7e280758a358072b4018ef"
+    },
+    {
+      "asset_id": "f2407a64-cde7-4bf5-92df-31837ecf3a5e",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250209T111826.nwb",
+      "size": 1509485,
+      "modified": "2026-12-28T15:06:46.590777Z",
+      "blob": "00295589-c586-464e-bb3f-8b9873c00f92",
+      "sha256": "301d6bd105c3e86f25d95557693dd38bbb39a8341e358087cdcfb4d3342eb761"
+    },
+    {
+      "asset_id": "de27f0a5-3f49-4faa-970f-c8a5b59d6dc7",
+      "path": "sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250209T112327.nwb",
+      "size": 1384702,
+      "modified": "2026-12-28T15:06:46.598463Z",
+      "blob": "8d564414-ba6f-49e9-b572-a391cf88e2f6",
+      "sha256": "48acb759e00a07615b4a7929d58637e625af6b5cefd423a7f6be5e179d4ac937"
+    }
+  ],
+  "reference_files": [
+    {
+      "path": "decoder_demos/sklearn_decoder.py",
+      "size": 14040,
+      "sha256": "3f139a1c3fb00b0a631ecb22e36904411cc8e9101e0cf6e32fb125c43458faf0"
+    },
+    {
+      "path": "decoder_demos/filtering.py",
+      "size": 8568,
+      "sha256": "abe3fbda1783a9ef22e5b337ef74b8998de695f6d4ddb52cd1f201d24affdebd"
+    },
+    {
+      "path": "decoder_demos/decoding_utils.py",
+      "size": 3463,
+      "sha256": "ab0faeb252db26e284788141951731c229fed401a7e43109135a61dc8564b6aa"
+    },
+    {
+      "path": "falcon_challenge/config.py",
+      "size": 5262,
+      "sha256": "3565e4449b7fc1f55a57e7c202083bfc6094ba55e37df2956851b7865a1c6ca9"
+    },
+    {
+      "path": "falcon_challenge/dataloaders.py",
+      "size": 10690,
+      "sha256": "7638d839ec2085c7dde71ec9ca9676cbf1256c79fdcb327c4ac6487bfe5c9b05"
+    },
+    {
+      "path": "falcon_challenge/interface.py",
+      "size": 2627,
+      "sha256": "781dae89351d2c5e5914c8c9b47654254edd4f5a308a3bda85b4d91a755063e6"
+    },
+    {
+      "path": "falcon_challenge/evaluator.py",
+      "size": 37818,
+      "sha256": "2b848f84ef620eac82ce53d331d03727d9ae4ea9a5f2e5edb6e6557537ce4418"
+    },
+    {
+      "path": "README.md",
+      "size": 7401,
+      "sha256": "92af41204716e4961f9c028c9e7c7bf178a009fed35fe25010446c87991c474a"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1070,
+      "sha256": "c7e65defeceb6fe50d698299831394a783f507519bd8d209978cf3e2c8eed59b"
+    }
+  ]
+}
