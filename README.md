@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.2.0 — real human intracortical data, public FALCON H1 baseline replay**
+**v0.3.0 — chronological cross-day adaptation on real human H1 data**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,18 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-No hypothesis has yet been demonstrated by a new model on real human data. This is research software, not a medical device or clinical safety guarantee.
+v0.3.0 shows preliminary same-participant cross-day improvement in offline H1 data; independent validation and clinical safety have not been demonstrated. This is research software, not a medical device or clinical safety guarantee.
+
+## v0.3.0 evidence
+
+Source S0–S5, development S6–S9, final held-out S10–S12. At the prespecified 30 s calibration budget the selected source-prior transfer ridge improved mean day R² from 0.08650 to 0.10178 (+0.01528; 3/3 days). Unsupervised alignment improved mean to 0.09098 (2/3 days); 2 s transfer worsened all three, an important negative result. A descriptive source-window drift score flagged all target days. This is a local one-participant holdout, not an official leaderboard result or a clinical safety finding.
+
+- [v0.3.0 results](docs/h1-v030-results.md)
+- [Prospective v0.3.0 protocol](docs/h1-v030-protocol.md)
+- [Full frozen development selection (gzip)](benchmarks/h1-v030-selection.json.gz)
+- [Final aggregate results](benchmarks/h1-v030-final.json)
+
+The reserved days have now been evaluated; future independent confirmation requires new held-out data.
 
 ## v0.2.0 evidence
 
@@ -32,7 +43,7 @@ python -m neuroimplant.h1_prepare
 python -m unittest discover -s tests -v
 ```
 
-Only public labeled H1 files and the exact official reference commit are retrieved. SHA-256 hashes are checked before running; no raw recordings or human-trained models are committed. Public minival uses calibration normalization from the same day, so this is not zero-shot or a remote EvalAI test. The importer builds a day-separated manifest with train S0–S5, development S6–S9, reserved test S10–S12 and segment boundaries. Do not tune on reserved days. FALCON H1 is one-participant open-loop data, not evidence of generalization across people or safe closed-loop operation.
+Only public labeled H1 files and the exact official reference commit are retrieved. SHA-256 hashes are checked before running; no raw recordings or human-trained models are committed. Public minival uses calibration normalization from the same day, so this is not zero-shot or a remote EvalAI test. The importer builds a day-separated manifest with train S0–S5, development S6–S9, reserved test S10–S12 and segment boundaries. For reproducing v0.3.0 use the frozen selection according to the results document; S10–S12 are now evaluated, not untouched. FALCON H1 is one-participant open-loop data, not evidence of generalization across people or safe closed-loop operation.
 
 The earlier v0.1 synthetic pilot remains runnable for software checks:
 
@@ -47,7 +58,7 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 
 - v0.1.0: reproducible scaffold, synthetic tests.
 - v0.2.0: real H1 reference loader, pinned provenance, official public minival baseline, chronological split. **Completed locally** (official internal score mismatch documented).
-- v0.3.0: zero-/few-shot cross-day adaptation with controlled calibration budgets.
+- v0.3.0: zero-/few-shot cross-day adaptation with controlled calibration budgets. **Completed locally** (preliminary one-participant results, no clinical claims).
 - v0.4.0: known/unknown channel failures, drift and robustness ablations.
 - v0.5.0: risk-coverage, calibration, error/recall evidence and paired uncertainty.
 - v0.6.0: independent replication, official evaluator integration, paper-ready methods/results/limitations.

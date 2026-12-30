@@ -1,0 +1,1335 @@
+{
+  "phase": "frozen_final_local_holdout",
+  "selection_sha256": "41f49fc94dd3769bb05e92069faeabb2b763581a350971c4fbff7ff29ee8bc51",
+  "seal": {
+    "manifest_sha256": "7576bb4899bf79f6c69fea6f20795fc2630be592cd2d4d6cb8c26ac8fec3dddf",
+    "code_sha256": "7d1cc63416d8fd1fe6c84e318b74e82f91ff0a8a35ea31874fbfe78ee3d19acc",
+    "protocol_sha256": "76eacf91b36ba9a11114ac2e91998f2334d5c3a756ea4390ca1548df2585acf2",
+    "data_lock_sha256": "3796297fa8997d3a461364801b890ad05e160a9f6df98435b8c07d915a92a768",
+    "budgets_seconds": [
+      0,
+      2,
+      5,
+      10,
+      20,
+      30
+    ],
+    "matched_suffix_start_bin": 1500
+  },
+  "source_alpha": 1.0,
+  "test_days": [
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "budgets": {
+    "0": {
+      "frozen": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 0,
+            "eligible_calibration_bins": 0,
+            "labels_used": 0,
+            "drift_score": null,
+            "drift_flag": false,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 0,
+            "eligible_calibration_bins": 0,
+            "labels_used": 0,
+            "drift_score": null,
+            "drift_flag": false,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 0,
+            "eligible_calibration_bins": 0,
+            "labels_used": 0,
+            "drift_score": null,
+            "drift_flag": false,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      },
+      "overall": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 0,
+            "eligible_calibration_bins": 0,
+            "labels_used": 0,
+            "drift_score": null,
+            "drift_flag": false,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 0,
+            "eligible_calibration_bins": 0,
+            "labels_used": 0,
+            "drift_score": null,
+            "drift_flag": false,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 0,
+            "eligible_calibration_bins": 0,
+            "labels_used": 0,
+            "drift_score": null,
+            "drift_flag": false,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      }
+    },
+    "2": {
+      "unsupervised": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.04908015065145011,
+        "sd_r2": 0.034520683556863156,
+        "days": {
+          "S10": {
+            "r2": 0.05938044977147858,
+            "scored_bins": 3091,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 86,
+            "labels_used": 0,
+            "drift_score": 2.0779682103436654,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.0026027187179470702,
+            "scored_bins": 3350,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 91,
+            "labels_used": 0,
+            "drift_score": 1.9289307398778786,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.0852572834649247,
+            "scored_bins": 3742,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 82,
+            "labels_used": 0,
+            "drift_score": 2.165330591858094,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.03420406286284723,
+          "S11": -0.08164064435034786,
+          "S12": 0.003578523349199475
+        },
+        "mean_delta_vs_frozen": -0.03742206128799854,
+        "days_better_than_frozen": 1
+      },
+      "transfer": {
+        "config": {
+          "family": "transfer",
+          "lam": 10.0,
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.04635696610058478,
+        "sd_r2": 0.028119262176718465,
+        "days": {
+          "S10": {
+            "r2": 0.04560837155733625,
+            "scored_bins": 3091,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 86,
+            "labels_used": 86,
+            "drift_score": 2.0779682103436654,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.012298443814381551,
+            "scored_bins": 3350,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 91,
+            "labels_used": 91,
+            "drift_score": 1.9289307398778786,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08116408293003656,
+            "scored_bins": 3742,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 82,
+            "labels_used": 82,
+            "drift_score": 2.165330591858094,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.04797614107698956,
+          "S11": -0.07194491925391337,
+          "S12": -0.0005146771856886639
+        },
+        "mean_delta_vs_frozen": -0.04014524583886387,
+        "days_better_than_frozen": 0
+      },
+      "frozen": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 86,
+            "labels_used": 0,
+            "drift_score": 2.0779682103436654,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 91,
+            "labels_used": 0,
+            "drift_score": 1.9289307398778786,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 82,
+            "labels_used": 0,
+            "drift_score": 2.165330591858094,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      },
+      "local": {
+        "config": {
+          "family": "local",
+          "mode": "frozen",
+          "lam": 10.0
+        },
+        "mean_r2": -0.05150081870348197,
+        "sd_r2": 0.050163699889188285,
+        "days": {
+          "S10": {
+            "r2": -0.021401982173204995,
+            "scored_bins": 3091,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 86,
+            "labels_used": 86,
+            "drift_score": 2.0779682103436654,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": -0.010916252664945319,
+            "scored_bins": 3350,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 91,
+            "labels_used": 91,
+            "drift_score": 1.9289307398778786,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": -0.1221842212722956,
+            "scored_bins": 3742,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 82,
+            "labels_used": 82,
+            "drift_score": 2.165330591858094,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.1149864948075308,
+          "S11": -0.09515961573324025,
+          "S12": -0.20386298138802084
+        },
+        "mean_delta_vs_frozen": -0.13800303064293062,
+        "days_better_than_frozen": 0
+      },
+      "overall": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.04908015065145011,
+        "sd_r2": 0.034520683556863156,
+        "days": {
+          "S10": {
+            "r2": 0.05938044977147858,
+            "scored_bins": 3091,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 86,
+            "labels_used": 0,
+            "drift_score": 2.0779682103436654,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.0026027187179470702,
+            "scored_bins": 3350,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 91,
+            "labels_used": 0,
+            "drift_score": 1.9289307398778786,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.0852572834649247,
+            "scored_bins": 3742,
+            "prefix_bins": 100,
+            "eligible_calibration_bins": 82,
+            "labels_used": 0,
+            "drift_score": 2.165330591858094,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.03420406286284723,
+          "S11": -0.08164064435034786,
+          "S12": 0.003578523349199475
+        },
+        "mean_delta_vs_frozen": -0.03742206128799854,
+        "days_better_than_frozen": 1
+      }
+    },
+    "5": {
+      "unsupervised": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.09200369112821227,
+        "sd_r2": 0.00884711988228462,
+        "days": {
+          "S10": {
+            "r2": 0.10180832201786076,
+            "scored_bins": 3091,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 236,
+            "labels_used": 0,
+            "drift_score": 1.8173309838850344,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08037016441381799,
+            "scored_bins": 3350,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 211,
+            "labels_used": 0,
+            "drift_score": 1.5995629391589443,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.09383258695295807,
+            "scored_bins": 3742,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 232,
+            "labels_used": 0,
+            "drift_score": 1.9418928683686236,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.008223809383534952,
+          "S11": -0.0038731986544769392,
+          "S12": 0.012153826837232845
+        },
+        "mean_delta_vs_frozen": 0.005501479188763619,
+        "days_better_than_frozen": 2
+      },
+      "transfer": {
+        "config": {
+          "family": "transfer",
+          "lam": 10.0,
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.09652136573674401,
+        "sd_r2": 0.004375288980944377,
+        "days": {
+          "S10": {
+            "r2": 0.09908280761609858,
+            "scored_bins": 3091,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 236,
+            "labels_used": 236,
+            "drift_score": 1.8173309838850344,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.10011855337802399,
+            "scored_bins": 3350,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 211,
+            "labels_used": 211,
+            "drift_score": 1.5995629391589443,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.09036273621610949,
+            "scored_bins": 3742,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 232,
+            "labels_used": 232,
+            "drift_score": 1.9418928683686236,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.005498294981772775,
+          "S11": 0.01587519030972906,
+          "S12": 0.008683976100384266
+        },
+        "mean_delta_vs_frozen": 0.010019153797295366,
+        "days_better_than_frozen": 3
+      },
+      "frozen": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 236,
+            "labels_used": 0,
+            "drift_score": 1.8173309838850344,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 211,
+            "labels_used": 0,
+            "drift_score": 1.5995629391589443,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 232,
+            "labels_used": 0,
+            "drift_score": 1.9418928683686236,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      },
+      "local": {
+        "config": {
+          "family": "local",
+          "mode": "frozen",
+          "lam": 10.0
+        },
+        "mean_r2": -0.019960975884489997,
+        "sd_r2": 0.006909737048324487,
+        "days": {
+          "S10": {
+            "r2": -0.029726953049753372,
+            "scored_bins": 3091,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 236,
+            "labels_used": 236,
+            "drift_score": 1.8173309838850344,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": -0.01478478665187996,
+            "scored_bins": 3350,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 211,
+            "labels_used": 211,
+            "drift_score": 1.5995629391589443,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": -0.015371187951836658,
+            "scored_bins": 3742,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 232,
+            "labels_used": 232,
+            "drift_score": 1.9418928683686236,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.12331146568407918,
+          "S11": -0.09902814972017489,
+          "S12": -0.09704994806756188
+        },
+        "mean_delta_vs_frozen": -0.10646318782393865,
+        "days_better_than_frozen": 0
+      },
+      "overall": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.09200369112821227,
+        "sd_r2": 0.00884711988228462,
+        "days": {
+          "S10": {
+            "r2": 0.10180832201786076,
+            "scored_bins": 3091,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 236,
+            "labels_used": 0,
+            "drift_score": 1.8173309838850344,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08037016441381799,
+            "scored_bins": 3350,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 211,
+            "labels_used": 0,
+            "drift_score": 1.5995629391589443,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.09383258695295807,
+            "scored_bins": 3742,
+            "prefix_bins": 250,
+            "eligible_calibration_bins": 232,
+            "labels_used": 0,
+            "drift_score": 1.9418928683686236,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.008223809383534952,
+          "S11": -0.0038731986544769392,
+          "S12": 0.012153826837232845
+        },
+        "mean_delta_vs_frozen": 0.005501479188763619,
+        "days_better_than_frozen": 2
+      }
+    },
+    "10": {
+      "unsupervised": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.0966721978006948,
+        "sd_r2": 0.009937160994785733,
+        "days": {
+          "S10": {
+            "r2": 0.10480410586102694,
+            "scored_bins": 3091,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 478,
+            "labels_used": 0,
+            "drift_score": 1.6357550645915713,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.0826802774987663,
+            "scored_bins": 3350,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 461,
+            "labels_used": 0,
+            "drift_score": 1.548241958559697,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.10253221004229117,
+            "scored_bins": 3742,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 462,
+            "labels_used": 0,
+            "drift_score": 1.826367061242088,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.01121959322670113,
+          "S11": -0.0015630855695286244,
+          "S12": 0.020853449926565945
+        },
+        "mean_delta_vs_frozen": 0.01016998586124615,
+        "days_better_than_frozen": 2
+      },
+      "frozen": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 478,
+            "labels_used": 0,
+            "drift_score": 1.6357550645915713,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 461,
+            "labels_used": 0,
+            "drift_score": 1.548241958559697,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 462,
+            "labels_used": 0,
+            "drift_score": 1.826367061242088,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      },
+      "transfer": {
+        "config": {
+          "family": "transfer",
+          "lam": 10.0,
+          "mode": "coral",
+          "strength": 1.0,
+          "shrink": 0.5
+        },
+        "mean_r2": 0.11137053647736472,
+        "sd_r2": 0.011563867376053028,
+        "days": {
+          "S10": {
+            "r2": 0.11935844058129547,
+            "scored_bins": 3091,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 478,
+            "labels_used": 478,
+            "drift_score": 1.6357550645915713,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.09501820329936912,
+            "scored_bins": 3350,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 461,
+            "labels_used": 461,
+            "drift_score": 1.548241958559697,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.11973496555142957,
+            "scored_bins": 3742,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 462,
+            "labels_used": 462,
+            "drift_score": 1.826367061242088,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.025773927946969657,
+          "S11": 0.010774840231074195,
+          "S12": 0.03805620543570434
+        },
+        "mean_delta_vs_frozen": 0.024868324537916067,
+        "days_better_than_frozen": 3
+      },
+      "local": {
+        "config": {
+          "family": "local",
+          "mode": "frozen",
+          "lam": 10.0
+        },
+        "mean_r2": -0.0749873803763585,
+        "sd_r2": 0.04285468046372158,
+        "days": {
+          "S10": {
+            "r2": -0.023304680474573892,
+            "scored_bins": 3091,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 478,
+            "labels_used": 478,
+            "drift_score": 1.6357550645915713,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": -0.12824148930218937,
+            "scored_bins": 3350,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 461,
+            "labels_used": 461,
+            "drift_score": 1.548241958559697,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": -0.07341597135231225,
+            "scored_bins": 3742,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 462,
+            "labels_used": 462,
+            "drift_score": 1.826367061242088,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.1168891931088997,
+          "S11": -0.2124848523704843,
+          "S12": -0.15509473146803748
+        },
+        "mean_delta_vs_frozen": -0.16148959231580715,
+        "days_better_than_frozen": 0
+      },
+      "overall": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.0966721978006948,
+        "sd_r2": 0.009937160994785733,
+        "days": {
+          "S10": {
+            "r2": 0.10480410586102694,
+            "scored_bins": 3091,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 478,
+            "labels_used": 0,
+            "drift_score": 1.6357550645915713,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.0826802774987663,
+            "scored_bins": 3350,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 461,
+            "labels_used": 0,
+            "drift_score": 1.548241958559697,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.10253221004229117,
+            "scored_bins": 3742,
+            "prefix_bins": 500,
+            "eligible_calibration_bins": 462,
+            "labels_used": 0,
+            "drift_score": 1.826367061242088,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.01121959322670113,
+          "S11": -0.0015630855695286244,
+          "S12": 0.020853449926565945
+        },
+        "mean_delta_vs_frozen": 0.01016998586124615,
+        "days_better_than_frozen": 2
+      }
+    },
+    "20": {
+      "unsupervised": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.09392120238567901,
+        "sd_r2": 0.00971199342773456,
+        "days": {
+          "S10": {
+            "r2": 0.10413966158750779,
+            "scored_bins": 3091,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 971,
+            "labels_used": 0,
+            "drift_score": 1.6118672430580645,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08086391999392588,
+            "scored_bins": 3350,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 930,
+            "labels_used": 0,
+            "drift_score": 1.5211577951137123,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.09676002557560337,
+            "scored_bins": 3742,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 962,
+            "labels_used": 0,
+            "drift_score": 1.7952923801838527,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.010555148953181978,
+          "S11": -0.0033794430743690484,
+          "S12": 0.015081265459878146
+        },
+        "mean_delta_vs_frozen": 0.0074189904462303585,
+        "days_better_than_frozen": 2
+      },
+      "transfer": {
+        "config": {
+          "family": "transfer",
+          "lam": 10.0,
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.11528941626057287,
+        "sd_r2": 0.011708286640759897,
+        "days": {
+          "S10": {
+            "r2": 0.12366982390376424,
+            "scored_bins": 3091,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 971,
+            "labels_used": 971,
+            "drift_score": 1.6118672430580645,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.09873181417201135,
+            "scored_bins": 3350,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 930,
+            "labels_used": 930,
+            "drift_score": 1.5211577951137123,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.12346661070594304,
+            "scored_bins": 3742,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 962,
+            "labels_used": 962,
+            "drift_score": 1.7952923801838527,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.030085311269438433,
+          "S11": 0.014488451103716424,
+          "S12": 0.04178785059021782
+        },
+        "mean_delta_vs_frozen": 0.028787204321124225,
+        "days_better_than_frozen": 3
+      },
+      "frozen": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 971,
+            "labels_used": 0,
+            "drift_score": 1.6118672430580645,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 930,
+            "labels_used": 0,
+            "drift_score": 1.5211577951137123,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 962,
+            "labels_used": 0,
+            "drift_score": 1.7952923801838527,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      },
+      "local": {
+        "config": {
+          "family": "local",
+          "mode": "frozen",
+          "lam": 10.0
+        },
+        "mean_r2": 0.025993492264323684,
+        "sd_r2": 0.010832068005017556,
+        "days": {
+          "S10": {
+            "r2": 0.03782894006125314,
+            "scored_bins": 3091,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 971,
+            "labels_used": 971,
+            "drift_score": 1.6118672430580645,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.011653050426701441,
+            "scored_bins": 3350,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 930,
+            "labels_used": 930,
+            "drift_score": 1.5211577951137123,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.02849848630501647,
+            "scored_bins": 3742,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 962,
+            "labels_used": 962,
+            "drift_score": 1.7952923801838527,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.05575557257307267,
+          "S11": -0.07259031264159349,
+          "S12": -0.05318027381070875
+        },
+        "mean_delta_vs_frozen": -0.06050871967512497,
+        "days_better_than_frozen": 0
+      },
+      "overall": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 0.5
+        },
+        "mean_r2": 0.09392120238567901,
+        "sd_r2": 0.00971199342773456,
+        "days": {
+          "S10": {
+            "r2": 0.10413966158750779,
+            "scored_bins": 3091,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 971,
+            "labels_used": 0,
+            "drift_score": 1.6118672430580645,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08086391999392588,
+            "scored_bins": 3350,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 930,
+            "labels_used": 0,
+            "drift_score": 1.5211577951137123,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.09676002557560337,
+            "scored_bins": 3742,
+            "prefix_bins": 1000,
+            "eligible_calibration_bins": 962,
+            "labels_used": 0,
+            "drift_score": 1.7952923801838527,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.010555148953181978,
+          "S11": -0.0033794430743690484,
+          "S12": 0.015081265459878146
+        },
+        "mean_delta_vs_frozen": 0.0074189904462303585,
+        "days_better_than_frozen": 2
+      }
+    },
+    "30": {
+      "unsupervised": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 1.0
+        },
+        "mean_r2": 0.09098218292693289,
+        "sd_r2": 0.019434192554887375,
+        "days": {
+          "S10": {
+            "r2": 0.10292457781282417,
+            "scored_bins": 3091,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1471,
+            "labels_used": 0,
+            "drift_score": 1.6124073042958749,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.06357349114153346,
+            "scored_bins": 3350,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1430,
+            "labels_used": 0,
+            "drift_score": 1.5043473988091534,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.10644847982644103,
+            "scored_bins": 3742,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1428,
+            "labels_used": 0,
+            "drift_score": 1.8044900226521357,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.009340065178498363,
+          "S11": -0.020669871926761466,
+          "S12": 0.0247697197107158
+        },
+        "mean_delta_vs_frozen": 0.004479970987484233,
+        "days_better_than_frozen": 2
+      },
+      "transfer": {
+        "config": {
+          "family": "transfer",
+          "lam": 10.0,
+          "mode": "diag",
+          "strength": 1.0
+        },
+        "mean_r2": 0.10177890524014971,
+        "sd_r2": 0.008224792074806343,
+        "days": {
+          "S10": {
+            "r2": 0.10098986188210816,
+            "scored_bins": 3091,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1471,
+            "labels_used": 1471,
+            "drift_score": 1.6124073042958749,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.09212335901168629,
+            "scored_bins": 3350,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1430,
+            "labels_used": 1430,
+            "drift_score": 1.5043473988091534,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.11222349482665468,
+            "scored_bins": 3742,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1428,
+            "labels_used": 1428,
+            "drift_score": 1.8044900226521357,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.007405349247782356,
+          "S11": 0.007879995943391366,
+          "S12": 0.030544734710929458
+        },
+        "mean_delta_vs_frozen": 0.01527669330070106,
+        "days_better_than_frozen": 3
+      },
+      "frozen": {
+        "config": {
+          "family": "frozen",
+          "mode": "frozen"
+        },
+        "mean_r2": 0.08650221193944867,
+        "sd_r2": 0.005116218292552641,
+        "days": {
+          "S10": {
+            "r2": 0.09358451263432581,
+            "scored_bins": 3091,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1471,
+            "labels_used": 0,
+            "drift_score": 1.6124073042958749,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.08424336306829493,
+            "scored_bins": 3350,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1430,
+            "labels_used": 0,
+            "drift_score": 1.5043473988091534,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.08167876011572522,
+            "scored_bins": 3742,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1428,
+            "labels_used": 0,
+            "drift_score": 1.8044900226521357,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.0,
+          "S11": 0.0,
+          "S12": 0.0
+        },
+        "mean_delta_vs_frozen": 0.0,
+        "days_better_than_frozen": 0
+      },
+      "local": {
+        "config": {
+          "family": "local",
+          "mode": "frozen",
+          "lam": 10.0
+        },
+        "mean_r2": 0.013064434190976436,
+        "sd_r2": 0.009917547285260741,
+        "days": {
+          "S10": {
+            "r2": 0.000631797816376075,
+            "scored_bins": 3091,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1471,
+            "labels_used": 1471,
+            "drift_score": 1.6124073042958749,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.013658583684987782,
+            "scored_bins": 3350,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1430,
+            "labels_used": 1430,
+            "drift_score": 1.5043473988091534,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.02490292107156545,
+            "scored_bins": 3742,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1428,
+            "labels_used": 1428,
+            "drift_score": 1.8044900226521357,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": -0.09295271481794973,
+          "S11": -0.07058477938330715,
+          "S12": -0.056775839044159775
+        },
+        "mean_delta_vs_frozen": -0.07343777774847222,
+        "days_better_than_frozen": 0
+      },
+      "overall": {
+        "config": {
+          "family": "unsupervised",
+          "mode": "diag",
+          "strength": 1.0
+        },
+        "mean_r2": 0.09098218292693289,
+        "sd_r2": 0.019434192554887375,
+        "days": {
+          "S10": {
+            "r2": 0.10292457781282417,
+            "scored_bins": 3091,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1471,
+            "labels_used": 0,
+            "drift_score": 1.6124073042958749,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S11": {
+            "r2": 0.06357349114153346,
+            "scored_bins": 3350,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1430,
+            "labels_used": 0,
+            "drift_score": 1.5043473988091534,
+            "drift_flag": true,
+            "no_label_fallback": false
+          },
+          "S12": {
+            "r2": 0.10644847982644103,
+            "scored_bins": 3742,
+            "prefix_bins": 1500,
+            "eligible_calibration_bins": 1428,
+            "labels_used": 0,
+            "drift_score": 1.8044900226521357,
+            "drift_flag": true,
+            "no_label_fallback": false
+          }
+        },
+        "paired_delta_vs_frozen": {
+          "S10": 0.009340065178498363,
+          "S11": -0.020669871926761466,
+          "S12": 0.0247697197107158
+        },
+        "mean_delta_vs_frozen": 0.004479970987484233,
+        "days_better_than_frozen": 2
+      }
+    }
+  },
+  "limitations": "Single participant, three day clusters, public calibration data; not official EvalAI or clinical control evaluation."
+}
