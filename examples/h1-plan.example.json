@@ -1,0 +1,6 @@
+{
+  "dataset_snapshot": "REPLACE WITH DANDI snapshot/retrieval date and asset versions",
+  "train": [{"day": "replace-with-earlier-day", "nwb_files": ["raw/train-example.nwb"]}],
+  "validation": [{"day": "replace-with-development-day", "nwb_files": ["raw/validation-example.nwb"]}],
+  "test": [{"day": "replace-with-later-day", "nwb_files": ["raw/test-example.nwb"]}]
+}
