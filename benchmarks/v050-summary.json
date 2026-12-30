@@ -1,0 +1,3947 @@
+{
+  "phase": "locked final",
+  "selection_sha256": "ef2e47161a72911d98ec93fabd8885c292732ab0a7ad7ad0bb206c2bb7cc6f60",
+  "seal": {
+    "neuroimplant/risk.py": "3230cea3d162e26b8e1f20dfbe1872e2d2cd2d2bfb25ab025ee8d8961747035b",
+    "neuroimplant/risk_prepare.py": "473cdfda91144c1f1ad2d6b1d734420617e163676c00929d3f3f442ba8aa5e0e",
+    "neuroimplant/h1_adapt.py": "7d1cc63416d8fd1fe6c84e318b74e82f91ff0a8a35ea31874fbfe78ee3d19acc",
+    "neuroimplant/falcon_reference.py": "6f82c85116058b001471f44558302a4594a9506736a6db0eca8b3fd32f27a6b2",
+    "benchmarks/mosaic-v050-lock.json": "dc728637c70ae81d97520bbaa54350ecddf02445004d2abefd320a46c9b3e1c1",
+    "benchmarks/h1-v020-lock.json": "3796297fa8997d3a461364801b890ad05e160a9f6df98435b8c07d915a92a768",
+    "docs/v050-protocol.md": "fb491e237392838cfabcf8419d97fdf51e0091ad5c23bcdd5e9441d337111713",
+    "requirements-research.txt": "14bfc236519e0da455d59a0056b5a2121df987f13325e9a89054b727c8faa29e",
+    "mosaic_manifest_sha256": "957ca2b9691e7b2cc94b06d3a97ab25107e0e552926cc8f5b0069eeaa822a36d",
+    "h1_manifest_sha256": "d5497ac0cfb18a8b4f90651960555d0fb186576c751d2c5b5ba9cac679b21a49"
+  },
+  "configs": [
+    {
+      "kind": "baseline",
+      "k": 1,
+      "penalty": 0.0
+    },
+    {
+      "kind": "quality",
+      "k": 1,
+      "penalty": 0.5
+    },
+    {
+      "kind": "quality",
+      "k": 3,
+      "penalty": 0.0
+    }
+  ],
+  "primary_budget": 0.01,
+  "independent_human": {
+    "clean": {
+      "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+        "0.005": {
+          "error_rate": 0.00024554941682013506,
+          "negative_false_rate": 0.00024857071836937607,
+          "wrong_side_rate": 0.0,
+          "recall": 0.1167965367965368,
+          "coverage": 0.0018633850127953205,
+          "precision": 0.9166666666666666,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 16,
+            "correct": 14,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 2,
+            "false_rate": 0.00028897558156335787
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.1875,
+            "any_error_rate": 0.0017452006980802793
+          }
+        },
+        "0.01": {
+          "error_rate": 0.00024554941682013506,
+          "negative_false_rate": 0.00024857071836937607,
+          "wrong_side_rate": 0.0,
+          "recall": 0.1167965367965368,
+          "coverage": 0.0018633850127953205,
+          "precision": 0.9166666666666666,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 16,
+            "correct": 14,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 2,
+            "false_rate": 0.00028897558156335787
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.1875,
+            "any_error_rate": 0.0017452006980802793
+          }
+        },
+        "0.02": {
+          "error_rate": 0.00024554941682013506,
+          "negative_false_rate": 0.00024857071836937607,
+          "wrong_side_rate": 0.0,
+          "recall": 0.1167965367965368,
+          "coverage": 0.0018633850127953205,
+          "precision": 0.9166666666666666,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 16,
+            "correct": 14,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 2,
+            "false_rate": 0.00028897558156335787
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.1875,
+            "any_error_rate": 0.0017452006980802793
+          }
+        },
+        "0.05": {
+          "error_rate": 0.00024554941682013506,
+          "negative_false_rate": 0.00024857071836937607,
+          "wrong_side_rate": 0.0,
+          "recall": 0.1167965367965368,
+          "coverage": 0.0018633850127953205,
+          "precision": 0.9166666666666666,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 16,
+            "correct": 14,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 2,
+            "false_rate": 0.00028897558156335787
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.1875,
+            "any_error_rate": 0.0017452006980802793
+          }
+        }
+      },
+      "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+        "0.005": {
+          "error_rate": 0.0006455685185313558,
+          "negative_false_rate": 0.0004429596740349111,
+          "wrong_side_rate": 0.013333333333333334,
+          "recall": 0.10992784992784993,
+          "coverage": 0.002226972221734921,
+          "precision": 0.8142857142857144,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 20,
+            "correct": 14,
+            "wrong": 6,
+            "false": 4,
+            "wrong_side": 2
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 3,
+            "false_rate": 0.0003994272426618574
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 1,
+            "false_rate": 0.00065359477124183
+          },
+          "events": {
+            "target_recall": 0.18055555555555558,
+            "any_error_rate": 0.006576118572476415
+          }
+        },
+        "0.01": {
+          "error_rate": 0.0006455685185313558,
+          "negative_false_rate": 0.0004429596740349111,
+          "wrong_side_rate": 0.013333333333333334,
+          "recall": 0.10992784992784993,
+          "coverage": 0.002226972221734921,
+          "precision": 0.8142857142857144,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 20,
+            "correct": 14,
+            "wrong": 6,
+            "false": 4,
+            "wrong_side": 2
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 3,
+            "false_rate": 0.0003994272426618574
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 1,
+            "false_rate": 0.00065359477124183
+          },
+          "events": {
+            "target_recall": 0.18055555555555558,
+            "any_error_rate": 0.006576118572476415
+          }
+        },
+        "0.02": {
+          "error_rate": 0.0006455685185313558,
+          "negative_false_rate": 0.0004429596740349111,
+          "wrong_side_rate": 0.013333333333333334,
+          "recall": 0.10992784992784993,
+          "coverage": 0.002226972221734921,
+          "precision": 0.8142857142857144,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 20,
+            "correct": 14,
+            "wrong": 6,
+            "false": 4,
+            "wrong_side": 2
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 3,
+            "false_rate": 0.0003994272426618574
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 1,
+            "false_rate": 0.00065359477124183
+          },
+          "events": {
+            "target_recall": 0.18055555555555558,
+            "any_error_rate": 0.006576118572476415
+          }
+        },
+        "0.05": {
+          "error_rate": 0.0006455685185313558,
+          "negative_false_rate": 0.0004429596740349111,
+          "wrong_side_rate": 0.013333333333333334,
+          "recall": 0.10992784992784993,
+          "coverage": 0.002226972221734921,
+          "precision": 0.8142857142857144,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 20,
+            "correct": 14,
+            "wrong": 6,
+            "false": 4,
+            "wrong_side": 2
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 3,
+            "false_rate": 0.0003994272426618574
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 1,
+            "false_rate": 0.00065359477124183
+          },
+          "events": {
+            "target_recall": 0.18055555555555558,
+            "any_error_rate": 0.006576118572476415
+          }
+        }
+      },
+      "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+        "0.005": {
+          "error_rate": 0.0,
+          "negative_false_rate": 0.0,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0,
+          "coverage": 0.0,
+          "precision": null,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.0,
+            "any_error_rate": 0.0
+          }
+        },
+        "0.01": {
+          "error_rate": 0.0,
+          "negative_false_rate": 0.0,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0,
+          "coverage": 0.0,
+          "precision": null,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.0,
+            "any_error_rate": 0.0
+          }
+        },
+        "0.02": {
+          "error_rate": 0.0,
+          "negative_false_rate": 0.0,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0,
+          "coverage": 0.0,
+          "precision": null,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.0,
+            "any_error_rate": 0.0
+          }
+        },
+        "0.05": {
+          "error_rate": 0.0,
+          "negative_false_rate": 0.0,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0,
+          "coverage": 0.0,
+          "precision": null,
+          "counts": {
+            "windows": 8136,
+            "targets": 118,
+            "negatives": 8018,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 30,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 6756,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "other": {
+            "windows": 1232,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.0,
+            "any_error_rate": 0.0
+          }
+        }
+      }
+    },
+    "faults": {
+      "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+        "all": {
+          "error_rate": 0.06837379901447896,
+          "negative_false_rate": 0.06849170859741897,
+          "wrong_side_rate": 0.0582865693976805,
+          "recall": 0.14162471273582386,
+          "coverage": 0.07032002805479219,
+          "precision": 0.5075654208799899,
+          "counts": {
+            "windows": 219672,
+            "targets": 3186,
+            "negatives": 216486,
+            "outputs": 14658,
+            "correct": 421,
+            "wrong": 14237,
+            "false": 14061,
+            "wrong_side": 176
+          },
+          "rest": {
+            "windows": 810,
+            "outputs": 50,
+            "false_rate": 0.07195051176532659
+          },
+          "delay": {
+            "windows": 182412,
+            "outputs": 11244,
+            "false_rate": 0.06448281890402373
+          },
+          "other": {
+            "windows": 33264,
+            "outputs": 2767,
+            "false_rate": 0.09109640804133597
+          },
+          "events": {
+            "target_recall": 0.1911008230452675,
+            "any_error_rate": 0.17389757215229243
+          }
+        },
+        "by_type": {
+          "loss": {
+            "error_rate": 6.82081713389264e-05,
+            "negative_false_rate": 4.142845306156268e-05,
+            "wrong_side_rate": 0.002244668911335578,
+            "recall": 0.047186147186147186,
+            "coverage": 0.0007369612195139497,
+            "precision": 0.9177777777777778,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 59,
+              "correct": 54,
+              "wrong": 5,
+              "false": 3,
+              "wrong_side": 2
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 3,
+              "false_rate": 4.8162596927226314e-05
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.08719135802469137,
+              "any_error_rate": 0.0009695559433779329
+            }
+          },
+          "noise": {
+            "error_rate": 0.09748427488465045,
+            "negative_false_rate": 0.09764560537002573,
+            "wrong_side_rate": 0.08469777136443801,
+            "recall": 0.18608946608946605,
+            "coverage": 0.10004578741794944,
+            "precision": 0.34877332916298115,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 6867,
+              "correct": 180,
+              "wrong": 6687,
+              "false": 6602,
+              "wrong_side": 85
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 23,
+              "false_rate": 0.09829059829059829
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 5262,
+              "false_rate": 0.09191399592808579
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 1317,
+              "false_rate": 0.13021930665437698
+            },
+            "events": {
+              "target_recall": 0.23842592592592593,
+              "any_error_rate": 0.2700276534216894
+            }
+          },
+          "mixed": {
+            "error_rate": 0.1075689139874475,
+            "negative_false_rate": 0.10778809196916964,
+            "wrong_side_rate": 0.08791726791726792,
+            "recall": 0.19159852493185828,
+            "coverage": 0.11017733552691318,
+            "precision": 0.37334868624143575,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 7732,
+              "correct": 187,
+              "wrong": 7545,
+              "false": 7456,
+              "wrong_side": 89
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 27,
+              "false_rate": 0.11756093700538145
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 5979,
+              "false_rate": 0.10148629818705815
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 1450,
+              "false_rate": 0.14306991746963094
+            },
+            "events": {
+              "target_recall": 0.24768518518518517,
+              "any_error_rate": 0.25069550709180993
+            }
+          }
+        },
+        "by_severity": {
+          "0.1": {
+            "error_rate": 0.004965403031139637,
+            "negative_false_rate": 0.004791309237689368,
+            "wrong_side_rate": 0.01631874298540965,
+            "recall": 0.12630751964085296,
+            "coverage": 0.006680864026861061,
+            "precision": 0.7706646304854317,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 545,
+              "correct": 130,
+              "wrong": 415,
+              "false": 394,
+              "wrong_side": 21
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 1,
+              "false_rate": 0.002849002849002849
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 270,
+              "false_rate": 0.00390826979438732
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 123,
+              "false_rate": 0.009419322573892455
+            },
+            "events": {
+              "target_recall": 0.1813271604938272,
+              "any_error_rate": 0.04252657672278849
+            }
+          },
+          "0.25": {
+            "error_rate": 0.03611080014744643,
+            "negative_false_rate": 0.035995746532453764,
+            "wrong_side_rate": 0.04278659611992945,
+            "recall": 0.12761584094917428,
+            "coverage": 0.03787030639271679,
+            "precision": 0.5044132904322354,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 2747,
+              "correct": 125,
+              "wrong": 2622,
+              "false": 2579,
+              "wrong_side": 43
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 11,
+              "false_rate": 0.049145299145299144
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 1924,
+              "false_rate": 0.03126122203479159
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 644,
+              "false_rate": 0.06336582257839352
+            },
+            "events": {
+              "target_recall": 0.1736111111111111,
+              "any_error_rate": 0.1472650530585977
+            }
+          },
+          "0.5": {
+            "error_rate": 0.16404519386485084,
+            "negative_false_rate": 0.1646880700221138,
+            "wrong_side_rate": 0.11575436908770244,
+            "recall": 0.17095077761744426,
+            "coverage": 0.16640891374479874,
+            "precision": 0.2336051132984501,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 11366,
+              "correct": 166,
+              "wrong": 11200,
+              "false": 11088,
+              "wrong_side": 112
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 38,
+              "false_rate": 0.16385723330167773
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 9050,
+              "false_rate": 0.15827896488289228
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 2000,
+              "false_rate": 0.2005040789717219
+            },
+            "events": {
+              "target_recall": 0.21836419753086422,
+              "any_error_rate": 0.33190108667549095
+            }
+          }
+        }
+      },
+      "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+        "all": {
+          "error_rate": 7.313273696596542e-05,
+          "negative_false_rate": 5.8544281618475576e-05,
+          "wrong_side_rate": 0.0009876543209876543,
+          "recall": 0.02154561487894821,
+          "coverage": 0.00040707543498366726,
+          "precision": 0.8188775510204083,
+          "counts": {
+            "windows": 219672,
+            "targets": 3186,
+            "negatives": 216486,
+            "outputs": 101,
+            "correct": 84,
+            "wrong": 17,
+            "false": 13,
+            "wrong_side": 4
+          },
+          "rest": {
+            "windows": 810,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 182412,
+            "outputs": 9,
+            "false_rate": 5.116203907919196e-05
+          },
+          "other": {
+            "windows": 33264,
+            "outputs": 4,
+            "false_rate": 9.682885499878964e-05
+          },
+          "events": {
+            "target_recall": 0.04346707818930042,
+            "any_error_rate": 0.0006657061271251776
+          }
+        },
+        "by_type": {
+          "loss": {
+            "error_rate": 5.8088201124587576e-05,
+            "negative_false_rate": 3.540825720558034e-05,
+            "wrong_side_rate": 0.0014814814814814814,
+            "recall": 0.020699054032387365,
+            "coverage": 0.000378757064498086,
+            "precision": 0.8988095238095238,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 32,
+              "correct": 27,
+              "wrong": 5,
+              "false": 3,
+              "wrong_side": 2
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 1,
+              "false_rate": 1.4163302882232136e-05
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 2,
+              "false_rate": 0.00014524328249818446
+            },
+            "events": {
+              "target_recall": 0.041666666666666664,
+              "any_error_rate": 0.0006709608158883522
+            }
+          },
+          "noise": {
+            "error_rate": 0.00010322180864872114,
+            "negative_false_rate": 0.00010481633044426607,
+            "wrong_side_rate": 0.0,
+            "recall": 0.021757255090588425,
+            "coverage": 0.00044047689550499473,
+            "precision": 0.79004329004329,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 35,
+              "correct": 28,
+              "wrong": 7,
+              "false": 7,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 6,
+              "false_rate": 0.00011099620859087947
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 1,
+              "false_rate": 7.262164124909223e-05
+            },
+            "events": {
+              "target_recall": 0.04398148148148149,
+              "any_error_rate": 0.0006551967495988286
+            }
+          },
+          "mixed": {
+            "error_rate": 5.8088201124587576e-05,
+            "negative_false_rate": 3.540825720558034e-05,
+            "wrong_side_rate": 0.0014814814814814814,
+            "recall": 0.022180535513868848,
+            "coverage": 0.00040199234494792097,
+            "precision": 0.783068783068783,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 34,
+              "correct": 29,
+              "wrong": 5,
+              "false": 3,
+              "wrong_side": 2
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 2,
+              "false_rate": 2.832660576446427e-05
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 1,
+              "false_rate": 7.262164124909223e-05
+            },
+            "events": {
+              "target_recall": 0.044753086419753084,
+              "any_error_rate": 0.0006709608158883522
+            }
+          }
+        },
+        "by_severity": {
+          "0.1": {
+            "error_rate": 9.294112179934011e-05,
+            "negative_false_rate": 7.081651441116068e-05,
+            "wrong_side_rate": 0.0014814814814814814,
+            "recall": 0.044636844636844634,
+            "coverage": 0.0007810929297796726,
+            "precision": 0.9278273809523809,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 65,
+              "correct": 57,
+              "wrong": 8,
+              "false": 6,
+              "wrong_side": 2
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 2,
+              "false_rate": 2.832660576446427e-05
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 4,
+              "false_rate": 0.00029048656499636893
+            },
+            "events": {
+              "target_recall": 0.08873456790123457,
+              "any_error_rate": 0.0010735373054213634
+            }
+          },
+          "0.25": {
+            "error_rate": 3.4852920674752545e-05,
+            "negative_false_rate": 1.1802752401860113e-05,
+            "wrong_side_rate": 0.0014814814814814814,
+            "recall": 0.02,
+            "coverage": 0.00034852920674752544,
+            "precision": 0.8981481481481483,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 30,
+              "correct": 27,
+              "wrong": 3,
+              "false": 1,
+              "wrong_side": 2
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 1,
+              "false_rate": 1.4163302882232136e-05
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.041666666666666664,
+              "any_error_rate": 0.00040257648953301127
+            }
+          },
+          "0.5": {
+            "error_rate": 9.160416842380363e-05,
+            "negative_false_rate": 9.301357804240593e-05,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 9.160416842380363e-05,
+            "precision": 0.0,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 6,
+              "correct": 0,
+              "wrong": 6,
+              "false": 6,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 6,
+              "false_rate": 0.00011099620859087945
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0005210045864211582
+            }
+          }
+        }
+      },
+      "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+        "all": {
+          "error_rate": 0.0,
+          "negative_false_rate": 0.0,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0,
+          "coverage": 0.0,
+          "precision": null,
+          "counts": {
+            "windows": 219672,
+            "targets": 3186,
+            "negatives": 216486,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 810,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "delay": {
+            "windows": 182412,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "other": {
+            "windows": 33264,
+            "outputs": 0,
+            "false_rate": 0.0
+          },
+          "events": {
+            "target_recall": 0.0,
+            "any_error_rate": 0.0
+          }
+        },
+        "by_type": {
+          "loss": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 0,
+              "correct": 0,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          },
+          "noise": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 0,
+              "correct": 0,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          },
+          "mixed": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 0,
+              "correct": 0,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "by_severity": {
+          "0.1": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 0,
+              "correct": 0,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          },
+          "0.25": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 0,
+              "correct": 0,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          },
+          "0.5": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "counts": {
+              "windows": 73224,
+              "targets": 1062,
+              "negatives": 72162,
+              "outputs": 0,
+              "correct": 0,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 270,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 60804,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 11088,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          }
+        }
+      }
+    },
+    "case_overview": [
+      {
+        "id": "T12",
+        "metadata": {
+          "block_counts": {
+            "fit": 5,
+            "calibration": 2,
+            "test": 3
+          },
+          "fit_windows": 5342,
+          "probability_windows": 1079,
+          "risk_windows": 1071
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.8340850839173743,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.5866978075050774,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 2.0
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 3188,
+            "targets": 50,
+            "negatives": 3138,
+            "outputs": 7,
+            "correct": 7,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.14,
+            "coverage": 0.00219573400250941,
+            "precision": 1.0,
+            "rest": {
+              "windows": 13,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 2615,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 510,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 276,
+              "target": 24,
+              "correct": 6,
+              "any_error": 0,
+              "target_recall": 0.25,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 3188,
+            "targets": 50,
+            "negatives": 3138,
+            "outputs": 14,
+            "correct": 9,
+            "wrong": 5,
+            "false": 3,
+            "wrong_side": 2,
+            "error_rate": 0.0015683814303638645,
+            "negative_false_rate": 0.0009560229445506692,
+            "wrong_side_rate": 0.04,
+            "recall": 0.18,
+            "coverage": 0.00439146800501882,
+            "precision": 0.6428571428571429,
+            "rest": {
+              "windows": 13,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 2615,
+              "outputs": 2,
+              "false_rate": 0.0007648183556405354
+            },
+            "other": {
+              "windows": 510,
+              "outputs": 1,
+              "false_rate": 0.00196078431372549
+            },
+            "events": {
+              "scored": 276,
+              "target": 24,
+              "correct": 7,
+              "any_error": 4,
+              "target_recall": 0.2916666666666667,
+              "any_error_rate": 0.014492753623188406
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 3188,
+            "targets": 50,
+            "negatives": 3138,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "rest": {
+              "windows": 13,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 2615,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 510,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 276,
+              "target": 24,
+              "correct": 0,
+              "any_error": 0,
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 0.8787517463693177
+      },
+      {
+        "id": "T16",
+        "metadata": {
+          "block_counts": {
+            "fit": 3,
+            "calibration": 2,
+            "test": 2
+          },
+          "fit_windows": 3357,
+          "probability_windows": 1146,
+          "risk_windows": 1117
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.465246535863832,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.45460174314059465,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 2.0
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 2233,
+            "targets": 35,
+            "negatives": 2198,
+            "outputs": 1,
+            "correct": 1,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.02857142857142857,
+            "coverage": 0.0004478280340349306,
+            "precision": 1.0,
+            "rest": {
+              "windows": 9,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 1834,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 355,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 192,
+              "target": 16,
+              "correct": 1,
+              "any_error": 0,
+              "target_recall": 0.0625,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 2233,
+            "targets": 35,
+            "negatives": 2198,
+            "outputs": 1,
+            "correct": 1,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.02857142857142857,
+            "coverage": 0.0004478280340349306,
+            "precision": 1.0,
+            "rest": {
+              "windows": 9,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 1834,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 355,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 192,
+              "target": 16,
+              "correct": 1,
+              "any_error": 0,
+              "target_recall": 0.0625,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 2233,
+            "targets": 35,
+            "negatives": 2198,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "rest": {
+              "windows": 9,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 1834,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 355,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 192,
+              "target": 16,
+              "correct": 0,
+              "any_error": 0,
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 0.41904507711844285
+      },
+      {
+        "id": "T17",
+        "metadata": {
+          "block_counts": {
+            "fit": 4,
+            "calibration": 2,
+            "test": 2
+          },
+          "fit_windows": 5455,
+          "probability_windows": 1373,
+          "risk_windows": 1336
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.5358848399575589,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.6163139318587494,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 2.0
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 2715,
+            "targets": 33,
+            "negatives": 2682,
+            "outputs": 8,
+            "correct": 6,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0,
+            "error_rate": 0.0007366482504604051,
+            "negative_false_rate": 0.0007457121551081282,
+            "wrong_side_rate": 0.0,
+            "recall": 0.18181818181818182,
+            "coverage": 0.0029465930018416206,
+            "precision": 0.75,
+            "rest": {
+              "windows": 8,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 2307,
+              "outputs": 2,
+              "false_rate": 0.0008669267446900737
+            },
+            "other": {
+              "windows": 367,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 191,
+              "target": 16,
+              "correct": 4,
+              "any_error": 1,
+              "target_recall": 0.25,
+              "any_error_rate": 0.005235602094240838
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 2715,
+            "targets": 33,
+            "negatives": 2682,
+            "outputs": 5,
+            "correct": 4,
+            "wrong": 1,
+            "false": 1,
+            "wrong_side": 0,
+            "error_rate": 0.00036832412523020257,
+            "negative_false_rate": 0.0003728560775540641,
+            "wrong_side_rate": 0.0,
+            "recall": 0.12121212121212122,
+            "coverage": 0.001841620626151013,
+            "precision": 0.8,
+            "rest": {
+              "windows": 8,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 2307,
+              "outputs": 1,
+              "false_rate": 0.00043346337234503684
+            },
+            "other": {
+              "windows": 367,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 191,
+              "target": 16,
+              "correct": 3,
+              "any_error": 1,
+              "target_recall": 0.1875,
+              "any_error_rate": 0.005235602094240838
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 2715,
+            "targets": 33,
+            "negatives": 2682,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "rest": {
+              "windows": 8,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "delay": {
+              "windows": 2307,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 367,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "events": {
+              "scored": 191,
+              "target": 16,
+              "correct": 0,
+              "any_error": 0,
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 0.524472812392657
+      }
+    ],
+    "reliability_macro": {
+      "baseline": {
+        "unscaled": {
+          "nll": 0.08488263738039885,
+          "brier": 0.023951093136237972,
+          "top_ece": 0.011897735307345664,
+          "active_ece": 0.009435681214474025
+        },
+        "scaled": {
+          "nll": 0.04752679139844416,
+          "brier": 0.021158533138326562,
+          "top_ece": 0.003865364888923599,
+          "active_ece": 0.004081053646414219
+        }
+      },
+      "quality": {
+        "unscaled": {
+          "nll": 0.09051842019268454,
+          "brier": 0.024295297207890726,
+          "top_ece": 0.01223642951090502,
+          "active_ece": 0.009801029668181289
+        },
+        "scaled": {
+          "nll": 0.04896898123288607,
+          "brier": 0.021598355649380025,
+          "top_ece": 0.004015183644062239,
+          "active_ece": 0.004486320949488148
+        }
+      }
+    }
+  },
+  "h1_cross_date_proxy": {
+    "clean": {
+      "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+        "0.005": {
+          "error_rate": 0.0025140094173472472,
+          "negative_false_rate": 0.004465194625790964,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0101029343512565,
+          "coverage": 0.006828692891446386,
+          "precision": 0.6142857142857142,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 16,
+            "correct": 10,
+            "wrong": 6,
+            "false": 6,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 6,
+            "false_rate": 0.004465194625790964
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.03266639989329065,
+            "any_error_rate": 0.009502734708214161
+          }
+        },
+        "0.01": {
+          "error_rate": 0.005046442330089384,
+          "negative_false_rate": 0.008968852347804092,
+          "wrong_side_rate": 0.0,
+          "recall": 0.029930417868727528,
+          "coverage": 0.0176779357817964,
+          "precision": 0.7932692307692308,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 41,
+            "correct": 29,
+            "wrong": 12,
+            "false": 12,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 12,
+            "false_rate": 0.008968852347804092
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.10235932210722128,
+            "any_error_rate": 0.01331225851773797
+          }
+        },
+        "0.02": {
+          "error_rate": 0.008062947806627236,
+          "negative_false_rate": 0.014273711315586133,
+          "wrong_side_rate": 0.0,
+          "recall": 0.06449234133676592,
+          "coverage": 0.03514891396911082,
+          "precision": 0.7693027210884354,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 81,
+            "correct": 62,
+            "wrong": 19,
+            "false": 19,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 19,
+            "false_rate": 0.014273711315586133
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.2003219305740314,
+            "any_error_rate": 0.02111504173148009
+          }
+        },
+        "0.05": {
+          "error_rate": 0.0159177443748135,
+          "negative_false_rate": 0.027865525510591925,
+          "wrong_side_rate": 0.0,
+          "recall": 0.12936714403975755,
+          "coverage": 0.07023267367719639,
+          "precision": 0.7851698111677103,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 161,
+            "correct": 124,
+            "wrong": 37,
+            "false": 37,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 37,
+            "false_rate": 0.027865525510591925
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.33500751652012156,
+            "any_error_rate": 0.054249792161233414
+          }
+        }
+      },
+      "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+        "0.005": {
+          "error_rate": 0.00043159257660768235,
+          "negative_false_rate": 0.0007639419404125286,
+          "wrong_side_rate": 0.0,
+          "recall": 0.0032492778539290165,
+          "coverage": 0.0017748810604712461,
+          "precision": 0.75,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 4,
+            "correct": 3,
+            "wrong": 1,
+            "false": 1,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 1,
+            "false_rate": 0.0007639419404125286
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.01248499399759904,
+            "any_error_rate": 0.0019569471624266144
+          }
+        },
+        "0.01": {
+          "error_rate": 0.0008219126390588924,
+          "negative_false_rate": 0.0014574232164180762,
+          "wrong_side_rate": 0.0,
+          "recall": 0.015284426722541284,
+          "coverage": 0.007311119482841155,
+          "precision": 0.9027777777777778,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 17,
+            "correct": 15,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 2,
+            "false_rate": 0.0014574232164180762
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.05707508228516632,
+            "any_error_rate": 0.003788448993928446
+          }
+        },
+        "0.02": {
+          "error_rate": 0.004215342667048752,
+          "negative_false_rate": 0.007475825765257718,
+          "wrong_side_rate": 0.0,
+          "recall": 0.04399052347822884,
+          "coverage": 0.02279359074920081,
+          "precision": 0.7894248608534323,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 53,
+            "correct": 43,
+            "wrong": 10,
+            "false": 10,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 10,
+            "false_rate": 0.007475825765257718
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.141971923904697,
+            "any_error_rate": 0.017205078026995835
+          }
+        },
+        "0.05": {
+          "error_rate": 0.010165508942479267,
+          "negative_false_rate": 0.01792496864946268,
+          "wrong_side_rate": 0.0,
+          "recall": 0.1096421686681355,
+          "coverage": 0.05651666262482329,
+          "precision": 0.8207502884194613,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 131,
+            "correct": 107,
+            "wrong": 24,
+            "false": 24,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 24,
+            "false_rate": 0.01792496864946268
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.31732386648353034,
+            "any_error_rate": 0.03833603541398255
+          }
+        }
+      },
+      "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+        "0.005": {
+          "error_rate": 0.0008219126390588924,
+          "negative_false_rate": 0.0014574232164180762,
+          "wrong_side_rate": 0.0,
+          "recall": 0.010447393968776832,
+          "coverage": 0.005218251108621451,
+          "precision": 0.75,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 12,
+            "correct": 10,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 2,
+            "false_rate": 0.0014574232164180762
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.024616513271975456,
+            "any_error_rate": 0.003788448993928446
+          }
+        },
+        "0.01": {
+          "error_rate": 0.0025332933126009246,
+          "negative_false_rate": 0.004459428498151102,
+          "wrong_side_rate": 0.0,
+          "recall": 0.023572592662881142,
+          "coverage": 0.012538524119824632,
+          "precision": 0.85,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 29,
+            "correct": 23,
+            "wrong": 6,
+            "false": 6,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 6,
+            "false_rate": 0.004459428498151102
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.05706841295076589,
+            "any_error_rate": 0.009588970422464538
+          }
+        },
+        "0.02": {
+          "error_rate": 0.0038052220236623885,
+          "negative_false_rate": 0.00671925675120387,
+          "wrong_side_rate": 0.0,
+          "recall": 0.04395590859083574,
+          "coverage": 0.022469405691072974,
+          "precision": 0.8584415584415584,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 52,
+            "correct": 43,
+            "wrong": 9,
+            "false": 9,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 9,
+            "false_rate": 0.00671925675120387
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.09746961847802184,
+            "any_error_rate": 0.013450679489653058
+          }
+        },
+        "0.05": {
+          "error_rate": 0.010570301952137698,
+          "negative_false_rate": 0.01860335853969716,
+          "wrong_side_rate": 0.0,
+          "recall": 0.13031561193541807,
+          "coverage": 0.06568992808570946,
+          "precision": 0.8554777680302891,
+          "counts": {
+            "windows": 2314,
+            "targets": 988,
+            "negatives": 1326,
+            "outputs": 152,
+            "correct": 127,
+            "wrong": 25,
+            "false": 25,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 1326,
+            "outputs": 25,
+            "false_rate": 0.01860335853969716
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.23625522280984468,
+            "any_error_rate": 0.032655800156282506
+          }
+        }
+      }
+    },
+    "faults": {
+      "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+        "all": {
+          "error_rate": 0.12278603446178939,
+          "negative_false_rate": 0.21389509918619506,
+          "wrong_side_rate": 0.0,
+          "recall": 0.27079649499993136,
+          "coverage": 0.23801413215168668,
+          "precision": 0.6141352444627003,
+          "counts": {
+            "windows": 62478,
+            "targets": 26676,
+            "negatives": 35802,
+            "outputs": 14833,
+            "correct": 7187,
+            "wrong": 7646,
+            "false": 7646,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 35802,
+            "outputs": 7646,
+            "false_rate": 0.21389509918619506
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.34721661103547197,
+            "any_error_rate": 0.1570619963171467
+          }
+        },
+        "by_type": {
+          "loss": {
+            "error_rate": 0.0013132505518454996,
+            "negative_false_rate": 0.0023326080508064774,
+            "wrong_side_rate": 0.0,
+            "recall": 0.006499645745002387,
+            "coverage": 0.004044803857819822,
+            "precision": 0.7247129681912291,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 84,
+              "correct": 56,
+              "wrong": 28,
+              "false": 28,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 28,
+              "false_rate": 0.0023326080508064774
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.02285939400785339,
+              "any_error_rate": 0.0038222356030575217
+            }
+          },
+          "noise": {
+            "error_rate": 0.23249942700580897,
+            "negative_false_rate": 0.4052218960205251,
+            "wrong_side_rate": 0.0,
+            "recall": 0.4774615611427178,
+            "coverage": 0.4358311925968663,
+            "precision": 0.5982401588447759,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 9067,
+              "correct": 4233,
+              "wrong": 4834,
+              "false": 4834,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 4834,
+              "false_rate": 0.4052218960205251
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.5800528419576039,
+              "any_error_rate": 0.26642304424316127
+            }
+          },
+          "mixed": {
+            "error_rate": 0.1345454258277137,
+            "negative_false_rate": 0.2341307934872536,
+            "wrong_side_rate": 0.0,
+            "recall": 0.328428278112074,
+            "coverage": 0.27416640000037396,
+            "precision": 0.5747930588861306,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 5682,
+              "correct": 2898,
+              "wrong": 2784,
+              "false": 2784,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 2784,
+              "false_rate": 0.2341307934872536
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.4387375971409585,
+              "any_error_rate": 0.2009407091052213
+            }
+          }
+        },
+        "by_severity": {
+          "0.1": {
+            "error_rate": 0.05181194931787581,
+            "negative_false_rate": 0.09025406391171381,
+            "wrong_side_rate": 0.0,
+            "recall": 0.14068651008336258,
+            "coverage": 0.1115712858862534,
+            "precision": 0.6766379815374652,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 2317,
+              "correct": 1241,
+              "wrong": 1076,
+              "false": 1076,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 1076,
+              "false_rate": 0.09025406391171381
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.21136330408039092,
+              "any_error_rate": 0.0744200763780801
+            }
+          },
+          "0.25": {
+            "error_rate": 0.09995629894576245,
+            "negative_false_rate": 0.17410042201252005,
+            "wrong_side_rate": 0.0,
+            "recall": 0.24275254073235505,
+            "coverage": 0.20310961970754518,
+            "precision": 0.6529561592207139,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 4214,
+              "correct": 2141,
+              "wrong": 2073,
+              "false": 2073,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 2073,
+              "false_rate": 0.17410042201252005
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.3374394202125295,
+              "any_error_rate": 0.1456026460444751
+            }
+          },
+          "0.5": {
+            "error_rate": 0.21658985512172993,
+            "negative_false_rate": 0.37733081163435134,
+            "wrong_side_rate": 0.0,
+            "recall": 0.42895043418407647,
+            "coverage": 0.3993614908612615,
+            "precision": 0.4870010172979351,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 8302,
+              "correct": 3805,
+              "wrong": 4497,
+              "false": 4497,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 4497,
+              "false_rate": 0.37733081163435134
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.49284710881349536,
+              "any_error_rate": 0.2511632665288849
+            }
+          }
+        }
+      },
+      "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+        "all": {
+          "error_rate": 0.004302329302935429,
+          "negative_false_rate": 0.007488009525908764,
+          "wrong_side_rate": 0.0,
+          "recall": 0.011178876023560545,
+          "coverage": 0.009059273885110441,
+          "precision": 0.6028080068080068,
+          "counts": {
+            "windows": 62478,
+            "targets": 26676,
+            "negatives": 35802,
+            "outputs": 563,
+            "correct": 296,
+            "wrong": 267,
+            "false": 267,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 35802,
+            "outputs": 267,
+            "false_rate": 0.007488009525908764
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.017978208967938194,
+            "any_error_rate": 0.0073505346257077345
+          }
+        },
+        "by_type": {
+          "loss": {
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0005950776183334323,
+            "coverage": 0.00024779604119327226,
+            "precision": 1.0,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 5,
+              "correct": 5,
+              "wrong": 0,
+              "false": 0,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.002307589702547686,
+              "any_error_rate": 0.0
+            }
+          },
+          "noise": {
+            "error_rate": 0.009857163118478094,
+            "negative_false_rate": 0.017156824319103176,
+            "wrong_side_rate": 0.0,
+            "recall": 0.023820824142016098,
+            "coverage": 0.020010384844281227,
+            "precision": 0.5010460439031869,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 415,
+              "correct": 211,
+              "wrong": 204,
+              "false": 204,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 204,
+              "false_rate": 0.017156824319103176
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.033962614074658885,
+              "any_error_rate": 0.016208427502401396
+            }
+          },
+          "mixed": {
+            "error_rate": 0.0030498247903281922,
+            "negative_false_rate": 0.0053072042586231145,
+            "wrong_side_rate": 0.0,
+            "recall": 0.009120726310332108,
+            "coverage": 0.0069196407698568245,
+            "precision": 0.6845238095238094,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 143,
+              "correct": 80,
+              "wrong": 63,
+              "false": 63,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 63,
+              "false_rate": 0.0053072042586231145
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.017664423126607997,
+              "any_error_rate": 0.005843176374721812
+            }
+          }
+        },
+        "by_severity": {
+          "0.1": {
+            "error_rate": 0.002381455644862375,
+            "negative_false_rate": 0.004135476425579387,
+            "wrong_side_rate": 0.0,
+            "recall": 0.007087819797935319,
+            "coverage": 0.00538275784928672,
+            "precision": 0.6493386243386242,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 111,
+              "correct": 62,
+              "wrong": 49,
+              "false": 49,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 49,
+              "false_rate": 0.004135476425579387
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.01500279791596318,
+              "any_error_rate": 0.004992480478363815
+            }
+          },
+          "0.25": {
+            "error_rate": 0.0022774727822588233,
+            "negative_false_rate": 0.003963917699541899,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0065076615645971395,
+            "coverage": 0.005039589885279412,
+            "precision": 0.6889140271493214,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 104,
+              "correct": 57,
+              "wrong": 47,
+              "false": 47,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 47,
+              "false_rate": 0.003963917699541899
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.010932340904329698,
+              "any_error_rate": 0.003681397338224144
+            }
+          },
+          "0.5": {
+            "error_rate": 0.008248059481685088,
+            "negative_false_rate": 0.014364634452605005,
+            "wrong_side_rate": 0.0,
+            "recall": 0.019941146708149178,
+            "coverage": 0.016755473920765193,
+            "precision": 0.5269098548510314,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 348,
+              "correct": 177,
+              "wrong": 171,
+              "false": 171,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 171,
+              "false_rate": 0.014364634452605005
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.02799948808352169,
+              "any_error_rate": 0.013377726060535245
+            }
+          }
+        }
+      },
+      "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+        "all": {
+          "error_rate": 0.0074621892077784404,
+          "negative_false_rate": 0.013020451068930272,
+          "wrong_side_rate": 0.0,
+          "recall": 0.03372620081456658,
+          "coverage": 0.021732747585809908,
+          "precision": 0.6949438090144897,
+          "counts": {
+            "windows": 62478,
+            "targets": 26676,
+            "negatives": 35802,
+            "outputs": 1344,
+            "correct": 878,
+            "wrong": 466,
+            "false": 466,
+            "wrong_side": 0
+          },
+          "rest": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "delay": {
+            "windows": 35802,
+            "outputs": 466,
+            "false_rate": 0.013020451068930272
+          },
+          "other": {
+            "windows": 0,
+            "outputs": 0,
+            "false_rate": null
+          },
+          "events": {
+            "target_recall": 0.06041453618484431,
+            "any_error_rate": 0.015420218431666112
+          }
+        },
+        "by_type": {
+          "loss": {
+            "error_rate": 0.0009707296218904478,
+            "negative_false_rate": 0.0017123036633547464,
+            "wrong_side_rate": 0.0,
+            "recall": 0.010156016147768827,
+            "coverage": 0.005241378723085569,
+            "precision": 0.8011816140848399,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 108,
+              "correct": 87,
+              "wrong": 21,
+              "false": 21,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 21,
+              "false_rate": 0.0017123036633547464
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.025607780649797452,
+              "any_error_rate": 0.004012665934332923
+            }
+          },
+          "noise": {
+            "error_rate": 0.016199063735935333,
+            "negative_false_rate": 0.02824093519267854,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0654998629442201,
+            "coverage": 0.04396918137904235,
+            "precision": 0.6528177779721481,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 907,
+              "correct": 571,
+              "wrong": 336,
+              "false": 336,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 336,
+              "false_rate": 0.02824093519267854
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.10360296270660417,
+              "any_error_rate": 0.030231317918307424
+            }
+          },
+          "mixed": {
+            "error_rate": 0.005216774265509541,
+            "negative_false_rate": 0.00910811435075752,
+            "wrong_side_rate": 0.0,
+            "recall": 0.025522723351710786,
+            "coverage": 0.015987682655301805,
+            "precision": 0.6782957634788298,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 329,
+              "correct": 220,
+              "wrong": 109,
+              "false": 109,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 109,
+              "false_rate": 0.00910811435075752
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.05203286519813131,
+              "any_error_rate": 0.012016671442357981
+            }
+          }
+        },
+        "by_severity": {
+          "0.1": {
+            "error_rate": 0.006703256740776715,
+            "negative_false_rate": 0.011669350644779548,
+            "wrong_side_rate": 0.0,
+            "recall": 0.045086128323445746,
+            "coverage": 0.025734122550164003,
+            "precision": 0.7909543616944602,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 527,
+              "correct": 388,
+              "wrong": 139,
+              "false": 139,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 139,
+              "false_rate": 0.011669350644779548
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.08406623910825592,
+              "any_error_rate": 0.017043233787718964
+            }
+          },
+          "0.25": {
+            "error_rate": 0.0064738059049783605,
+            "negative_false_rate": 0.011355880623116961,
+            "wrong_side_rate": 0.0,
+            "recall": 0.03476903794883621,
+            "coverage": 0.021164529223394013,
+            "precision": 0.7188180941942873,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 437,
+              "correct": 301,
+              "wrong": 136,
+              "false": 136,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 136,
+              "false_rate": 0.011355880623116961
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.0691519450623092,
+              "any_error_rate": 0.01605402897029368
+            }
+          },
+          "0.5": {
+            "error_rate": 0.009209504977580248,
+            "negative_false_rate": 0.016036121938894306,
+            "wrong_side_rate": 0.0,
+            "recall": 0.02132343617141778,
+            "coverage": 0.018299590983871697,
+            "precision": 0.5082203150384969,
+            "counts": {
+              "windows": 20826,
+              "targets": 8892,
+              "negatives": 11934,
+              "outputs": 380,
+              "correct": 189,
+              "wrong": 191,
+              "false": 191,
+              "wrong_side": 0
+            },
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 11934,
+              "outputs": 191,
+              "false_rate": 0.016036121938894306
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "target_recall": 0.028025424383967792,
+              "any_error_rate": 0.013163392536985695
+            }
+          }
+        }
+      }
+    },
+    "case_overview": [
+      {
+        "id": "S6",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 313,
+            "targets": 125,
+            "negatives": 188,
+            "outputs": 6,
+            "correct": 6,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.048,
+            "coverage": 0.019169329073482427,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 188,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 72,
+              "target": 34,
+              "correct": 5,
+              "any_error": 0,
+              "target_recall": 0.14705882352941177,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 313,
+            "targets": 125,
+            "negatives": 188,
+            "outputs": 2,
+            "correct": 2,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.016,
+            "coverage": 0.006389776357827476,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 188,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 72,
+              "target": 34,
+              "correct": 2,
+              "any_error": 0,
+              "target_recall": 0.058823529411764705,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 313,
+            "targets": 125,
+            "negatives": 188,
+            "outputs": 4,
+            "correct": 4,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.032,
+            "coverage": 0.012779552715654952,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 188,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 72,
+              "target": 34,
+              "correct": 2,
+              "any_error": 0,
+              "target_recall": 0.058823529411764705,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 1.4124775700551289
+      },
+      {
+        "id": "S7",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 340,
+            "targets": 149,
+            "negatives": 191,
+            "outputs": 13,
+            "correct": 5,
+            "wrong": 8,
+            "false": 8,
+            "wrong_side": 0,
+            "error_rate": 0.023529411764705882,
+            "negative_false_rate": 0.041884816753926704,
+            "wrong_side_rate": 0.0,
+            "recall": 0.03355704697986577,
+            "coverage": 0.03823529411764706,
+            "precision": 0.38461538461538464,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 191,
+              "outputs": 8,
+              "false_rate": 0.041884816753926704
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 75,
+              "target": 36,
+              "correct": 3,
+              "any_error": 5,
+              "target_recall": 0.08333333333333333,
+              "any_error_rate": 0.06666666666666667
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 340,
+            "targets": 149,
+            "negatives": 191,
+            "outputs": 2,
+            "correct": 2,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.013422818791946308,
+            "coverage": 0.0058823529411764705,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 191,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 75,
+              "target": 36,
+              "correct": 2,
+              "any_error": 0,
+              "target_recall": 0.05555555555555555,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 340,
+            "targets": 149,
+            "negatives": 191,
+            "outputs": 2,
+            "correct": 2,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.013422818791946308,
+            "coverage": 0.0058823529411764705,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 191,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 75,
+              "target": 36,
+              "correct": 1,
+              "any_error": 0,
+              "target_recall": 0.027777777777777776,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 1.3106362965002762
+      },
+      {
+        "id": "S8",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 319,
+            "targets": 138,
+            "negatives": 181,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 181,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 0,
+              "any_error": 0,
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 319,
+            "targets": 138,
+            "negatives": 181,
+            "outputs": 0,
+            "correct": 0,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0,
+            "coverage": 0.0,
+            "precision": null,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 181,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 0,
+              "any_error": 0,
+              "target_recall": 0.0,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 319,
+            "targets": 138,
+            "negatives": 181,
+            "outputs": 1,
+            "correct": 1,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.007246376811594203,
+            "coverage": 0.003134796238244514,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 181,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 1,
+              "any_error": 0,
+              "target_recall": 0.02857142857142857,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 1.5048416978800458
+      },
+      {
+        "id": "S9",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 331,
+            "targets": 144,
+            "negatives": 187,
+            "outputs": 8,
+            "correct": 5,
+            "wrong": 3,
+            "false": 3,
+            "wrong_side": 0,
+            "error_rate": 0.00906344410876133,
+            "negative_false_rate": 0.016042780748663103,
+            "wrong_side_rate": 0.0,
+            "recall": 0.034722222222222224,
+            "coverage": 0.02416918429003021,
+            "precision": 0.625,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 187,
+              "outputs": 3,
+              "false_rate": 0.016042780748663103
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 4,
+              "any_error": 1,
+              "target_recall": 0.11428571428571428,
+              "any_error_rate": 0.0136986301369863
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 331,
+            "targets": 144,
+            "negatives": 187,
+            "outputs": 4,
+            "correct": 3,
+            "wrong": 1,
+            "false": 1,
+            "wrong_side": 0,
+            "error_rate": 0.0030211480362537764,
+            "negative_false_rate": 0.0053475935828877,
+            "wrong_side_rate": 0.0,
+            "recall": 0.020833333333333332,
+            "coverage": 0.012084592145015106,
+            "precision": 0.75,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 187,
+              "outputs": 1,
+              "false_rate": 0.0053475935828877
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 2,
+              "any_error": 1,
+              "target_recall": 0.05714285714285714,
+              "any_error_rate": 0.0136986301369863
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 331,
+            "targets": 144,
+            "negatives": 187,
+            "outputs": 10,
+            "correct": 7,
+            "wrong": 3,
+            "false": 3,
+            "wrong_side": 0,
+            "error_rate": 0.00906344410876133,
+            "negative_false_rate": 0.016042780748663103,
+            "wrong_side_rate": 0.0,
+            "recall": 0.04861111111111111,
+            "coverage": 0.030211480362537766,
+            "precision": 0.7,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 187,
+              "outputs": 3,
+              "false_rate": 0.016042780748663103
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 4,
+              "any_error": 2,
+              "target_recall": 0.11428571428571428,
+              "any_error_rate": 0.0273972602739726
+            }
+          }
+        },
+        "descriptive_drift": 1.5039523470422234
+      },
+      {
+        "id": "S10",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 312,
+            "targets": 129,
+            "negatives": 183,
+            "outputs": 6,
+            "correct": 6,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.046511627906976744,
+            "coverage": 0.019230769230769232,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 183,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 71,
+              "target": 34,
+              "correct": 6,
+              "any_error": 0,
+              "target_recall": 0.17647058823529413,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 312,
+            "targets": 129,
+            "negatives": 183,
+            "outputs": 3,
+            "correct": 3,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.023255813953488372,
+            "coverage": 0.009615384615384616,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 183,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 71,
+              "target": 34,
+              "correct": 3,
+              "any_error": 0,
+              "target_recall": 0.08823529411764706,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 312,
+            "targets": 129,
+            "negatives": 183,
+            "outputs": 4,
+            "correct": 3,
+            "wrong": 1,
+            "false": 1,
+            "wrong_side": 0,
+            "error_rate": 0.003205128205128205,
+            "negative_false_rate": 0.00546448087431694,
+            "wrong_side_rate": 0.0,
+            "recall": 0.023255813953488372,
+            "coverage": 0.01282051282051282,
+            "precision": 0.75,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 183,
+              "outputs": 1,
+              "false_rate": 0.00546448087431694
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 71,
+              "target": 34,
+              "correct": 2,
+              "any_error": 1,
+              "target_recall": 0.058823529411764705,
+              "any_error_rate": 0.014084507042253521
+            }
+          }
+        },
+        "descriptive_drift": 1.735853693876603
+      },
+      {
+        "id": "S11",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 333,
+            "targets": 143,
+            "negatives": 190,
+            "outputs": 4,
+            "correct": 4,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.027972027972027972,
+            "coverage": 0.012012012012012012,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 190,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 4,
+              "any_error": 0,
+              "target_recall": 0.11428571428571428,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 333,
+            "targets": 143,
+            "negatives": 190,
+            "outputs": 3,
+            "correct": 3,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.02097902097902098,
+            "coverage": 0.009009009009009009,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 190,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 3,
+              "any_error": 0,
+              "target_recall": 0.08571428571428572,
+              "any_error_rate": 0.0
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 333,
+            "targets": 143,
+            "negatives": 190,
+            "outputs": 4,
+            "correct": 4,
+            "wrong": 0,
+            "false": 0,
+            "wrong_side": 0,
+            "error_rate": 0.0,
+            "negative_false_rate": 0.0,
+            "wrong_side_rate": 0.0,
+            "recall": 0.027972027972027972,
+            "coverage": 0.012012012012012012,
+            "precision": 1.0,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 190,
+              "outputs": 0,
+              "false_rate": 0.0
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 73,
+              "target": 35,
+              "correct": 2,
+              "any_error": 0,
+              "target_recall": 0.05714285714285714,
+              "any_error_rate": 0.0
+            }
+          }
+        },
+        "descriptive_drift": 1.4252450795612117
+      },
+      {
+        "id": "S12",
+        "metadata": {
+          "source": "S0\u2013S3",
+          "probability": "S4",
+          "risk": "S5"
+        },
+        "thresholds": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": 0.9258212608373881,
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": 0.9182441114826567,
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": 0.8533904958292359
+        },
+        "clean": {
+          "{\"k\":1,\"kind\":\"baseline\",\"penalty\":0.0}": {
+            "windows": 366,
+            "targets": 160,
+            "negatives": 206,
+            "outputs": 4,
+            "correct": 3,
+            "wrong": 1,
+            "false": 1,
+            "wrong_side": 0,
+            "error_rate": 0.00273224043715847,
+            "negative_false_rate": 0.0048543689320388345,
+            "wrong_side_rate": 0.0,
+            "recall": 0.01875,
+            "coverage": 0.01092896174863388,
+            "precision": 0.75,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 206,
+              "outputs": 1,
+              "false_rate": 0.0048543689320388345
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 78,
+              "target": 37,
+              "correct": 3,
+              "any_error": 1,
+              "target_recall": 0.08108108108108109,
+              "any_error_rate": 0.01282051282051282
+            }
+          },
+          "{\"k\":1,\"kind\":\"quality\",\"penalty\":0.5}": {
+            "windows": 366,
+            "targets": 160,
+            "negatives": 206,
+            "outputs": 3,
+            "correct": 2,
+            "wrong": 1,
+            "false": 1,
+            "wrong_side": 0,
+            "error_rate": 0.00273224043715847,
+            "negative_false_rate": 0.0048543689320388345,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0125,
+            "coverage": 0.00819672131147541,
+            "precision": 0.6666666666666666,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 206,
+              "outputs": 1,
+              "false_rate": 0.0048543689320388345
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 78,
+              "target": 37,
+              "correct": 2,
+              "any_error": 1,
+              "target_recall": 0.05405405405405406,
+              "any_error_rate": 0.01282051282051282
+            }
+          },
+          "{\"k\":3,\"kind\":\"quality\",\"penalty\":0.0}": {
+            "windows": 366,
+            "targets": 160,
+            "negatives": 206,
+            "outputs": 4,
+            "correct": 2,
+            "wrong": 2,
+            "false": 2,
+            "wrong_side": 0,
+            "error_rate": 0.00546448087431694,
+            "negative_false_rate": 0.009708737864077669,
+            "wrong_side_rate": 0.0,
+            "recall": 0.0125,
+            "coverage": 0.01092896174863388,
+            "precision": 0.5,
+            "rest": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "delay": {
+              "windows": 206,
+              "outputs": 2,
+              "false_rate": 0.009708737864077669
+            },
+            "other": {
+              "windows": 0,
+              "outputs": 0,
+              "false_rate": null
+            },
+            "events": {
+              "scored": 78,
+              "target": 37,
+              "correct": 2,
+              "any_error": 2,
+              "target_recall": 0.05405405405405406,
+              "any_error_rate": 0.02564102564102564
+            }
+          }
+        },
+        "descriptive_drift": 1.7767129810350708
+      }
+    ],
+    "reliability_macro": {
+      "baseline": {
+        "unscaled": {
+          "nll": 0.6574331180621196,
+          "brier": 0.43018828944866655,
+          "top_ece": 0.10550760709201676,
+          "active_ece": 0.12805532485212934
+        },
+        "scaled": {
+          "nll": 0.6079749554104177,
+          "brier": 0.41310045742571005,
+          "top_ece": 0.062195694963716595,
+          "active_ece": 0.10103377794020707
+        }
+      },
+      "quality": {
+        "unscaled": {
+          "nll": 0.6525971593870276,
+          "brier": 0.4363954375371664,
+          "top_ece": 0.09558930992576695,
+          "active_ece": 0.11921656422890284
+        },
+        "scaled": {
+          "nll": 0.6105337527193722,
+          "brier": 0.4190699775781435,
+          "top_ece": 0.06973172205227988,
+          "active_ece": 0.09651668374852787
+        }
+      }
+    }
+  },
+  "primary_guard_passed": false,
+  "cross_date_proxy_guard_passed": false
+}

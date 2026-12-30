@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.4.0 — channel quality monitoring and robust cross-day neural decoding**
+**v0.5.0 — offline risk-constrained cue-based command rejection**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.4.0 shows preliminary robustness to injected channel corruption on real H1 data and independent FALCON M2 macaque data; independent human validation and clinical safety have not been demonstrated. This is research software, not a medical device or clinical safety guarantee.
+v0.5.0 adds a new human cue-based command-rejection benchmark with explicit Do Nothing labels and independent method-test participants. Confidence calibration and fault-risk suppression show useful preliminary results, but the primary recall-improvement hypothesis failed. No clinical safety or asynchronous-control claim. This is research software, not a medical device or clinical safety guarantee.
+
+## v0.5.0 evidence — negative primary finding
+
+New NEMAR nm001425 v1.0.0 real human neural dataset, 6 BrainGate2 participants, explicit Do Nothing and instructed movement labels. Development on T5/T11/T15; independent method validation on T12/T16/T17 with person-specific earlier-block calibration. At the locked 1% calibration risk budget, baseline clean recall 11.68%, error 0.02455%; the selected 3-window evidence policy rejected all commands (0% recall, not success). Baseline temperature-scaled NLL improved 0.08488 → 0.04753. Under simulated channel corruption, single-window quality protection reduced macro error 6.8374% → 0.00731% while recall dropped 14.16% → 2.15%. H1 real cross-date phase proxy likewise did not improve clean recall at no higher error; some fault conditions exceeded risk caps. No evidence of clinical safety or solved recall-risk tradeoff.
+
+- [v0.5.0 methods, results and replay](docs/v050-results.md)
+- [Prospective protocol](docs/v050-protocol.md)
+- [NEMAR data lock](benchmarks/mosaic-v050-lock.json)
+- [Full frozen development selection (gzip)](benchmarks/v050-selection.json.gz)
+- [Aggregate results](benchmarks/v050-summary.json) and [full final results (gzip)](benchmarks/v050-final.json.gz)
 
 ## v0.4.0 evidence
 
@@ -70,11 +80,11 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.2.0: real H1 reference loader, pinned provenance, official public minival baseline, chronological split. **Completed locally** (official internal score mismatch documented).
 - v0.3.0: zero-/few-shot cross-day adaptation with controlled calibration budgets. **Completed locally** (preliminary one-participant results, no clinical claims).
 - v0.4.0: channel failure detection, simulated corruption, cross-day robustness, external macaque dataset. **Completed locally; preliminary external replication passed, important limitations documented.**
-- v0.5.0: risk-coverage, calibration, error/recall evidence and paired uncertainty.
-- v0.6.0: independent replication, official evaluator integration, paper-ready methods/results/limitations.
+- v0.5.0: cue-based risk/coverage, calibration, error/recall, cross-date phase proxy and stress tests. **Completed benchmark; primary recall-improvement hypothesis failed.**
+- v0.6.0: address conservative rejection and onset evidence, improve risk-constrained recall, seek new independent longitudinal human data and paper-ready reproducibility.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
