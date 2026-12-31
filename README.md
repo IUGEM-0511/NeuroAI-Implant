@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.7.0 — sparse inhibition evidence and discriminant feature space**
+**v1.8.0 — time-resolved inhibition and stimulus/response confound controls**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.7.0 investigates pairwise discriminant feature spaces, separate successful/failed-stop prototypes, statistical shrinkage, equal-rank PCA and binary Fisher controls, soft evidence fusion and independent risk auditing. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+v1.8.0 investigates common Go-aligned temporal features, pre-Go baseline adjustment, separate successful/failed-stop outcomes, equal-duration pre-/post-button and nuisance-matched stop controls with independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+
+## v1.8.0 evidence — early neural signals do not establish intent isolation
+
+Expanded nm000465 v1.0.2 to six metadata-selected participants: 1,052 verified explicit behavioral trials, including 522 from three new participants. Only good DBS channels. Fixed Go cue +200 ms primary, no response or outcome features; same 1% risk budget and >=10% recall. Reused suffix 4/51 Go recall and 3/87 errors, new distinct-participant suffix 17/50 and 14/82. Independent audit 0/6. No superiority over stationary raw under risk constraints. Equal-duration windows and stop outcome strata reveal inconsistent separation; only two strictly timing-agreement matched pairs across six participants. Button-associated phases are not actual muscle movement onset; cues and motor feedback confounds not eliminated. This is a within-recording retrospective study, not chronic or asynchronous BCI control.
+
+- [v1.8.0 protocol](docs/v180-protocol.md)
+- [v1.8.0 results](docs/v180-results.md)
 
 ## v1.7.0 evidence — separation gains do not establish risk-constrained decoding
 
@@ -213,7 +220,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v1.5.0: evidence-sufficiency triage, source reservation ablation, early-pool supplemental calibration, support failure and drift separated; new labelled go/no-go file-order task. **Strict independent audit failed.**
 - v1.6.0: class-specific shifts, disjoint verification, non-expanding support, target/exclusive/relative-margin ablation, new STN active-inhibition auxiliary. **Primary superiority and strict audit failed.**
 - v1.7.0: rare inhibition evidence, pairwise Fisher features, same-rank PCA and shrinkage controls, new explicitly labelled stop-task records. **Primary superiority and strict audit failed.**
-- Next: v1.8.0; cue/response-confound controls and time-resolved inhibition features, independently audited risk and nonzero useful recall.
+- v1.8.0: fixed cue-time evidence, matched pre-/post-button and same-stop diagnostic controls, expanded explicit Stop task from three to six participants. **Primary risk-constrained and intent-isolation objectives not demonstrated.**
+- Next: v1.9.0; same-stimulus outcome evidence with verified pre-response or motor onset labels, independent risk audits and minimum useful recall.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
