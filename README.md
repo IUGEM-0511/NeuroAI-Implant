@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.2.0 — target/background contrastive evidence and restricted personalization**
+**v1.3.0 — coverage-aware active calibration and non-target prototypes**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.2.0 studies target/background contrastive learning, class-balanced hard negative mining, constrained local updates and fresh independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, ..., v1.9.0, v2.0.0).
+v1.3.0 investigates equal-budget active event acquisition, coverage-aware difficult negative selection, frozen-target class prototypes, restricted background updates and independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, ..., v1.9.0, v2.0.0).
+
+## v1.3.0 evidence — acquisition efficiency is not calibrated decoding
+
+Matched prior-version 26 date/session suffixes (1,074 events): active queried 147 whole events, the same as fixed; obtained 61 vs 47 high-score difficult background phases and 37 vs 36 background class-date combinations with >=2 labels. Five target-absent dates permit background-only candidate updates; no trusted updates accepted. Active candidate 63/360 targets and 62/1074 errors vs fixed candidate 64/360 and 62/1074; trusted methods fell back to source prototype (60/360 and 59/1074). Same additional tuning and audit annotation costs.
+
+Independent-participant auxiliary AJILE12 expansion: two previously unused participants, six actual dates, 432 verified clips, two held-out suffixes (72 events, 32 targets). Source direct 18/32 targets and 15/72 errors; trusted active/fixed 15/32 and 6/72; active candidate 15/32 and 5/72 (diagnostic only). Across **28 suffixes and 1,146 test events**, active vs fixed found 67 vs 50 difficult background phases at 161 labels each, identical >=2-event coverage (40 class-dates). Trusted recall 75/392 (19.13%) and errors 65/1146 (5.67%), both selectors identical; no strict paired gain or audit release on any date. Strict gated recall 0/392. Not a clinical safety claim: natural wrist behavior is not control intent, long-rest/ordinary-activity intent labels remain incomplete.
+
+- [Results, data discovery and replay](docs/v130-results.md)
+- [Frozen protocol](docs/v130-protocol.md)
+- Detailed per-date outcomes and range locks in private archive; no raw human recordings or trained weights uploaded.
 
 ## v1.2.0 evidence — coverage and risk, not just separability
 
@@ -159,7 +169,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.10.0: multi-date sequential risk evidence and nonzero recall floor, two new longitudinal datasets (one new participant, one existing person/new task). **Completed; main hypothesis and strict gates failed.**
 - v1.1.0: direct target evidence, 4/8/16-trial constrained personalization, independent risk audit, selective historical evidence, two new longitudinal ECoG participants.
 - v1.2.0: contrastive target/background learning, class-specific hard negatives, restricted update, new instructed typing auxiliary data.
-- Next: v1.3.0; focus on class/endpoint coverage and event-risk stability, rather than model complexity.
+- v1.3.0: coverage-aware active calibration, difficult negative acquisition, frozen-target background prototypes, two new longitudinal AJILE participants. **Primary superiority and strict audit failed.**
+- Next: v1.4.0; coverage-constrained acquisition, prototype uncertainty, stratified fixed-budget comparator and independent risk exposure.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
