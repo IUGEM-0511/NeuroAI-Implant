@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.1.0 — few-shot personalized target evidence and independent risk audit**
+**v1.2.0 — target/background contrastive evidence and restricted personalization**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,15 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.1.0 examines direct target-evidence scoring without hard argmax exclusion, source-anchored few-shot adaptation, separate neural/risk drift monitors, selective evidence inheritance, and disjoint tuning/audit/test folds. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, ..., v1.9.0, v2.0.0).
+v1.2.0 studies target/background contrastive learning, class-balanced hard negative mining, constrained local updates and fresh independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, ..., v1.9.0, v2.0.0).
+
+## v1.2.0 evidence — coverage and risk, not just separability
+
+Matched reused dates: 20 suffixes, 1,002 events. Direct baseline 56/288 targets (19.44%) and 50/1002 any-error events (4.99%); contrastive source 54/288 (18.75%), 47/1002 (4.69%); hard-negative/trusted fallback 54/288, 48/1002 (4.79%). Date-macro phase AUC improved from .761 to .789 for contrastive; hard-negative .780. Only 1/20 met class-coverage floor and no updates accepted. New independent instructed typing auxiliary: two new people, ten ordinal sessions, 240 trial cue windows, six test sessions and 72 test events (mixed preparation and attempted typing; no longitudinal explicit rest or negative-only exposure). Across all 26 suffixes, trusted updates 0, strict audit releases 0, no paired primary superiority. No clinical safety or prospective control claim.
+
+- [Aggregate results and replay](docs/v120-results.md)
+- [Frozen protocol](docs/v120-protocol.md)
+- Detailed provenance and per-session outcomes only in private archive.
 
 ## v1.1.0 evidence — target evidence recovery is not risk control
 
@@ -150,10 +158,11 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.9.0: uncertainty-aware risk calibration, causal alignment, quality budget and new cued imagery data. **Completed experiment; primary guard and statistical gate failed.**
 - v0.10.0: multi-date sequential risk evidence and nonzero recall floor, two new longitudinal datasets (one new participant, one existing person/new task). **Completed; main hypothesis and strict gates failed.**
 - v1.1.0: direct target evidence, 4/8/16-trial constrained personalization, independent risk audit, selective historical evidence, two new longitudinal ECoG participants.
-- Next: v1.2.0; retain research focus on prospective risk/recall constraints and stronger independent intent data.
+- v1.2.0: contrastive target/background learning, class-specific hard negatives, restricted update, new instructed typing auxiliary data.
+- Next: v1.3.0; focus on class/endpoint coverage and event-risk stability, rather than model complexity.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
