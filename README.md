@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.5.0 — re-engagement force proxies and event risk evidence**
+**v2.6.0 — fluctuation-tolerant force evidence and multiscale event accounting**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.5.0 studies stable force under continuous engagement, plateau-to-plateau force changes and nonoverlapping decision block risks. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v2.6.0 studies fluctuation-tolerant force support with capped fit/local noise thresholds and multiscale risk counts. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v2.6.0 evidence — partial hold coverage recovery and independent noninvasive physiology
+
+Reused nm000405 73 runs/16 people, 101401 slots, v2.5 hold 3 -> 467 (383 fluctuating); v2.4 2292, no low holds recovered. Preserve 1581 onset targets, 476 uncertain force-adjustment slots/293 episodes, no new targets. 1/73 complete gate (one anchor); two binary policies fail joint tune/audit. Diagnostic 14/372 errors for both; 1s wrong blocks 13/75 -> 12/75, recall 1/5; actual reject-all recall 0. Nominal 1057 independent zero-error exposures needed per endpoint; 1828 candidate run-disjoint 1s blocks -> 924 2s/388 5s, 0/10 gate, no actual new audits. Fresh external noninvasive nm001093 (3 participants, 17 verified assets) fixed vs adaptive held-out 7 -> 314 axis-hold slots, 7 -> 309 EMG-supported, unique decisions 7 -> 268 with 263 EMG-supported; EMG background support 563/583, no specificity/intent proof. All 46 nm000397 invasive signal runs remain unopened; no new invasive + EMG + force dataset qualified. 1% risk / 10% recall unmet.
+
+- [v2.6.0 protocol](docs/v260-protocol.md)
+- [v2.6.0 results](docs/v260-results.md)
 
 ## v2.5.0 evidence — stable force label collapse; event risk exposes audit shortfall
 
