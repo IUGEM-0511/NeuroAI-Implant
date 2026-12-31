@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.10.0 — offline longitudinal risk evidence and sequential confidence**
+**v1.1.0 — few-shot personalized target evidence and independent risk audit**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.10.0 studies evidence fusion across dated sessions, anytime confidence sequences under explicit stationarity assumptions, dependence-sensitive effective sample sizes, drift reset and an absolute 10% target-event recall floor. Core risk/recall hypothesis remains unverified. Research-only; no device or clinical claims.
+v1.1.0 examines direct target-evidence scoring without hard argmax exclusion, source-anchored few-shot adaptation, separate neural/risk drift monitors, selective evidence inheritance, and disjoint tuning/audit/test folds. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, ..., v1.9.0, v2.0.0).
+
+## v1.1.0 evidence — target evidence recovery is not risk control
+
+20 held-out date suffixes from eight participant/task instances, 1,002 test events. Matched frozen legacy: 44/288 targets (15.28%), 10/1002 errors (1.00% rounded; class caps failed). Current-date direct evidence: 56/288 (19.44%), 50/1002 (4.99%); primary up-to-16-trial update: 30/288 (10.42%), 42/1002 (4.19%). On two new AJILE participants (seven recording dates, 504 verified ECoG clips), direct target evidence reached 26/48 targets (54.17%) but 13/108 errors (12.04%); primary 9/48 and 5/108. Neither paired no-increased-risk superiority nor strict audit passed any test date. Gates reject all (zero recall), not safe useful control. Neural drift 16/20, primary label risk alarms 2/20 with eight observed breach dates; history retained only for frozen legacy on two dates.
+
+- [Aggregate methods, results and replay instructions](docs/v110-results.md)
+- Detailed frozen protocol, new data provenance lock and outcomes in private experiment archive; no new raw data, weights or detailed participant/clip metadata publicly uploaded.
 
 ## v0.10.0 evidence — historical evidence is not necessarily transferable
 
@@ -142,7 +149,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.8.0: layered nuisance separation, class-event and direction risk, quality and drift ablations; two independent new ECoG participants. **Completed experiment; primary guard failed.**
 - v0.9.0: uncertainty-aware risk calibration, causal alignment, quality budget and new cued imagery data. **Completed experiment; primary guard and statistical gate failed.**
 - v0.10.0: multi-date sequential risk evidence and nonzero recall floor, two new longitudinal datasets (one new participant, one existing person/new task). **Completed; main hypothesis and strict gates failed.**
-- Next: direct target-evidence scoring, constrained new-date few-shot model adaptation with independent auditing, risk-specific shift detection.
+- v1.1.0: direct target evidence, 4/8/16-trial constrained personalization, independent risk audit, selective historical evidence, two new longitudinal ECoG participants.
+- Next: v1.2.0; retain research focus on prospective risk/recall constraints and stronger independent intent data.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
