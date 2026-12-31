@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.4.0 — minimum class coverage and non-target prototype uncertainty**
+**v1.5.0 — calibration evidence sufficiency and target support recovery**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.4.0 investigates minimum class coverage, equal-budget fixed/random/predicted-stratified/active acquisition, uncertainty-shrunken background updates, source-calibrated novelty rejection and independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+v1.5.0 investigates minimum target/background evidence, class-balanced source reservations, uncertainty-triggered early calibration, target support failure versus feature drift, and independent risk auditing. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+
+## v1.5.0 evidence — support recovery is not risk-constrained improvement
+
+30 validation suffixes, 14 participant/task instances, 1,200 test events (419 targets); one new metadata-selected, lower-coverage AJILE participant with 108 verified clips across three dates. Balanced source reservation of 50% restores target-radius availability to 25/30 vs 6/30 legacy but raises empirical errors. Dynamic supplemented candidate 71/419 target recall (16.95%) and 61/1200 errors (5.08%) vs legacy novelty 19/419 (4.53%) and 12/1200 (1.00%). Dynamic 340/347 early labels, sufficient full class evidence 1/30; target source support failure on 14/30. No paired strictly improved policy or independent risk audit release; gated recall 0/419. Mixed-day radii exploratory, not valid conformal risk guarantees. Natural movement is not subjective control intent.
+
+Separate instructed Go/No-Go condition auxiliary: 651 complete exported epochs from two eligible participants, 110 held-out file-order test epochs. Dynamic candidate 75/75 Go recall, 16/35 No-Go erroneous events; independent audit 0/2. Figure exports are not dates; this is trial-condition discrimination, not asynchronous command control.
+
+- [Aggregate evidence and reproduction](docs/v150-results.md)
+- [Frozen protocol](docs/v150-protocol.md)
+- Private detailed results, locks and hashes retained; no raw human data or weights published.
 
 ## v1.4.0 evidence — calibration sufficiency limits active acquisition and novelty rejection
 
@@ -181,10 +191,12 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v1.2.0: contrastive target/background learning, class-specific hard negatives, restricted update, new instructed typing auxiliary data.
 - v1.3.0: coverage-aware active calibration, difficult negative acquisition, frozen-target background prototypes, two new longitudinal AJILE participants. **Primary superiority and strict audit failed.**
 - v1.4.0: minimum coverage, five acquisition strategies at three budgets, prototype uncertainty, source novelty, one new AJILE participant. **Strict guard and audit failed.**
-- Next: v1.5.0; target-support recovery, calibration sufficiency, nondegenerate unknown-context evaluation and better independent risk exposure.
+- v1.5.0: evidence-sufficiency triage, source reservation ablation, early-pool supplemental calibration, support failure and drift separated; new labelled go/no-go file-order task. **Strict independent audit failed.**
+- Next: v1.6.0; target-support adaptation, class-conditional rejection, and independent risk exposure.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. [Rigotti-Thompson et al. motor preparation](https://doi.org/10.82901/nemar.nm001433), CC0-1.0, [upstream](https://doi.org/10.5061/dryad.brv15dvr9). Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+
