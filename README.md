@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.7.0 — offline hard-negative learning and event-level risk**
+**v0.8.0 — offline nuisance separation and layered event risk**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,18 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.7.0 separates rest, delay, non-target and target movement, compares hard-negative/prototype training and temporal accumulation, and adds joint window/trial error calibration and quality-aware rejection. The primary frozen hypothesis did not pass. Research-only, not a clinical device or safety guarantee.
+v0.8.0 compares source nuisance-subspace residualization, separate target-vs-negative-state heads, class-event and direction-specific thresholds, quality protection and causal drift rejection. Primary frozen recall-without-increased-risk hypothesis remains unmet. Research-only, not a clinical device or safety guarantee.
+
+## v0.8.0 evidence — distinct background states and layered risk
+
+On 659 previously evaluated Mosaic trials, v0.7 fixed3 event recall/error was 33.33%/0.416%; frozen v0.8 19.44%/0.765%. Selected class-event error: rest 0%, delay 0.470%, other 0.195%; state identification remains poor (0/30 labelled rest windows correct). Across 81 simulated channel-failure conditions, selected quality branch 4.66% event recall/1.70% error; without quality 20.81%/16.07%. Drift ablation 1.57%/0.205%. Recall suppression still severe.
+
+**New AJILE12 cohort:** two previously unused participants, six dates, 330 verified clips and 111 held-out events, four coarse categories (Sleep/rest, Inactive, ordinary activity, annotated wrist reach). v0.7 fixed3 9.375% event recall/0 observed errors; frozen v0.8 15.625%/0.893%, one rest error, class-event error 3.125% exceeds 1% class cap. Drift ablation 9.375%/0 observed errors. No independent superiority; no medically verified sleep/wake or cognitive intent labels, no continuous-control claims. This is a naturalistic movement/rest auxiliary validation, not independent directional intent.
+
+- [Methods, results and replay](docs/v080-results.md)
+- [Frozen protocol](docs/v080-protocol.md)
+- [External metadata/range hash lock](benchmarks/ajile-v080-lock.json)
+- Detailed derived experiment archives retained privately; no raw signals/models published.
 
 ## v0.7.0 evidence — event-level risks and difficult negatives
 
@@ -105,7 +116,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.5.0: cue-based risk/coverage, calibration, error/recall, cross-date phase proxy and stress tests. **Completed benchmark; primary recall-improvement hypothesis failed.**
 - v0.6.0: two-stage decoding, adaptive evidence, rare targets, new independent longitudinal ECoG movement/rest task. **Completed experiment; no-increased-risk hypothesis failed.**
 - v0.7.0: four-state separation, hard negatives and prototypes, joint event risk, quality rejection and new longitudinal ECoG participant. **Completed benchmark; primary guard failed.**
-- Next: distinguish difficult non-target activities, quality thresholds with recall protection, longer calibration and new longitudinal direction-labelled data.
+- v0.8.0: layered nuisance separation, class-event and direction risk, quality and drift ablations; two independent new ECoG participants. **Completed experiment; primary guard failed.**
+- Next: richer negative-state annotations, calibrated risk uncertainty and quality/recall trade-off, additional longitudinal direction-labelled data.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
