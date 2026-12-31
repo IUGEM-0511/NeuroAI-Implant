@@ -1,0 +1,383 @@
+{
+  "dataset": "nm001426",
+  "version": "v1.0.1",
+  "license": "CC0-1.0",
+  "runs": [
+    "sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05",
+    "sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10",
+    "sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01",
+    "sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01",
+    "sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02",
+    "sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02",
+    "sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01",
+    "sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01",
+    "sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01",
+    "sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01"
+  ],
+  "assets": [
+    {
+      "path": "README.md",
+      "size": 2482,
+      "checksum_algorithm": "git",
+      "checksum": "fa93b9037fbabc123327824904269517c44ba5bb",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/README.md"
+    },
+    {
+      "path": "dataset_description.json",
+      "size": 1593,
+      "checksum_algorithm": "git",
+      "checksum": "d5b00bd20286df5c5a5b3d142965c0f0b0029fe9",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/dataset_description.json"
+    },
+    {
+      "path": "sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "cb39f83ea407f62861c1926cf7af7fd3486899dc",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_events.tsv",
+      "size": 4641,
+      "checksum_algorithm": "git",
+      "checksum": "499dd8624bd7d19202d08ed81f1a3c5aa1f4545b",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_ieeg.eeg",
+      "size": 24082176,
+      "checksum_algorithm": "sha256",
+      "checksum": "b94cbace2699ee8d767580697fb0c320142ae72debec88e7bb619921427c100c",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "8e978a9d5430fadbfa70945d22b60850ba46d4f2",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "5812133fa5324fc4e5156c9f42ecac1cb50f281d",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20190508/ieeg/sub-T5_ses-20190508_task-singleletters_run-05_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "96a98c787242a58466d93b3e53a4b6ae940eb0aa",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_events.tsv",
+      "size": 7504,
+      "checksum_algorithm": "git",
+      "checksum": "c743ae345c9ce754fcfdcd7f6d0d714f21c2172b",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_ieeg.eeg",
+      "size": 41674752,
+      "checksum_algorithm": "sha256",
+      "checksum": "a207186f0570e2db800b8ab0b7ba40c8efbdccea32f6228dbbd2856025a46e41",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "eb9ae944e2f84557a23aa24a6fb89f76db04532c",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "0a32a02c6c87a97a605c3511f9c1de2ba4f6bba4",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191125/ieeg/sub-T5_ses-20191125_task-singleletters_run-10_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "4a8ae8c22254a41f154df9cdb525fe580903067a",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_events.tsv",
+      "size": 7484,
+      "checksum_algorithm": "git",
+      "checksum": "bbecb48bd635d4bb1772ef8df38cf14564c45282",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_ieeg.eeg",
+      "size": 39399168,
+      "checksum_algorithm": "sha256",
+      "checksum": "369008c6a765182d763e6773aa5ce7a277ac666d49b9c1663e563cd3d7768bc6",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "a54512ffa0a00c83bbbf6c85cd7953a0f6135e98",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "a59fde5d3d6694d45535e769f0ababb48543e994",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191209/ieeg/sub-T5_ses-20191209_task-singleletters_run-01_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "336ea49a40db88844fd145b8c850ceeb2904fbc7",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_events.tsv",
+      "size": 7460,
+      "checksum_algorithm": "git",
+      "checksum": "6579e75bb1ed4b43bcd02956968d37652c5f941e",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_ieeg.eeg",
+      "size": 36964608,
+      "checksum_algorithm": "sha256",
+      "checksum": "7b52b6a503cf1730a662c9f5682c2b8212e1391861af15b8c58e83c3f4be3430",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "6fd9b8cef292cc2c83b6864c67b86f9dc930a99c",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "5e974850c9be39baebc8a7f998a8f02f385c3e2b",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191211/ieeg/sub-T5_ses-20191211_task-singleletters_run-01_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "b67fb4565e8705fac60edfae410a5c2c007a9d24",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_events.tsv",
+      "size": 7489,
+      "checksum_algorithm": "git",
+      "checksum": "8d0d0bf49701da2251df81ddfeb636cb1a4565b4",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_ieeg.eeg",
+      "size": 40538880,
+      "checksum_algorithm": "sha256",
+      "checksum": "e5bd0b88bb5febc450f8a24eee08a8ac3d0d58954b314197cc4cd955861fcb39",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "442ef1cd5510cc371271cc0d6ed17dce6588e425",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "6003d558a4f35b8df19057b164d908b7ae65ae8e",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191218/ieeg/sub-T5_ses-20191218_task-singleletters_run-02_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "01f947a2c9f0f20089b5589395c7755d976b55df",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_events.tsv",
+      "size": 7512,
+      "checksum_algorithm": "git",
+      "checksum": "4a301155af1fcf89983c44fd40474a29b968ac56",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_ieeg.eeg",
+      "size": 42856704,
+      "checksum_algorithm": "sha256",
+      "checksum": "354cf5f53938d23b157da9ddaa091ae0b186fbcdd9e143a4729741c58085695d",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "57f84d20142adc43da914bd8a60f7219428a7fa5",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "bafc6aaf50a75f27596893d748a85896cb044e0b",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20191220/ieeg/sub-T5_ses-20191220_task-singleletters_run-02_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "0896d3365fd57a4ee4a018cf5ea0bfa718141bd7",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_events.tsv",
+      "size": 7466,
+      "checksum_algorithm": "git",
+      "checksum": "4126ce53e94f7e825cf662fe2e33ec3a58c3e7e4",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_ieeg.eeg",
+      "size": 37184256,
+      "checksum_algorithm": "sha256",
+      "checksum": "07a6cbb7c507ece31c571b25914a62c94ca742ae3d611779f5236fba075944a0",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "1c369459535add6a1973583189b38be2cb56063b",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "4bfb2c77b799b10f6b2eaba4f9a414ccc0123691",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200106/ieeg/sub-T5_ses-20200106_task-singleletters_run-01_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "e77b51931a9ff3246ab7640d4c6885b7e7c9f700",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_events.tsv",
+      "size": 7468,
+      "checksum_algorithm": "git",
+      "checksum": "025424e68e939868b33d96fb5e58d385fdabb4b6",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_ieeg.eeg",
+      "size": 37561344,
+      "checksum_algorithm": "sha256",
+      "checksum": "3ac0978b3ff633005f06e5a42b5f392f2c3b31fd740804aba5909d65bde6e1b7",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "2d4858f600ac3af41fc510bc3b8b20df23a1b909",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "98ac492c0d94252db0980eb2ad022b150c6188f7",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200108/ieeg/sub-T5_ses-20200108_task-singleletters_run-01_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "20f4dc118d61b9f726516068df7322a3a13da24f",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_events.tsv",
+      "size": 7466,
+      "checksum_algorithm": "git",
+      "checksum": "925411008c3028ab2a9f2ad9e3aff15aaa310fae",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_ieeg.eeg",
+      "size": 37209600,
+      "checksum_algorithm": "sha256",
+      "checksum": "6524b17dcccd9c442e5b6689ba88ab934fbce4c13dbefdbfaec63106eea77f8f",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_ieeg.json",
+      "size": 563,
+      "checksum_algorithm": "git",
+      "checksum": "b4675499f1037a3e041ba1a2e5aa6af413576c50",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "6902901822dc83f7290887738ed7cc9d48b47d8f",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200113/ieeg/sub-T5_ses-20200113_task-singleletters_run-01_ieeg.vhdr"
+    },
+    {
+      "path": "sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_channels.tsv",
+      "size": 13908,
+      "checksum_algorithm": "git",
+      "checksum": "f90be18e2f57287e7bf76f6e7e5a2b73e80ecbaf",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_channels.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_events.tsv",
+      "size": 7466,
+      "checksum_algorithm": "git",
+      "checksum": "5204fc08716607a84371706cf54c9f0ec027f14b",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_events.tsv"
+    },
+    {
+      "path": "sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_ieeg.eeg",
+      "size": 37900032,
+      "checksum_algorithm": "sha256",
+      "checksum": "ea45415d01c8c56a64782d24a569476e4003497546df9c64db601a1a7dc48815",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_ieeg.eeg"
+    },
+    {
+      "path": "sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_ieeg.json",
+      "size": 564,
+      "checksum_algorithm": "git",
+      "checksum": "ad6facaf036505ba538e6294def8b22b0f49caf3",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_ieeg.json"
+    },
+    {
+      "path": "sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_ieeg.vhdr",
+      "size": 4329,
+      "checksum_algorithm": "git",
+      "checksum": "b2852429413e0361cd0afd2e0d519fe3c117058c",
+      "url": "https://data.nemar.org/nm001426/v1.0.1/sub-T5/ses-20200115/ieeg/sub-T5_ses-20200115_task-singleletters_run-01_ieeg.vhdr"
+    }
+  ]
+}

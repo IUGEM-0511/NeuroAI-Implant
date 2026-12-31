@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.9.0 — offline risk uncertainty and causal cross-session calibration**
+**v0.10.0 — offline longitudinal risk evidence and sequential confidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,19 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.9.0 isolates risk calibration using a fixed logistic source decoder, disjoint probability/tune/audit trials, exact finite-sample risk bounds, causal unsupervised alignment and quality-dependent risk constraints. Primary improvement remains unmet. Research-only, not a clinical device or safety guarantee.
+v0.10.0 studies evidence fusion across dated sessions, anytime confidence sequences under explicit stationarity assumptions, dependence-sensitive effective sample sizes, drift reset and an absolute 10% target-event recall floor. Core risk/recall hypothesis remains unverified. Research-only; no device or clinical claims.
+
+## v0.10.0 evidence — historical evidence is not necessarily transferable
+
+17 held-out date suffixes over six participant/task instances. Reused AJILE (seven dates): 36/153 correct target events (23.53% pooled recall) and 1/336 error events (0.298%), vs 30/153 and 0 errors for matched risk-only comparator; ordinary activity exceeded 1% class cap. New AJILE participant (four dates, 192 clips; two test dates): 0/31 targets, 0/72 errors. New Willett attempted single-letter task (existing BrainGate participant, 10 actual dates, 1,489 events; eight test dates): 0/155 targets, 0/934 errors. No gate releases (0/17 dates) and no no-increased-risk superiority. New task explicitly cued vowels, other letters and preparation, without longitudinal doNothing/rest coverage.
+
+On the last single-letter date, pooling 1,199 historical/prefix events with zero errors gives 0.74% all-event anytime UCB under stationarity vs 26.85% drift-reset CS. But the policy rejected all and rest lacked audit exposure; 10% recall floor failed. Discounted effective n = 766.1, or 101.8 under assumed intraday correlation .05. Feature drift flagged 15/17 dates, missing the one observed risk breach; no reliable risk-specific alarm. History fusion alone cannot solve source decoder failure or establish a new-day guarantee.
+
+- [Methods, results and replay](docs/v0100-results.md)
+- [Frozen protocol](docs/v0100-protocol.md)
+- [New AJILE public clip provenance](benchmarks/ajile-v0100-lock.json)
+- [Willett source asset lock](benchmarks/handwriting-v0100-lock.json)
+- Private detailed outcome archive; no raw recordings/models uploaded.
 
 ## v0.9.0 evidence — uncertainty and calibration limits
 
@@ -129,10 +141,11 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.7.0: four-state separation, hard negatives and prototypes, joint event risk, quality rejection and new longitudinal ECoG participant. **Completed benchmark; primary guard failed.**
 - v0.8.0: layered nuisance separation, class-event and direction risk, quality and drift ablations; two independent new ECoG participants. **Completed experiment; primary guard failed.**
 - v0.9.0: uncertainty-aware risk calibration, causal alignment, quality budget and new cued imagery data. **Completed experiment; primary guard and statistical gate failed.**
-- Next: sample-efficient evidence and prospective longitudinal risk calibration with a nontrivial recall requirement.
+- v0.10.0: multi-date sequential risk evidence and nonzero recall floor, two new longitudinal datasets (one new participant, one existing person/new task). **Completed; main hypothesis and strict gates failed.**
+- Next: direct target-evidence scoring, constrained new-date few-shot model adaptation with independent auditing, risk-specific shift detection.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
