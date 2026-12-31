@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.3.0 — force-conditioned channel drift and invasive grip-force evidence**
+**v2.4.0 — four force phases and run-disjoint candidate evidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.3.0 studies force-conditioned channel-specific suspected drift, delayed onset corroboration, and independent invasive grip-force label coverage and risk audit. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+v2.4.0 distinguishes pre-force-onset, sustained high force, pre-force-release, and quiet low force proxies. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v2.4.0 evidence — four phases, enlarged human cohort, insufficient audit support
+
+Full verified nm000405 v1.0.3: 73 runs / 16 participants, 5.70h, 101401 slots. Preserve all 1581 original joint pre-force-onset target slots. Four-phase strict known 60229 -> background recovery 60260 (+31 hold, no targets); only 1/16 anchors passes complete phase gate (reused anchor), vs 6/16 legacy coverage gates. Paired binary and four-phase models both fail tune and audit, reject all: 0/5 test recall. Non-deployable diagnostic four-phase vs binary has 24 vs 14 errors / 372, same 1/5 recall. 10 compatible participant groups, 9037 candidate run-disjoint audit slots and 10989 candidate test slots across distinct recordings, but 0/10 pass full prefit gate; no additional actual audit exposures. Hold evidence is particularly scarce. Raw/clean are same-sensor views, no independent EMG or trajectory, no verified dates or subjective control intent. Negative result; retain 1% risk / 10% minimum recall; no clinical claims.
+
+- [v2.4.0 frozen protocol](docs/v240-protocol.md)
+- [v2.4.0 results](docs/v240-results.md)
 
 ## v2.3.0 evidence — synthetic recovery, human proxy failure, two invasive audits
 
