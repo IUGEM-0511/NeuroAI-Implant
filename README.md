@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v0.8.0 — offline nuisance separation and layered event risk**
+**v0.9.0 — offline risk uncertainty and causal cross-session calibration**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,18 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v0.8.0 compares source nuisance-subspace residualization, separate target-vs-negative-state heads, class-event and direction-specific thresholds, quality protection and causal drift rejection. Primary frozen recall-without-increased-risk hypothesis remains unmet. Research-only, not a clinical device or safety guarantee.
+v0.9.0 isolates risk calibration using a fixed logistic source decoder, disjoint probability/tune/audit trials, exact finite-sample risk bounds, causal unsupervised alignment and quality-dependent risk constraints. Primary improvement remains unmet. Research-only, not a clinical device or safety guarantee.
+
+## v0.9.0 evidence — uncertainty and calibration limits
+
+At the frozen 1% event risk operating point, selected class-calibrated policy on 659 previously scored Mosaic trials: 6.25% macro recall / 0.175% error (3/56 targets, 1/659 events). On 111 reused held-out AJILE date events: 12.50% recall / 0 observed error (4/32 targets). In 81 simulated loss/noise exposures: 7.79% / 6.56%; alignment and quality/dynamic ablations suppressed recall. Matched empirical global baseline identical to selected policy. On new Miller ECoG, three people with 726 explicitly cued segments (rest, hand/tongue imagery and actual movement), 93 held-out imagery events (22 targets) and 363 non-command task-shift events: all rejected. No verified cross-date split in Miller.
+
+All eight subject audit gates failed despite zero audit errors: simultaneous 95% all-event risk upper limits 9.49–43.77%, above 1%. Single endpoint at zero observed errors requires 299 independent events to bound 1%; six-endpoint family requires 477 per 1% endpoint. Correlation and shift invalidate naive transfer. Strict gate rejects all; no safety or recall improvement. Data sufficiency and useful recall under risk constraints remain the core open problem.
+
+- [Methods, results and replay](docs/v090-results.md)
+- [Frozen protocol](docs/v090-protocol.md)
+- [Miller source asset checksum lock](benchmarks/miller-v090-lock.json)
+- Detailed experiment reports retained privately; no raw signals/models published.
 
 ## v0.8.0 evidence — distinct background states and layered risk
 
@@ -117,10 +128,11 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v0.6.0: two-stage decoding, adaptive evidence, rare targets, new independent longitudinal ECoG movement/rest task. **Completed experiment; no-increased-risk hypothesis failed.**
 - v0.7.0: four-state separation, hard negatives and prototypes, joint event risk, quality rejection and new longitudinal ECoG participant. **Completed benchmark; primary guard failed.**
 - v0.8.0: layered nuisance separation, class-event and direction risk, quality and drift ablations; two independent new ECoG participants. **Completed experiment; primary guard failed.**
-- Next: richer negative-state annotations, calibrated risk uncertainty and quality/recall trade-off, additional longitudinal direction-labelled data.
+- v0.9.0: uncertainty-aware risk calibration, causal alignment, quality budget and new cued imagery data. **Completed experiment; primary guard and statistical gate failed.**
+- Next: sample-efficient evidence and prospective longitudinal risk calibration with a nontrivial recall requirement.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.

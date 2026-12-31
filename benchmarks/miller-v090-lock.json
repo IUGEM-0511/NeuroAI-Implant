@@ -1,0 +1,278 @@
+{
+  "dataset": "nm000352",
+  "version": "1.0.2",
+  "license": "CC-BY-SA-4.0",
+  "subjects": [
+    "sub-bp",
+    "sub-fp",
+    "sub-hh"
+  ],
+  "assets": [
+    {
+      "path": "README.md",
+      "size": 11339,
+      "checksum_algorithm": "git",
+      "checksum": "6afcd71d71796271a0688eb97828eb7ef9be871c",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/README.md"
+    },
+    {
+      "path": "dataset_description.json",
+      "size": 3278,
+      "checksum_algorithm": "git",
+      "checksum": "eee0e8564bd59cef5e22a92439bd9b152ccb9c7a",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/dataset_description.json"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_channels.tsv",
+      "size": 3144,
+      "checksum_algorithm": "git",
+      "checksum": "d20b1cb8887b9c072cf252d851a79ea46836ec4c",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_channels.tsv"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_events.json",
+      "size": 1575,
+      "checksum_algorithm": "git",
+      "checksum": "be5d6e1cf2bda37f7fc99efc042b4a8676802c84",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_events.json"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_events.tsv",
+      "size": 3805,
+      "checksum_algorithm": "git",
+      "checksum": "410f9d76fdcadb9181e31e508728a52d5f02acaa",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_events.tsv"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_ieeg.eeg",
+      "size": 70800800,
+      "checksum_algorithm": "sha256",
+      "checksum": "0a10facfede2388499658854307da7cbe52e195ede85b018ab8ed38630caa4a7",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_ieeg.eeg"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_ieeg.json",
+      "size": 1928,
+      "checksum_algorithm": "git",
+      "checksum": "888785b7ca3584efd621423e396baa24b55cbec7",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_ieeg.json"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_ieeg.vhdr",
+      "size": 1729,
+      "checksum_algorithm": "sha256",
+      "checksum": "d0417cd5257d7fb9a6bd316a30e20d80504e141d9fae9cd6c2e36e654e7ec04f",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-imth_ieeg.vhdr"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_channels.tsv",
+      "size": 3144,
+      "checksum_algorithm": "git",
+      "checksum": "d20b1cb8887b9c072cf252d851a79ea46836ec4c",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_channels.tsv"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_events.json",
+      "size": 1566,
+      "checksum_algorithm": "git",
+      "checksum": "a0764493f34b73d5cddd1fcaf1461574b92fab56",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_events.json"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_events.tsv",
+      "size": 3805,
+      "checksum_algorithm": "git",
+      "checksum": "743f62087d84c3e3e0caac9b3eb87a55ab3a559a",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_events.tsv"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_ieeg.eeg",
+      "size": 70763200,
+      "checksum_algorithm": "sha256",
+      "checksum": "9219163faa50e17afbdfd1ed8ecaa7dd0209657103a5a60a62d1d172c2c4772f",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_ieeg.eeg"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_ieeg.json",
+      "size": 1928,
+      "checksum_algorithm": "git",
+      "checksum": "b058ae5ac6bc6300a83fb39de69b93b74e2bf282",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_ieeg.json"
+    },
+    {
+      "path": "sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_ieeg.vhdr",
+      "size": 1731,
+      "checksum_algorithm": "sha256",
+      "checksum": "911d562f8498b39b57c3149d7d6827e06db1981bdedba03ff3e5016402f1c1ab",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-bp/ieeg/sub-bp_task-imagerybasic_acq-motth_ieeg.vhdr"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_channels.tsv",
+      "size": 4314,
+      "checksum_algorithm": "git",
+      "checksum": "f4fc1b69f61df9218e52e07f455e87bd1200aeb1",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_channels.tsv"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_events.json",
+      "size": 1575,
+      "checksum_algorithm": "git",
+      "checksum": "13d9ed1d2d74a274bb603f3df1408206379abdc3",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_events.json"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_events.tsv",
+      "size": 3798,
+      "checksum_algorithm": "git",
+      "checksum": "304db6c0fbf6fd474c367ff7c972cdf78b10a562",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_events.tsv"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_ieeg.eeg",
+      "size": 101483200,
+      "checksum_algorithm": "sha256",
+      "checksum": "6e2ed4d16122c9291d32538053214c98c25a79c32415394320d805f98b371f9f",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_ieeg.eeg"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_ieeg.json",
+      "size": 1928,
+      "checksum_algorithm": "git",
+      "checksum": "2858e15e8e3eab840311382c75e238b3a7cfd8d5",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_ieeg.json"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_ieeg.vhdr",
+      "size": 2125,
+      "checksum_algorithm": "sha256",
+      "checksum": "bb598dac1b7fbba14fe7839bcd6cbaa8d1eab36a43caf1808619e4053cf3f0a8",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-imth_ieeg.vhdr"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_channels.tsv",
+      "size": 4314,
+      "checksum_algorithm": "git",
+      "checksum": "f4fc1b69f61df9218e52e07f455e87bd1200aeb1",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_channels.tsv"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_events.json",
+      "size": 1566,
+      "checksum_algorithm": "git",
+      "checksum": "c5f3203f7cbf9576f2668637c1681fe9c1f91e48",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_events.json"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_events.tsv",
+      "size": 3808,
+      "checksum_algorithm": "git",
+      "checksum": "e081e5d493319728c479ff60aa22430e30a91faa",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_events.tsv"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_ieeg.eeg",
+      "size": 101576800,
+      "checksum_algorithm": "sha256",
+      "checksum": "0012286212c6b7780a40d50eeac566eb35b25d33e34fab3ae1bfcc71b18c16b0",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_ieeg.eeg"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_ieeg.json",
+      "size": 1928,
+      "checksum_algorithm": "git",
+      "checksum": "7eb1f6c20cf7ed01112b41b7722c70dd29712627",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_ieeg.json"
+    },
+    {
+      "path": "sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_ieeg.vhdr",
+      "size": 2127,
+      "checksum_algorithm": "sha256",
+      "checksum": "7454f218ac2d08588279205e884a38b17258705bb4e5441353685780db32938b",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-fp/ieeg/sub-fp_task-imagerybasic_acq-motth_ieeg.vhdr"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_channels.tsv",
+      "size": 3274,
+      "checksum_algorithm": "git",
+      "checksum": "097e0ffade4d2ae856097aa07ba651860f9a2730",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_channels.tsv"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_events.json",
+      "size": 1575,
+      "checksum_algorithm": "git",
+      "checksum": "eccd3da2478136662fc2d57544e0c57286755de6",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_events.json"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_events.tsv",
+      "size": 3805,
+      "checksum_algorithm": "git",
+      "checksum": "30d22680ba1e651a294b309d784aab8e3b97d240",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_events.tsv"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_ieeg.eeg",
+      "size": 73860640,
+      "checksum_algorithm": "sha256",
+      "checksum": "3f764d1b0c7df4271e8c9c731ef80cd5673b794cedb85a84e73997793f732ea8",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_ieeg.eeg"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_ieeg.json",
+      "size": 1937,
+      "checksum_algorithm": "git",
+      "checksum": "bf17874b3dda85435da6f66c6e7fc12a4f06e058",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_ieeg.json"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_ieeg.vhdr",
+      "size": 1773,
+      "checksum_algorithm": "sha256",
+      "checksum": "5ade2418e662c2bee18ac3ff858b27cf584bea458a0874d75a25839991c69a7c",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-imth_ieeg.vhdr"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_channels.tsv",
+      "size": 3274,
+      "checksum_algorithm": "git",
+      "checksum": "097e0ffade4d2ae856097aa07ba651860f9a2730",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_channels.tsv"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_events.json",
+      "size": 1566,
+      "checksum_algorithm": "git",
+      "checksum": "b69fcb696f3b5afbb23be147962093000975fab4",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_events.json"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_events.tsv",
+      "size": 3808,
+      "checksum_algorithm": "git",
+      "checksum": "45659014167584acc173c9c51f90f8272d1e0688",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_events.tsv"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_ieeg.eeg",
+      "size": 73743040,
+      "checksum_algorithm": "sha256",
+      "checksum": "9ff383fdfe43886c1979320ad2779f1c518dabc6b153958ba39b52b50e80427e",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_ieeg.eeg"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_ieeg.json",
+      "size": 1937,
+      "checksum_algorithm": "git",
+      "checksum": "db2c045fb3128ec900ff7a256d8d30954f0d0541",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_ieeg.json"
+    },
+    {
+      "path": "sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_ieeg.vhdr",
+      "size": 1775,
+      "checksum_algorithm": "sha256",
+      "checksum": "f5be0ce3aa4e67e1bc64ee6447dd26ce4b0e2d1116556f33f203b9ab56119110",
+      "bytes_url": "https://data.nemar.org/nm000352/v1.0.2/sub-hh/ieeg/sub-hh_task-imagerybasic_acq-motth_ieeg.vhdr"
+    }
+  ]
+}
