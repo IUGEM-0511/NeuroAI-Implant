@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.4.0 — four force phases and run-disjoint candidate evidence**
+**v2.5.0 — re-engagement force proxies and event risk evidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.4.0 distinguishes pre-force-onset, sustained high force, pre-force-release, and quiet low force proxies. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v2.5.0 studies stable force under continuous engagement, plateau-to-plateau force changes and nonoverlapping decision block risks. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v2.5.0 evidence — stable force label collapse; event risk exposes audit shortfall
+
+Reused all 73 nm000405 runs, 16 subjects, 101401 slots. Preserve all 1581 onset and 1622 release proxy labels. Candidate sustained-hold count 2292 -> 3, zero recovered low holds or force changes, 0/73 pass new coverage gate (2/73 v2.4); reject candidate. Ordered posthoc audit: 677 old holds have matched engagement after other-hand quiet check, 461 no nearby old event, 3 both traces stable. Noninvasive NinaPro three reused subjects: individual force channels EMG supports 50/73 holds (44/67 low holds) and 6/14 change candidates; no subjective new intent. Reused old-qualified neural binary baseline diagnostic test 14/372 wrong slots vs 13/75 erroneous blocks with 1/5 recall; actual reject-all audit fails; nominal 1029 independent exposures needed per endpoint. 10 run-disjoint groups with 9037 candidate audit slots/1828 blocks, zero fit and actual added audits. New independent nm000397 metadata: 140 verified assets, 46 SEEG+dynamometer runs, no EMG; screened only (no signal analysis). No new independent invasive triple-modality data validated. Fixed 1% risk / 10% minimum recall remains unmet.
+
+- [v2.5.0 protocol](docs/v250-protocol.md)
+- [v2.5.0 results](docs/v250-results.md)
 
 ## v2.4.0 evidence — four phases, enlarged human cohort, insufficient audit support
 
