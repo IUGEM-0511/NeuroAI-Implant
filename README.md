@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.1.0 — guarded sensor drift and multimodal label evidence**
+**v2.2.0 — evidence-conditioned baseline recovery and expanded invasive labels**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.1.0 investigates guarded baseline drift warnings, independent EMG/glove label agreement and expanded invasive redundant joint evidence. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+v2.2.0 investigates conditional baseline reacquisition after drift, distinguishes focal and global tonic contraction in controlled scenarios, and expands the invasive motion-label cohort. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+
+## v2.2.0 evidence — conditional recovery helps artificial drift but cannot identify tonic contraction
+
+In controlled 4x gain step, guarded 1/4 -> conditional 4/4 true burst matches, blocked bins 1254/1600 -> 332/1600; one spurious step onset remains. Global tonic contraction can induce invalid rebase; ideal independent simulated gain telemetry prevents it, but no real gain reference is available. Six non-invasive NinaPro DB1 subjects, 30,120 slots: conditional vs guarded held-out glove onset matches ramp 42 vs 30, step 35 vs 30; unperturbed known 739 vs 738, coverage only 2.45%, 0/6 pass. Ten sEEG subjects nm000479 (four new): 7503 slots, redundant same-optical-stream merge recovers 27 including two fit targets; test targets 25 unchanged. 0/10 full coverage gate, no neural fit or audit, 1% risk/10% recall unverified. No real control/clinical/subjective-intent claims.
+
+- [v2.2.0 protocol](docs/v220-protocol.md)
+- [v2.2.0 results](docs/v220-results.md)
 
 ## v2.1.0 evidence — protected baseline collapses useful coverage
 
@@ -245,7 +252,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v1.9.0: same-stimulus diagnostics, adaptive pre-response windows, independent ECoG/EMG onset-label validation. **Risk-constrained superiority and independent onset-label coverage not demonstrated.**
 - v2.0.0: drift-sensitive onset-label consensus, prefit coverage, new ECoG/TTL and sEEG/kinematic timing data. **Dynamic-drift reliability, full coverage and risk-constrained decoding not demonstrated.**
 - v2.1.0: guarded sensor drift, same-record auxiliary EMG/glove agreement, four new sEEG participants and redundant joint recovery. **Guarded coverage collapse; full label gate failed.**
-- Next: v2.2.0; independently corroborated baseline reacquisition and useful onset label evidence without weakened coverage or risk gates.
+- v2.2.0: conditional recovery plus independent simulated gain telemetry, six auxiliary EMG/glove subjects, ten invasive sEEG subjects. **Global tonic ambiguity, insufficient known coverage; no independent risk validation.**
+- Next: v2.3.0; distinguish tonic contraction from sensor drift using independent force/gain and channel-specific evidence.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 

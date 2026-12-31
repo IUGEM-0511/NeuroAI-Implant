@@ -80,7 +80,7 @@ def merge(palm,ar,br,pds):
         out.append({'deadline':deadline,'category':int(c),'interval':target})
     return out,stats
 
-def eval_decode(raw,neural,scale,parts,method):
+def eval_decode(raw,neural,scale,parts,method,alpha=.05/(6*2*6)):
     # 200ms fixed causal spectral features, independent tune/audit/test all retained.
     y=np.array([v['category'] for p in parts for v in p[method]])
     edges=np.r_[0,np.cumsum([len(p[method]) for p in parts])]
@@ -92,10 +92,10 @@ def eval_decode(raw,neural,scale,parts,method):
             features.append(m.spectral(raw[deadline-205:deadline,neural]*scale,1024))
     features=np.array(features);fit=np.r_[ids[0],ids[1]];fit=fit[y[fit]!=o.UNKNOWN]
     mdl=ie.model(features[fit],(y[fit]==r.LEFT).astype(int));score=t.predict(mdl,features,(1,0))[:,0]
-    res=ie.risk_eval(y,{'fixed200':score},ids[2],ids[3],ids[4],list(o.CLASSES),.05/(6*2*6))['fixed200']
+    res=ie.risk_eval(y,{'fixed200':score},ids[2],ids[3],ids[4],list(o.CLASSES),alpha)['fixed200']
     return res|{'label_proxy_only':True,'fit_known_slots':len(fit)}
 
-def study(root,pre,report):
+def study(root,pre,report,alpha=.05/(6*2*6)):
     P=lambda s:root/'raw'/(pre+s)
     subject,ses=pre.split('/')[:2];run=int(pre.split('run-')[-1])
     rep=next(q for q in report['runs'] if q['sub']==subject and q['ses']==ses and q['run']==run)
@@ -136,7 +136,7 @@ def study(root,pre,report):
         info['method_results'][method]={'coverage_gate':gate,'decode':None}
         if gate['passed']:
             scale=np.array([float(h[i][2]) for i in neural])
-            info['method_results'][method]['decode']=eval_decode(raw,neural,scale,lock,method)
+            info['method_results'][method]['decode']=eval_decode(raw,neural,scale,lock,method,alpha)
     return info,{'run':pre,'parts':lock}
 
 def run(root,manifest,prior_lock):
