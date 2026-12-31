@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.5.0 — calibration evidence sufficiency and target support recovery**
+**v1.6.0 — target prototype adaptation and class-conditional rejection**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.5.0 investigates minimum target/background evidence, class-balanced source reservations, uncertainty-triggered early calibration, target support failure versus feature drift, and independent risk auditing. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+v1.6.0 investigates separate target/background drift, limited-label prototype shifts with disjoint verification, non-expanding radii, class-conditional rejection and independent risk auditing. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+
+## v1.6.0 evidence — less overlap is not useful risk-constrained recall
+
+Matched 30 date/session suffixes, 1,200 events (419 targets), 14 participant/task instances. v1.5 dynamic/full reproduces 71/419 target recall and 61/1200 errors. Full-budget target/background shift + normalized-margin candidate 34/419 (8.11%) and 33/1200 (2.75%); exclusive 1/419 and 0/1200. No paired risk-constrained improvement or audit release. Target center shifted on 14/30; 12 with held-out verification show lower residual; full replacement triggered zero times in real data. Target radius available after verification 21/30 vs 19/30 fixed, yet 236 target phases overlap background support. Better geometry alone is not safe decoding.
+
+Reused Go/No-Go auxiliary: 110 file-order test epochs, primary 56/75 Go recall and 14/35 No-Go errors vs v1.5 75/75 and 16/35. New separate STN-LFP stop-signal auxiliary (nm000424 v1.0.1): five metadata-selected participants, 530 verified trial-condition events; 91 held-out events (76 Go, 10 stop with no press, 5 stop with subsequent press). Primary rejects all; background evidence insufficient. These are retrospective condition proxies in intraoperative data, not chronic cortical dates or clinical intent.
+
+- [Aggregate results and reproducibility](docs/v160-results.md)
+- [Frozen protocol](docs/v160-protocol.md)
+- Private detailed experiments and hashes retained; no raw human data or weights published.
 
 ## v1.5.0 evidence — support recovery is not risk-constrained improvement
 
@@ -192,11 +202,12 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v1.3.0: coverage-aware active calibration, difficult negative acquisition, frozen-target background prototypes, two new longitudinal AJILE participants. **Primary superiority and strict audit failed.**
 - v1.4.0: minimum coverage, five acquisition strategies at three budgets, prototype uncertainty, source novelty, one new AJILE participant. **Strict guard and audit failed.**
 - v1.5.0: evidence-sufficiency triage, source reservation ablation, early-pool supplemental calibration, support failure and drift separated; new labelled go/no-go file-order task. **Strict independent audit failed.**
-- Next: v1.6.0; target-support adaptation, class-conditional rejection, and independent risk exposure.
+- v1.6.0: class-specific shifts, disjoint verification, non-expanding support, target/exclusive/relative-margin ablation, new STN active-inhibition auxiliary. **Primary superiority and strict audit failed.**
+- Next: v1.7.0; learn discriminative target/background separation with scarce inhibition evidence and independent verification.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. [Rigotti-Thompson et al. motor preparation](https://doi.org/10.82901/nemar.nm001433), CC0-1.0, [upstream](https://doi.org/10.5061/dryad.brv15dvr9). Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. [Rigotti-Thompson et al. motor preparation](https://doi.org/10.82901/nemar.nm001433), CC0-1.0, [upstream](https://doi.org/10.5061/dryad.brv15dvr9). [Szabó et al. stop-signal STN-LFP](https://doi.org/10.82901/nemar.nm000424), CC-BY-4.0, [upstream](https://doi.org/10.6084/m9.figshare.31359616). Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
 
