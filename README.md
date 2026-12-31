@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.8.0 — time-resolved inhibition and stimulus/response confound controls**
+**v1.9.0 — same-stimulus evidence and pre-response label reliability**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.8.0 investigates common Go-aligned temporal features, pre-Go baseline adjustment, separate successful/failed-stop outcomes, equal-duration pre-/post-button and nuisance-matched stop controls with independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+v1.9.0 investigates historically selected causal time windows, same-stop stimulus outcome evidence, timing and response confound controls, and independent ECoG/surface EMG onset-label reliability with separate risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+
+## v1.9.0 evidence — reliable onset labels are the bottleneck
+
+Six reused stop-task participants; 169 identical test events, 101 Go. Adaptive 100/200 ms window selection using older blocks: 20/101 Go recall, 17/169 all-event errors vs fixed 200 ms 21/101 and 17/169; independent gate 0/6. Same-stop matched comparisons sparse and inconsistent; strict timing-match sensitivity only two pairs. EMG/kinematic onset not established from button RT. New independent nm000608 human ECoG/EMG record: 270.8 s, 19 neural channels, one label-only EMG channel. Training-only onset detection finds 13 bursts, nine covered target slots, zero targets in 376 test slots, so recall undefined. Source EMG shifts markedly across chronological splits; zero issued commands is not a successful decoder. nm000412 metadata screened but timing alignment unverified; no decoding. No risk-constrained improvement, clinical safety, long-term stability or subjective-intent isolation claims.
+
+- [v1.9.0 protocol](docs/v190-protocol.md)
+- [v1.9.0 results](docs/v190-results.md)
 
 ## v1.8.0 evidence — early neural signals do not establish intent isolation
 
@@ -221,11 +228,12 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v1.6.0: class-specific shifts, disjoint verification, non-expanding support, target/exclusive/relative-margin ablation, new STN active-inhibition auxiliary. **Primary superiority and strict audit failed.**
 - v1.7.0: rare inhibition evidence, pairwise Fisher features, same-rank PCA and shrinkage controls, new explicitly labelled stop-task records. **Primary superiority and strict audit failed.**
 - v1.8.0: fixed cue-time evidence, matched pre-/post-button and same-stop diagnostic controls, expanded explicit Stop task from three to six participants. **Primary risk-constrained and intent-isolation objectives not demonstrated.**
-- Next: v1.9.0; same-stimulus outcome evidence with verified pre-response or motor onset labels, independent risk audits and minimum useful recall.
+- v1.9.0: same-stimulus diagnostics, adaptive pre-response windows, independent ECoG/EMG onset-label validation. **Risk-constrained superiority and independent onset-label coverage not demonstrated.**
+- Next: v2.0.0; reliable movement onset labels, source-only label quality/sensitivity and cross-source risk evidence with chronological class coverage.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
 ## Attribution and license
 
-[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. [Rigotti-Thompson et al. motor preparation](https://doi.org/10.82901/nemar.nm001433), CC0-1.0, [upstream](https://doi.org/10.5061/dryad.brv15dvr9). [Szabó et al. stop-signal STN-LFP](https://doi.org/10.82901/nemar.nm000424), CC-BY-4.0, [upstream](https://doi.org/10.6084/m9.figshare.31359616). [Diesburg et al. STN/thalamus stop-signal LFP](https://doi.org/10.82901/nemar.nm000465), CC0-1.0, [paper](https://doi.org/10.7554/eLife.70270), [behavior](https://doi.org/10.5061/dryad.gf1vhhmq0). Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
+[Data: FALCON H1](https://dandiarchive.org/dandiset/000954) and [FALCON M2](https://dandiarchive.org/dandiset/000953), CC BY 4.0; [NEMAR nm001425](https://doi.org/10.82901/nemar.nm001425) / [Deo et al.](https://doi.org/10.5061/dryad.mpg4f4rg5), CC0; [benchmark](https://snel-repo.github.io/falcon/); [upstream code](https://github.com/snel-repo/falcon-challenge) MIT. [AJILE12](https://dandiarchive.org/dandiset/000055) / [NEMAR nm000358](https://nemar.org/dataexplorer/detail?dataset_id=nm000358), CC BY 4.0. [Miller ECoG](https://doi.org/10.82901/nemar.nm000352), CC BY-SA 4.0; original publication doi:10.1038/s41562-019-0678-3. [Willett attempted handwriting](https://doi.org/10.82901/nemar.nm001426), CC0-1.0; original publication doi:10.1038/s41586-021-03506-2. [Jude et al. instructed typing](https://doi.org/10.82901/nemar.nm001436), CC0-1.0; original publication doi:10.1038/s41593-026-02218-y. [Rigotti-Thompson et al. motor preparation](https://doi.org/10.82901/nemar.nm001433), CC0-1.0, [upstream](https://doi.org/10.5061/dryad.brv15dvr9). [Szabó et al. stop-signal STN-LFP](https://doi.org/10.82901/nemar.nm000424), CC-BY-4.0, [upstream](https://doi.org/10.6084/m9.figshare.31359616). [Diesburg et al. STN/thalamus stop-signal LFP](https://doi.org/10.82901/nemar.nm000465), CC0-1.0, [paper](https://doi.org/10.7554/eLife.70270), [behavior](https://doi.org/10.5061/dryad.gf1vhhmq0). [Kang et al. ECoG/EMG](https://doi.org/10.82901/nemar.nm000608), CC-BY-4.0, [paper](https://doi.org/10.1371/journal.pone.0191480). Project code MIT. Third-party datasets and code retain their separate licenses. Respect participant privacy and research ethics; do not attempt re-identification.
 
