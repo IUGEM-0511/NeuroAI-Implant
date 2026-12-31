@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v1.3.0 — coverage-aware active calibration and non-target prototypes**
+**v1.4.0 — minimum class coverage and non-target prototype uncertainty**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v1.3.0 investigates equal-budget active event acquisition, coverage-aware difficult negative selection, frozen-target class prototypes, restricted background updates and independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, ..., v1.9.0, v2.0.0).
+v1.4.0 investigates minimum class coverage, equal-budget fixed/random/predicted-stratified/active acquisition, uncertainty-shrunken background updates, source-calibrated novelty rejection and independent risk audits. Research-only; no device or clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry (v1.1.0, v1.2.0, v1.3.0, v1.4.0, ..., v1.9.0, v2.0.0).
+
+## v1.4.0 evidence — calibration sufficiency limits active acquisition and novelty rejection
+
+29 date/session suffixes (28 reused, one new), 1,182 test events, 408 targets. Equal low/mid/full budgets 79/168/340 whole events per selector, plus 474 tuning and 361 independent audit events. Mid-budget minimum coverage + estimable variation passed 8/29 fixed, 8/29 random, 5/29 predicted-stratified, 9/29 v1.3 soft active, 6/29 constrained active. Full pool only 12/29 (17 lack required background exposures). No trusted candidate adopted. New independent AJILE participant: 3 dates, 216 verified clips, 36 test events; 0/16 recall and 0/36 errors even direct; no safe-control inference.
+
+Prototype without novelty 75/408 recall (18.38%) and 65/1182 errors (5.50%); source-calibrated novelty and all 15 acquisition/size candidates 19/408 (4.66%) and 12/1182 (1.02%). Target radius missing for 10/13 participant/task instances, 23/29 suffixes; all omitted-class challenges degenerate (target support absent). No audit release (0/29), no paired strict improvement. Heterogeneous retrospective behavior proxies, not subjective control intent or clinical safety. New dataset discovery nm001428 inner/attempted speech and cognitive tasks, not verified for longitudinal deliberate motor-command labels.
+
+- [Aggregate results, limitations and replay](docs/v140-results.md)
+- [Frozen protocol](docs/v140-protocol.md)
+- Private detailed experiments and data hashes retained; no raw human signals or weights published.
 
 ## v1.3.0 evidence — acquisition efficiency is not calibrated decoding
 
@@ -170,7 +180,8 @@ See [v0.1 synthetic report](docs/synthetic-pilot.md) and [exploratory research p
 - v1.1.0: direct target evidence, 4/8/16-trial constrained personalization, independent risk audit, selective historical evidence, two new longitudinal ECoG participants.
 - v1.2.0: contrastive target/background learning, class-specific hard negatives, restricted update, new instructed typing auxiliary data.
 - v1.3.0: coverage-aware active calibration, difficult negative acquisition, frozen-target background prototypes, two new longitudinal AJILE participants. **Primary superiority and strict audit failed.**
-- Next: v1.4.0; coverage-constrained acquisition, prototype uncertainty, stratified fixed-budget comparator and independent risk exposure.
+- v1.4.0: minimum coverage, five acquisition strategies at three budgets, prototype uncertainty, source novelty, one new AJILE participant. **Strict guard and audit failed.**
+- Next: v1.5.0; target-support recovery, calibration sufficiency, nondegenerate unknown-context evaluation and better independent risk exposure.
 
 Research success is falsifiable evidence, not version count or a promise to beat existing methods.
 
