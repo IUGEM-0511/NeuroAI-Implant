@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.6.0 — fluctuation-tolerant force evidence and multiscale event accounting**
+**v2.7.0 — uncertainty-aware low-force proxies and factorial support ablation**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,14 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.6.0 studies fluctuation-tolerant force support with capped fit/local noise thresholds and multiscale risk counts. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v2.7.0 studies local quiet-reference uncertainty, low-force proxies and a fixed 2×2 window/threshold ablation. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v2.7.0 evidence — negative primary result; paired-view bottleneck identified
+
+All reused nm000405 73 runs/16 people/101401 slots, 367 verified assets. Fixed-17 reproduces v2.6 exactly; 2×2 fixed17/fixed27/adaptive17/adaptive27 hold 467/75/388/65, low hold 0/0/0/0; common grid 100306. Preserve 1581 target, 54765 rest, 1622 release. No new command proxy. Adaptive17 loses 79 old holds and gains none; 113/146 paired fit quiet refs valid. Posthoc hand-slot attrition: one-or-more low views after eligibility 22→66, both views 3→3, none after other-hand quiet. Same reused nm001093 per-axis hold 314/132/104/49, low 110/62/86/47; stricter EMG reference unavailable all 3, high background support 563/583. 1/73 same phase gate; both neural policies infeasible, released recall 0/5, diagnostic 14/372 wrong slots, 12/75 1s blocks, 1/5 recall; 0/10 cross-run gate, no added audit. Fixed 1% risk/10% recall unmet. New nm000416 metadata only (7 people, 131 runs, bilateral EMG + STN LFP, no identified force); all signal payloads untouched, as are all 46 nm000397 invasive recordings. No new independent triple-modality dataset acquired. Candidate not superior to v2.6; preserve as negative result, no test-set retuning.
+
+- [v2.7.0 protocol](docs/v270-protocol.md)
+- [v2.7.0 results](docs/v270-results.md)
 
 ## v2.6.0 evidence — partial hold coverage recovery and independent noninvasive physiology
 
