@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.7.0 — uncertainty-aware low-force proxies and factorial support ablation**
+**v2.8.0 — cross-view force alignment and bilateral EMG evidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,15 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.7.0 studies local quiet-reference uncertainty, low-force proxies and a fixed 2×2 window/threshold ablation. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v2.8.0 studies zero-anchored force-view alignment, cleaning disagreements and task-conditioned bilateral EMG evidence. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v2.8.0 evidence — scale-only negative result and new independent bilateral EMG analysis
+
+Reused nm000405, 73 runs/16 people/101401 slots, all 367 assets verified. Only 2/146 paired gains qualify (98 insufficient, 43 fail, 3 identity). Raw low suffix 10323 hand-bins, 6848 stored clean medians exactly zero before normalization; cannot prove true physiology lost. Aligned label lock identical to fixed17 v2.6: 467 holds, zero low holds, 1581 onset targets; 11 paired bilateral ongoing slots (3 common-mode suspect, 8 unresolved). Reused nm001093 fixation-based fit EMG refs 3/3, 110 fixation/25 plateau windows with 5/13 EMG support; only 1/5 fixed low axis-slots corroborated within target plateau, no adaptive corroboration. Fresh nm000416 7 people/14 medication sessions/42 preselected runs, 212 verified assets/7971 s; bilateral EMG+trigger only, no force. 307 button events: 162 instructed-only, 3 opposite-only, 88 bilateral, 15 quiet, 39 unknown; naive 272 intended active. Held-out rest 3233 windows, 575 unilateral, 91 bilateral (19 high correlation), 738 any active. No crosstalk or intent truth, no control decoder on new cohort. 89 unused runs in same cohort and all 46 nm000397 reserved; no triple-modality cohort. Neural same 1/73 gate, 0/10 cross groups, released recall 0/5, no 1% risk / 10% recall certificate. Frozen experiment replay identical.
+
+- [v2.8.0 protocol](docs/v280-protocol.md)
+- [v2.8.0 results](docs/v280-results.md)
+- [v2.8.0 independent selection](docs/v280-selected-runs.json)
 
 ## v2.7.0 evidence — negative primary result; paired-view bottleneck identified
 
