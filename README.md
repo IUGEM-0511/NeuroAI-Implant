@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.2.0 — segmented physiological evidence accumulation and activity coverage**
+**v3.3.0 — local physiological reference alerts and activity coverage**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,16 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.2.0 studies causal segmented background evidence, repeated discrepancy and provisional activity preservation without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.3.0 studies localized reference alerts and independently supported physiological activity without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.3.0 evidence — local alerts preserve cross-apparatus activity but not intent
+ 
+22 reused HySER records, all 3364 v3.2 rows and block audits exact. Positive-force MVC ordinary strong 91/501 -> 145/501, gains all in older 14 records (28 -> 82); v3.2 formerly prospective 8 unchanged 63/226. Low-force ordinary 38 -> 51/2753; not false commands. 85 local record-array alerts, 2227 windows no qualified unalerted unit; fixed thresholds, no baseline recovery. New WAY-EEG-GAL: all 42 source assets verified, 8 recordings / 4 people, run 01 calibration and run 02 evaluation, 123/124 valid evaluation trials, 1897 windows. 18/20 qualified EMG references; 5 persistent local alerts. Independently force/motion-supported activity: fixed/global/local ordinary 518/365/518 of 518; supported trials 123/76/123 of 123. Jointly quiet rest 9/6/6 of 155, provisional 3; stationary force only 1 window, 1133 unsupported/transition. Gains in two participants; global all-or-none gating ablation, not improved fixed or actual intent. 55 reserved invasive recordings untouched; new WAY is noninvasive, no new commands, risk policy 1%/10% still uncertified. 290 tests pass, one skipped; byte-identical replay. Source-format-only reader correction retained.
+
+- [v3.3.0 frozen protocol](docs/v330-protocol.md)
+- [v3.3.0 selection](docs/v330-selection.json)
+- [v3.3.0 results](docs/v330-results.md)
+- [BDF structural correction](docs/v330-reader-correction.md)
 
 ## v3.2.0 evidence — complete 2s blocks, no recovery, ordinary activity coverage declines
 
