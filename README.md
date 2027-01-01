@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.9.0 — weak-force authenticity and task-rest EMG stratification**
+**v3.0.0 — physiological background-state drift and independent multimodal evidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,16 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.9.0 studies low-amplitude force evidence, task-rest EMG strata, and bilateral waveform ambiguity without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.0.0 studies guarded dynamic baselines, physiological-state ambiguity, and independent peripheral evidence without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.0.0 evidence — dynamic reference fails to improve new evidence
+
+Frozen selection fully acquired and verified, 46 new runs (12 nm000397 SEEG+force, 28 nm000416 STN LFP+bilateral EMG, 6 noninvasive HySER EMG+force); 3 new peripheral subjects, invasive cohorts reused subjects; no accessible verified intracranial+EMG+force dataset. Force paired quiet baseline gains 139→149 executed / 85→90 imagined; no weak force recovered. 653 new complex motor events: instructed-only 225→222, opposite-only 0→4, bilateral unresolved 238→266, new transition 15→15; reused 3233 rest windows quiet 1078→1003. Independent HySER low-force 835 windows: EMG quiet 427→443, strong/burst 39→80, low-only 64→49, unknown 305→263; only six weak-force windows, one low-only under both. Guarded dynamic reference not demonstrably superior. No actual crosstalk truth; no new command output. 22 nm000397 and 33 nm000416 runs unopened. Preserved prior 1/73 coverage gate, 0/10 cross-group gate, 0/5 released recall; fixed 1% risk / 10% recall not certified. Both result and lock replay byte-identical, 245 tests pass, one skipped.
+
+- [v3.0.0 frozen protocol](docs/v300-protocol.md)
+- [v3.0.0 results](docs/v300-results.md)
+- [v3.0.0 preselected recordings](docs/v300-selection.json)
+- [Acquisition-only amendment](docs/v300-acquisition-addendum.md) and [BDF structural QC](docs/v300-reader-correction.md)
 
 ## v2.9.0 evidence — weak force is not a new intent; task rest is heterogeneous
 
