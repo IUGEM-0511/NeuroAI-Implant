@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.4.0 — reversible local references and sustained loaded-hold evidence**
+**v3.5.0 — window-wise evidence, controlled gain stress and hold-change proxies**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,8 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.4.0 studies guarded local-reference recovery and independently supported sustained loaded-hold proxies without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.5.0 tests sparse-window reference recovery, controlled gain perturbations on held-out human physiology and force-change proxies without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
 
+## v3.5.0 evidence — recovery candidate fails efficiency; gain drift exposes delay
+ 
+12 new WAY recordings / 4 fresh people 09–12; 62 verified assets; 8 held-out runs, 231/254 valid trials, 3754 windows; all 20 participant-channel anchors qualified. 8 reused WAY pairs: 3602 exact prior rows/1003 blocks, 3364 HySER rows locked. New natural 4 qualified alerts, 1 release both v3.4/v3.5, no new aggregate coverage; reused releases 3 -> 1 and 55 windows lose additional ordinary channel. Offline gain stress on 16 target-run instances, 96 scenarios incl 32 sham horizons: 8/16 each direction transient detected, 10/16 persistent detected; median 68/115s. Both reversible methods recover 6/16 detected transient, median delay 127.6 -> 174.5s, no releases while injected (not a certificate); sham rest ordinary 2/118 -> 62/118 2x transient, 6/300 -> 97/300 2x persistent. Negative efficiency result, retain v3.4. New 645 guarded hold windows: 23 within envelope, 1 transient return, 1 sustained stable-posture grip change, 9 unresolved, 611 insufficient/unsupported; no true intent labels. 80 unused WAY multimodal recordings and 55 invasive reserves untouched. No new commands; 1% risk / 10% recall not certified. 326 tests pass, one skipped, byte-identical replay.
+ 
+- [v3.5.0 locked protocol](docs/v350-protocol.md)
+- [v3.5.0 selection](docs/v350-selection.json)
+- [v3.5.0 results](docs/v350-results.md)
+- [Preanalysis stress implementation](docs/v350-stress-implementation.md)
+ 
 ## v3.4.0 evidence — sustained loaded-hold evidence recovered, alert recovery not independently confirmed
 
 Reused 22 HySER and 4 WAY pairs, exact 5261 v3.3 rows/1446 blocks. New WAY 8 runs/4 new people (05–08), 42 verified assets; 105/136 valid evaluation trials, 1705 windows; 18/20 qualified EMG channels. HySER 0 releases of 85 local alerts (67 initially qualified); historical WAY 3 releases in 2 channels, 1 re-alert, 128 windows gain an ordinary channel but no new aggregate ordinary window. New WAY one initially unqualified alert, zero eligible recovery opportunities, zero releases. Fixed/permanent/dynamic all-window ordinary 1433/1416/1416, supported movement 465/465/465, joint rest 9/4/4. No overall coverage gain from release. New hold proxy calibrates task-specific position spans on stable forces, cap from actual movement, requires consecutive 0.5s windows; same sustained criteria with rest-motion thresholds 0/0 reused/new, calibrated hold 124/94 windows (106/81 trials), stricter force stable across 10 bins 103/76. Original stationary-force label 1/0, differing definitions, no actual intent or immobility truth. All loaded windows strong under all comparators. 92 unused WAY multimodal runs and 55 invasive reserves unopened. No new commands; 1% risk/10% recall not certified. 308 tests pass, one skipped; byte-identical replay.
