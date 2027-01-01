@@ -1,0 +1,11 @@
+{
+  "doi": "10.6084/m9.figshare.12383639.v3",
+  "file_id": 22837760,
+  "file_name": "hygrip.h5",
+  "size": 4636166744,
+  "md5": "094365a7c9ada8eeb00a6f8206d181c5",
+  "schema_development": ["A", "B"],
+  "prospective": ["C", "D"],
+  "reserved": ["E", "F", "G", "H", "I", "J", "K", "L", "M", "N"],
+  "notes": "Select by published anonymized subject ID before any signal inspection. If full verified acquisition fails, no raw synchronization claim. Do not open reserved groups' signal arrays."
+}

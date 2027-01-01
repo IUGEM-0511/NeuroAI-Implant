@@ -1,0 +1,2 @@
+# Prior-lock type normalization
+Initial run stopped during development-only prior event equality: Python recovery-support tuples compare unequal to their serialized JSON array representations. Normalize the reconstructed event list through JSON serialization before equality. No numerical tolerance, value changes, algorithm or cohort changes; retain initial seal/failure and corrected seal. No prospective records evaluated before this correction.

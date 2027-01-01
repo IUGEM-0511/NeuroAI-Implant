@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.6.0 — fast local waveform protection and physiological evidence separation**
+**v3.7.0 — graded waveform protection and physiological evidence preservation**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,18 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.6.0 compares fast local waveform quarantine and delayed quiet-evidence quarantine with v3.4 reversible reference on held-out real EMG, with offline controlled corruption and fixed external labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.7.0 separates instantaneous waveform masks from corroborated persistent isolation and compares legacy and strict recovery on held-out human EMG, with unchanged offline controlled corruption. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.7.0 evidence — activity restored, protection/recovery tradeoff remains
+
+8 new WAY run05s, previously enrolled subjects (not new people/dates), 42 verified files, 224/254 valid trials, 3458 windows, 38/40 qualified anchors; exact prior replay 3284 rows/902 blocks and slow/combined events. Held-out physical activity slow/combined/strict 1169/1154/1169 of 1187; ordinary evidence 4150/2810/3482; joint quiet strong 11/4/6 of 172. 144 matched scenarios, 112 injected, 32 sham; 6/16 pre-isolated combined vs 2/16 strict; line and flat median .5s, gain and broadband slower than combined; strict 0 persistent premature releases vs combined 1 (gradual), but lower effective fault-window coverage and sparse recovery (up transient 2/12 vs legacy 6/12). No promotion. 64 unopened WAY runs and 55 invasive reserves; no new commands; 1% risk / 10% recall requirements not certified. 357 tests passed, one skipped, two synthetic smokes, byte-identical replay. HYGRIP original source metadata verified but 16MiB of 4.64GB missing after bounded retries; no full checksum, no signal analysis or three-way sync result. NEMAR derivative lacks both force trajectories; immutable source selection and clock helper retained.
+
+- [Locked protocol](docs/v370-protocol.md)
+- [Selection](docs/v370-selection.json)
+- [Results](docs/v370-results.md)
+- [HYGRIP source and metadata](docs/v370-hygrip-screening.md)
+- [HYGRIP analysis gate](docs/v370-hygrip-audit-protocol.md)
+- [Replay type correction](docs/v370-replay-correction.md)
 
 ## v3.6.0 evidence — fast protection works for some injected corruption, coverage and recovery guards fail
 
