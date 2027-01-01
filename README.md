@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.0.0 — physiological background-state drift and independent multimodal evidence**
+**v3.1.0 — independent physiological evidence sufficiency and cross-session reference failure**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,16 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.0.0 studies guarded dynamic baselines, physiological-state ambiguity, and independent peripheral evidence without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.1.0 studies evidence-gated lower-threshold adaptation, frozen strong-activity boundaries, and session-transfer incompatibility without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.1.0 evidence — guarded reference transfer fails; zero successful updates
+
+All 14 HySER recordings verified, including 8 new (two new people, two dates, random and MVC, 899.41 s), 1256 new evaluation windows. No independent invasive+EMG+force access established; 55 reserved invasive runs remain untouched. Five of ten random refs fail prefix stability; 0/5 direct date transfers, 2/5 local fallback, 3/5 unqualified. New 923 low-force windows: 164 supported quiet, 171 sustained discordance, 588 ambiguous. On common qualified low-force windows, fixed/v3.0 dynamic/v3.1 strong-burst 28/68/28 reused, 49/70/49 new random, 57/59/57 new MVC; by design frozen high threshold, not better biological discrimination. Zero successful updates; all 40 MVC blocks partial due to source boundaries. Candidate equals fixed locally when qualified; rejects 628/1256 new windows. New MVC positive force strong-burst 128/129 qualified but only 128/275 total; 146 unqualified. Peripheral proxies not control intent. Preserved 1% risk and 10% recall, not certified, 0/5 prior release recall. Prior exact 852 comparator rows; byte-identical replay; 258 tests pass, one skipped. Negative result: do not promote candidate.
+
+- [v3.1.0 frozen protocol](docs/v310-protocol.md)
+- [v3.1.0 results](docs/v310-results.md)
+- [v3.1.0 selection](docs/v310-selection.json)
+- [Acquisition-only recovery](docs/v310-acquisition-addendum.md) and [source screening](docs/v310-data-search.md)
 
 ## v3.0.0 evidence — dynamic reference fails to improve new evidence
 
