@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.1.0 — independent physiological evidence sufficiency and cross-session reference failure**
+**v3.2.0 — segmented physiological evidence accumulation and activity coverage**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.1.0 studies evidence-gated lower-threshold adaptation, frozen strong-activity boundaries, and session-transfer incompatibility without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.2.0 studies causal segmented background evidence, repeated discrepancy and provisional activity preservation without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.2.0 evidence — complete 2s blocks, no recovery, ordinary activity coverage declines
+
+22 verified HySER records (14 reused, 8 new, 2 new subjects, 899.41s / 1256 new eval windows); prior 2108 comparator rows exactly reproduced. 796 complete blocks, 108 partial; 320 complete MVC blocks that v3.1 10s rule could not obtain. 347 repeated cross-segment discrepancy flags; zero accepted updates/recoveries. New ref states 265 qualified, 677 suspended, 314 unqualified. Prospective positive-force MVC 226 windows: fixed strong 222, v3.1 ordinary strong 184, v3.2 ordinary strong 63, provisional strong 156, 6 unqualified / 1 unknown. Provisional 38 from formerly unqualified, 118 downgraded from ordinary; diagnostic only, not intent, coverage or command acceptance. Negative result: do not promote. Synthetic identical activity/gain observations cannot distinguish physical cause. WAY-EEG-GAL separate 602-asset manifest and five metadata verified, no signal acquisition; no invasive triple modality identified. All 55 reserved invasive runs untouched. 1% risk and 10% recall unchanged, not jointly certified. 274 tests pass, one skipped, 16 new; byte-identical replay. Output-only serialization correction retained.
+
+- [v3.2.0 frozen protocol](docs/v320-protocol.md)
+- [v3.2.0 results](docs/v320-results.md)
+- [v3.2.0 selection](docs/v320-selection.json)
+- [cross-apparatus source screening](docs/v320-data-screening.md)
+- [output-only correction](docs/v320-serialization-correction.md)
 
 ## v3.1.0 evidence — guarded reference transfer fails; zero successful updates
 
