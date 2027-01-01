@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.5.0 — window-wise evidence, controlled gain stress and hold-change proxies**
+**v3.6.0 — fast local waveform protection and physiological evidence separation**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,17 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.5.0 tests sparse-window reference recovery, controlled gain perturbations on held-out human physiology and force-change proxies without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.6.0 compares fast local waveform quarantine and delayed quiet-evidence quarantine with v3.4 reversible reference on held-out real EMG, with offline controlled corruption and fixed external labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.6.0 evidence — fast protection works for some injected corruption, coverage and recovery guards fail
+
+8 new WAY run04 recordings (8 previously enrolled people, not new subjects/dates), 42 verified files, 212/260 valid trials, 3284 windows, 38/40 qualified anchors. Prior baseline replay: 3754 rows / 1018 blocks. 144 scenarios (112 injected, 32 sham), first two qualified channels each run. Hard-only detects 16/16 line and flatline cases at median 0.5s; combined already isolated 5/16 before injection, 11/11 eligible incidents detected at median 0.5s for abrupt gain/line/broadband/flat, gradual 75.314s. Natural joint-quiet ordinary 17/219 -> 11/219; supported activity 1160/1160 -> 1146/1160, ordinary units 3825 -> 3020, hold coverage 205/205 unchanged. 24 fast isolates, 13 releases; 3 combined releases under persistent 2x corruption, slow zero. Fail normal-coverage and premature-release guards; retain v3.4 comparator, candidate diagnostic only. 72 WAY and 55 invasive records reserved. No new intent decoder or command; 1%/10% requirements not certified. 340 tests passed, one skipped; both synthetic smokes; byte-identical audit and lock replay.
+
+- [Locked protocol](docs/v360-protocol.md)
+- [Selection](docs/v360-selection.json)
+- [Results](docs/v360-results.md)
+- [Data screening](docs/v360-data-screening.md)
+- [Output-only correction](docs/v360-serialization-correction.md)
 
 ## v3.5.0 evidence — recovery candidate fails efficiency; gain drift exposes delay
  

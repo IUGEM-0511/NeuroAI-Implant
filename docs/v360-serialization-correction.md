@@ -1,0 +1,2 @@
+# Output-only correction
+The initial sealed audit completed all records and scenarios but failed before writing results: the local permanent-comparator list shadowed the argparse namespace `a`. Renamed only that unused comparator variable to `permanent`. No data selection, classifier, threshold, labels, state transitions or metrics changed. Original preanalysis SHA and failure log retained in private audit. Rerun the complete audit and compare full artifacts independently.
