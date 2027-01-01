@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v2.8.0 — cross-view force alignment and bilateral EMG evidence**
+**v2.9.0 — weak-force authenticity and task-rest EMG stratification**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,15 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v2.8.0 studies zero-anchored force-view alignment, cleaning disagreements and task-conditioned bilateral EMG evidence. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v2.9.0 studies low-amplitude force evidence, task-rest EMG strata, and bilateral waveform ambiguity without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v2.9.0 evidence — weak force is not a new intent; task rest is heterogeneous
+
+Prespecified 12 fresh nm000397 records (4 individuals, 87 assets, 2047 s) and 28 fresh nm000416 motor recordings (same 7 individuals/14 medication sessions, 5545 s). Force analog and task log are two paths of the same sensor, not independent physiological measurements. 8/12 qualified; 1277 evaluation windows, 50 raw weak, 35 paired weak all in inferred baseline cues (32 from one block), no paired weak in actual or imagined target phases, 850 unresolved. No missing evidence filled. Reused task-rest 3233 EMG windows: 1078 both relatively quiet, 815 unilateral, 215 bilateral unresolved, 4 common waveform suspects, 1121 unknown; 702 at least one side low sustained. Fresh 287 button events: 107 instructed-only vs 141 with old method, zero opposite-only, 103 bilateral unresolved, seven quiet, 70 unknown; prior three common-mode suspects now unresolved, not proven coactivation. No neural decoder trained; 1% risk and 10% recall unchanged, prior release 0/5 and no certificate. Reserve 34 nm000397 and 61 nm000416 runs; latter share subjects. Triple invasive+EMG+force paper identified but data request required, not accessed. Exact replay, 236 tests passed, one skipped. Negative result for useful intent labels; continue research.
+
+- [v2.9.0 protocol](docs/v290-protocol.md)
+- [v2.9.0 results](docs/v290-results.md)
+- [v2.9.0 pinned selection](docs/v290-selection.json)
 
 ## v2.8.0 evidence — scale-only negative result and new independent bilateral EMG analysis
 
