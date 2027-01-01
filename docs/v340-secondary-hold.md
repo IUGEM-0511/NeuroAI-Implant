@@ -1,0 +1,2 @@
+# Preanalysis secondary hold check
+Before opening any new signal files, add a stricter secondary descriptive check to the locked pair criterion: both adjacent qualifying windows must also pass the same force-stability/sign rule when all ten bins are concatenated. Report both original two-window count and this stricter pair-stability count, for rest-q95 and posture-relative motion reference. No target-label or reference-training input is changed. The primary protocol is unchanged.

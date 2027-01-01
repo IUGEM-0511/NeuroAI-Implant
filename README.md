@@ -1,6 +1,6 @@
 # NeuroAI-Implant
 
-**v3.3.0 — local physiological reference alerts and activity coverage**
+**v3.4.0 — reversible local references and sustained loaded-hold evidence**
 
 Independent open-source software research for intracortical brain-computer interfaces (iBCI), separate from [NeuroAI EEG](https://github.com/IUGEM-0511/NeuroAI). We study retrospective neural decoding using public recordings; no implantation, stimulation or physical device control.
 
@@ -10,7 +10,16 @@ Independent open-source software research for intracortical brain-computer inter
 2. Can the decoder tolerate unavailable and degraded electrode channels?
 3. Can valid intent recall improve without increasing erroneous-command risk at a prespecified operating point?
 
-v3.3.0 studies localized reference alerts and independently supported physiological activity without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+v3.4.0 studies guarded local-reference recovery and independently supported sustained loaded-hold proxies without new control labels. Research-only; no device/clinical claims. Historical v0.10.0 remains unchanged; subsequent numbering uses decimal carry.
+
+## v3.4.0 evidence — sustained loaded-hold evidence recovered, alert recovery not independently confirmed
+
+Reused 22 HySER and 4 WAY pairs, exact 5261 v3.3 rows/1446 blocks. New WAY 8 runs/4 new people (05–08), 42 verified assets; 105/136 valid evaluation trials, 1705 windows; 18/20 qualified EMG channels. HySER 0 releases of 85 local alerts (67 initially qualified); historical WAY 3 releases in 2 channels, 1 re-alert, 128 windows gain an ordinary channel but no new aggregate ordinary window. New WAY one initially unqualified alert, zero eligible recovery opportunities, zero releases. Fixed/permanent/dynamic all-window ordinary 1433/1416/1416, supported movement 465/465/465, joint rest 9/4/4. No overall coverage gain from release. New hold proxy calibrates task-specific position spans on stable forces, cap from actual movement, requires consecutive 0.5s windows; same sustained criteria with rest-motion thresholds 0/0 reused/new, calibrated hold 124/94 windows (106/81 trials), stricter force stable across 10 bins 103/76. Original stationary-force label 1/0, differing definitions, no actual intent or immobility truth. All loaded windows strong under all comparators. 92 unused WAY multimodal runs and 55 invasive reserves unopened. No new commands; 1% risk/10% recall not certified. 308 tests pass, one skipped; byte-identical replay.
+
+- [v3.4.0 frozen protocol](docs/v340-protocol.md)
+- [v3.4.0 selection](docs/v340-selection.json)
+- [v3.4.0 results](docs/v340-results.md)
+- [Preanalysis secondary pair check](docs/v340-secondary-hold.md)
 
 ## v3.3.0 evidence — local alerts preserve cross-apparatus activity but not intent
  

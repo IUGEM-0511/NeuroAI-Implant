@@ -1,2 +1,2 @@
 """Offline research only; no device-control or medical functionality."""
-__version__ = "3.3.0"
+__version__ = "3.4.0"
